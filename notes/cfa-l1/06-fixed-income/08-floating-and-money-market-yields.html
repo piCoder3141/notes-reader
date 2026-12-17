@@ -1,0 +1,112 @@
+<article data-topic="Fixed Income" data-level="1" data-module="8">
+<h1>FI 08 · FRNs, money market</h1>
+<p><em>2027 Level I, Fixed Income, module 8 of 19: Yield and Yield Spread Measures for Floating-Rate Instruments.</em></p>
+
+<h2>Overview</h2>
+<p>Floating-rate notes keep their price close to par because their coupons move with the market. Money market instruments are simple loans quoted in confusing ways. This note covers the spread measures for the first and the yield conversions for the second.</p>
+
+<h2>Key concepts</h2>
+<h3>Floating-rate notes</h3>
+<p>A floater pays a <strong>market reference rate</strong> (MRR) plus a fixed margin. The rate is set at the start of each period and paid at the end.</p>
+<dl>
+<dt>Quoted margin</dt><dd>The fixed spread written in the contract.</dd>
+<dt>Required margin (discount margin)</dt><dd>The spread investors want <em>now</em>, which sets the price.</dd>
+</dl>
+<p>On a reset date:</p>
+<ul>
+<li>required equals quoted: price is par</li>
+<li>required above quoted (credit has worsened): price is below par</li>
+<li>required below quoted: price is above par</li>
+</ul>
+<p>Between reset dates the price moves a little with rates, because the next coupon is already fixed. The main price risk is credit, not interest rates.</p>
+<h3>Money market instruments</h3>
+<p>These mature within a year. Their yields differ from bond yields in three ways:</p>
+<ul>
+<li>they are <strong>not compounded</strong>, only scaled up to a year</li>
+<li>they may be quoted on a <strong>discount</strong> or an <strong>add-on</strong> basis</li>
+<li>the year may have 360 or 365 days</li>
+</ul>
+<dl>
+<dt>Discount basis</dt><dd>Interest is measured against <em>face value</em>. Treasury bills and commercial paper. The quoted rate <em>understates</em> the return.</dd>
+<dt>Add-on basis</dt><dd>Interest is measured against the <em>amount invested</em>. Certificates of deposit, repos and reference rates.</dd>
+</dl>
+<p>To compare, convert everything to one form. The usual choice is the <strong>bond equivalent yield</strong>: an add-on rate on a 365-day year.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> day-count conventions vary by currency and instrument. Use the number of days given in the question.</p></blockquote>
+
+<h2>Formulas</h2>
+<h3>Simplified floater pricing</h3>
+\[ \text{PMT} = \frac{(\text{MRR} + \text{QM}) \times \text{FV}}{m} \]
+\[ r = \frac{\text{MRR} + \text{DM}}{m} \]
+\[ \text{PV} = \sum_{t=1}^{N}\frac{\text{PMT}}{(1 + r)^t} + \frac{\text{FV}}{(1 + r)^N} \]
+<p>Where \(\text{MRR}\) is the current reference rate (assumed constant), \(\text{QM}\) is the quoted margin, \(\text{DM}\) is the discount margin, \(\text{FV}\) is par, and \(m\) is payments a year.</p>
+<h3>Discount basis</h3>
+\[ \text{PV} = \text{FV}\left(1 - \frac{\text{Days}}{\text{Year}}\,\text{DR}\right) \]
+\[ \text{DR} = \frac{\text{Year}}{\text{Days}} \times \frac{\text{FV} - \text{PV}}{\text{FV}} \]
+<p>Where \(\text{DR}\) is the discount rate, \(\text{Days}\) is days to maturity, and \(\text{Year}\) is 360 or 365.</p>
+<h3>Add-on basis</h3>
+\[ \text{PV} = \frac{\text{FV}}{1 + \frac{\text{Days}}{\text{Year}}\,\text{AOR}} \]
+\[ \text{AOR} = \frac{\text{Year}}{\text{Days}} \times \frac{\text{FV} - \text{PV}}{\text{PV}} \]
+<p>Where \(\text{AOR}\) is the add-on rate.</p>
+<h3>Bond equivalent yield</h3>
+\[ \text{BEY} = \frac{365}{\text{Days}} \times \frac{\text{FV} - \text{PV}}{\text{PV}} \]
+<p>Where \(\text{BEY}\) is the add-on rate on a 365-day year.</p>
+
+<h2>Worked example</h2>
+<p><strong>Floater.</strong> A three-year note pays the reference rate plus 1.20% every quarter. The reference rate is 4.00%, and investors now want 1.80%.</p>
+<ol>
+<li>Payment: \((4.00 + 1.20)/4 = 1.30.\)</li>
+<li>Discount rate per quarter: \((4.00 + 1.80)/4 = 1.45\%.\)</li>
+<li>Price: twelve payments of 1.30 and 100 at the end, at 1.45%, give 98.36.</li>
+</ol>
+<p>The 60 basis point gap over three years costs about \(0.60 \times 2.7,\) close to the 1.64 shortfall.</p>
+<p><strong>Money market.</strong> A 90-day bill is quoted at a discount rate of 4.80% on a 360-day year.</p>
+<ol>
+<li>Price: \(100 \times (1 - 90/360 \times 0.048) = 98.80.\)</li>
+<li>Add-on rate, 360 days: \(4 \times 1.20/98.80 = 4.858\%.\)</li>
+<li>Bond equivalent yield: \(365/90 \times 1.20/98.80 = 4.926\%.\)</li>
+</ol>
+<p>A 90-day certificate of deposit offers an add-on rate of 4.90% on a 360-day year. Its bond equivalent yield is \(4.90 \times 365/360 = 4.968\%.\) The certificate pays slightly more than the bill, which is fair because a bank is riskier than a government. The quoted 4.80% and 4.90% could not show this properly.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Comparing a discount rate directly with an add-on rate.</li>
+<li>Dividing by price in a discount rate. It divides by face value.</li>
+<li>Saying floaters have no price risk. A change in credit quality moves the price.</li>
+<li>Compounding a money market rate that is quoted on a simple basis.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>An issuer's credit improves after it sells a floater. Will the note trade above or below par on the next reset date?</summary>
+<p>Above par. The required margin is now lower than the quoted margin.</p>
+</details>
+<details>
+<summary>A 180-day bill with face value 100 trades at 97.80. What is its discount rate on a 360-day year?</summary>
+<p>\(360/180 \times 2.20/100 = 4.40\%.\)</p>
+</details>
+<details>
+<summary>For the same bill, what is the bond equivalent yield?</summary>
+<p>\(365/180 \times 2.20/97.80 = 4.56\%.\)</p>
+</details>
+<details>
+<summary>Why does a discount rate understate an investor's return?</summary>
+<p>It divides the gain by face value, which is more than the amount actually invested.</p>
+</details>
+<details>
+<summary>A floater's quoted margin is 0.9% and the discount margin is 0.9%. What is its price on a reset date?</summary>
+<p>Par.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/lballabio/QuantLib">QuantLib</a>. Used to recompute results. BSD-style licence.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00008 (money market instruments). CC BY-NC-SA 4.0.</li>
+<li>Not confirmed in a source above: discount margin model, day count conventions and bond equivalent yield. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

@@ -94,6 +94,12 @@ res = json.loads(subprocess.run(['node', '-e', js, os.path.join(REPO, 'katex.min
 errors += ['LaTeX: ' + b for b in res['bad']]
 
 sys.path.insert(0, HERE)
+import equations
+n_eq = 0
+for x in exprs:
+    probs = equations.check(x['tex'])
+    n_eq += bool(re.search(r'\d.*=.*\d', x['tex'])) and '_' not in x['tex']
+    errors += ['arithmetic: %s: %s IN %s' % (x['f'], q, x['tex']) for q in probs]
 import numbers_quant
 n_claims, fails = numbers_quant.run(ROOT)
 errors += fails
@@ -116,7 +122,7 @@ for jpath in sorted(glob.glob(os.path.join(HERE, 'numbers', '*.json'))):
             if now.lstrip('-') != plain.lstrip('-') or shown not in src:
                 bad(npath, 'number %s: shown %s, recomputed %s' % (expr, shown, now))
 
-print('%d notes, %d formulas (KaTeX %s), %d recomputed numbers' % (len(files), len(exprs), res['v'], n_claims))
+print('%d notes, %d formulas (KaTeX %s), %d recomputed numbers, %d printed equations checked' % (len(files), len(exprs), res['v'], n_claims, n_eq))
 for r in rows:
     print('  %5d words  %d flags  %s' % (r['words'], r['verify_flags'], r['title']))
 if '--catalog' in sys.argv and not errors:

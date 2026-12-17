@@ -1,0 +1,100 @@
+<article data-topic="Fixed Income" data-level="1" data-module="13">
+<h1>FI 13 · Effective duration</h1>
+<p><em>2027 Level I, Fixed Income, module 13 of 19: Curve-Based and Empirical Fixed-Income Risk Measures.</em></p>
+
+<h2>Overview</h2>
+<p>Yield duration assumes that a bond's cash flows never change. For a bond that can be called, put or prepaid, they do. The fix is to move the <em>benchmark curve</em> instead of the bond's own yield, and reprice with a model.</p>
+
+<h2>Key concepts</h2>
+<h3>Why yield duration fails with options</h3>
+<p>A callable bond has no single reliable yield to maturity, because no one knows when it will end. When rates fall, the issuer becomes more likely to call, so the price stops rising near the call price. Use <strong>effective</strong> duration and convexity, which come from a pricing model that includes the option.</p>
+<dl>
+<dt>Callable bond, low rates</dt><dd>Effective duration falls. Convexity turns <strong>negative</strong>: the price gains less from a fall than it loses from a rise.</dd>
+<dt>Callable bond, high rates</dt><dd>The call is unlikely, so it behaves like a plain bond.</dd>
+<dt>Putable bond, high rates</dt><dd>Effective duration falls, because the put supports the price. Convexity stays positive.</dd>
+</dl>
+<p>Mortgage-backed bonds behave like callable bonds, because borrowers can repay early.</p>
+<h3>Yield duration and curve duration</h3>
+<dl>
+<dt>Modified duration</dt><dd>Sensitivity to the bond's <em>own yield</em>.</dd>
+<dt>Effective duration</dt><dd>Sensitivity to a parallel shift in the <em>benchmark curve</em>.</dd>
+</dl>
+<p>For an option-free bond they are close but not identical, unless the curve is flat.</p>
+<h3>Key rate duration</h3>
+<p><strong>Key rate</strong> (partial) duration is the sensitivity to a change in the benchmark rate at <em>one</em> maturity, with the rest of the curve unchanged. Key rate durations add up to effective duration. They show where on the curve a portfolio is exposed, so they help with <strong>shaping risk</strong>: steepening, flattening and twists.</p>
+<h3>Analytical and empirical duration</h3>
+<dl>
+<dt>Analytical</dt><dd>Worked out from a formula or model.</dd>
+<dt>Empirical</dt><dd>Estimated by regressing actual price changes on benchmark yield changes.</dd>
+</dl>
+<p>For government bonds they are similar. For credit bonds the empirical figure is often <em>lower</em>. In a crisis, government yields fall (good for price) while credit spreads widen (bad for price), and the two partly offset. The more credit risk, the larger the gap.</p>
+
+<h2>Formulas</h2>
+<h3>Effective duration</h3>
+\[ \text{EffD} = \frac{\text{PV}_- - \text{PV}_+}{2 \times \Delta \text{Curve} \times \text{PV}_0} \]
+<p>Where \(\text{PV}_-\) and \(\text{PV}_+\) are model prices after the benchmark curve shifts down and up by \(\Delta \text{Curve},\) and \(\text{PV}_0\) is the starting price.</p>
+<h3>Effective convexity</h3>
+\[ \text{EffC} = \frac{\text{PV}_- + \text{PV}_+ - 2\text{PV}_0}{(\Delta \text{Curve})^2 \times \text{PV}_0} \]
+<p>Same symbols.</p>
+<h3>Price change</h3>
+\[ \%\Delta P \approx -\text{EffD}\,\Delta \text{Curve} + \tfrac{1}{2}\text{EffC}(\Delta \text{Curve})^2 \]
+<p>Same symbols. The change is in the benchmark curve, with the bond's spread held constant.</p>
+<h3>Key rate durations</h3>
+\[ \text{EffD} = \sum_{k} \text{KeyD}_k \]
+\[ \%\Delta P \approx -\sum_{k} \text{KeyD}_k\,\Delta r_k \]
+<p>Where \(\text{KeyD}_k\) is the key rate duration at maturity \(k\) and \(\Delta r_k\) is the change in that benchmark rate.</p>
+
+<h2>Worked example</h2>
+<p>A callable bond is worth 101.20. A model gives 102.00 if the benchmark curve falls by 25 basis points and 99.60 if it rises by 25.</p>
+<ol>
+<li>Effective duration: \((102.00 - 99.60)/(2 \times 0.0025 \times 101.20) = 4.74.\)</li>
+<li>Effective convexity: \((102.00 + 99.60 - 202.40)/(0.0025^2 \times 101.20) = -1{,}265.\)</li>
+<li>The result is negative: the rise of 0.80 is half the fall of 1.60. The call is limiting the gain.</li>
+<li>If the curve falls by 50 basis points: \(4.74 \times 0.005 + \tfrac{1}{2}(-1{,}265)(0.005)^2 = 0.79\%.\) Duration alone would suggest 2.37%, so negative convexity takes away about two-thirds of the gain.</li>
+</ol>
+<p><strong>Key rates.</strong> A portfolio has key rate durations of 0.4 (2-year), 1.1 (5-year), 3.0 (10-year) and 2.5 (30-year), which add up to 7.0. The curve steepens: the 2-year rate falls 0.20, the 5-year is unchanged, the 10-year rises 0.10 and the 30-year rises 0.30.</p>
+\[ -[0.4(-0.20) + 1.1(0) + 3.0(0.10) + 2.5(0.30)] = -0.97\% \]
+<p>The average of those four changes is only 0.05. Effective duration with a 0.05 parallel shift would predict a loss of just 0.35%. The key rates show the real exposure, which is to the long end.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Using modified duration for callable bonds or mortgages.</li>
+<li>Saying putable bonds have negative convexity. Callable ones can.</li>
+<li>Forgetting that effective duration assumes the spread does not change.</li>
+<li>Using analytical duration to hedge high-yield bonds with government bonds in a crisis.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Rates fall sharply. What happens to the effective duration of a callable bond?</summary>
+<p>It falls, because the bond is likely to be called soon and behaves like a shorter bond.</p>
+</details>
+<details>
+<summary>Model prices are 105.0 and 95.4 for a 1-point fall and rise, from 100.0. What is effective duration?</summary>
+<p>\((105.0 - 95.4)/(2 \times 0.01 \times 100) = 4.8.\)</p>
+</details>
+<details>
+<summary>Why does key rate duration help when effective duration is already known?</summary>
+<p>Two portfolios with the same total can have exposure at different maturities, so they react differently when the curve changes shape.</p>
+</details>
+<details>
+<summary>A high-yield bond has an analytical duration of 4.5 and an empirical duration of 2.0. Why might that be?</summary>
+<p>When government yields fall in bad times, credit spreads widen, so the bond's price rises less than its formula suggests.</p>
+</details>
+<details>
+<summary>Does a putable bond gain or lose value from its option when rates rise?</summary>
+<p>The option gains value. The holder can sell the bond back at the put price, which limits the loss.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Bond_duration">Bond duration</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li>Not confirmed in a source above: empirical duration interpretation and callable bond behaviour. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

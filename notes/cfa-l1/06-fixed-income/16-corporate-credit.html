@@ -1,0 +1,117 @@
+<article data-topic="Fixed Income" data-level="1" data-module="16">
+<h1>FI 16 · Corporate credit</h1>
+<p><em>2027 Level I, Fixed Income, module 16 of 19: Credit Analysis for Corporate Issuers.</em></p>
+
+<h2>Overview</h2>
+<p>Equity analysts ask how good things could get. Credit analysts ask how bad they could get, and whether the lender would still be paid. This note covers the questions, the ratios and what happens if the answer is no.</p>
+
+<h2>Key concepts</h2>
+<h3>Qualitative factors</h3>
+<dl>
+<dt>Business model</dt><dd>Is demand stable? Are margins protected?</dd>
+<dt>Industry</dt><dd>Cyclical or steady? How strong is competition?</dd>
+<dt>Business risk</dt><dd>Company events that could hurt cash flow.</dd>
+<dt>Corporate governance</dt><dd>Accounting policy, covenants kept in the past, and how management treats lenders when shareholders want more.</dd>
+</dl>
+<h3>Quantitative factors</h3>
+<p>Credit models forecast the three statements, with a focus on the <em>downside</em>. Top-down inputs are GDP and industry growth. Bottom-up inputs are prices, volumes and costs.</p>
+<p>Four groups of ratios matter:</p>
+<dl>
+<dt>Profitability</dt><dd>Operating margin.</dd>
+<dt>Coverage</dt><dd>Can cash flow pay the interest?</dd>
+<dt>Leverage</dt><dd>How much debt compared with cash flow?</dd>
+<dt>Liquidity</dt><dd>Can it meet near-term payments, including debt falling due?</dd>
+</dl>
+<h3>Seniority</h3>
+<p>Claims in a typical order of priority are:</p>
+<ol>
+<li>Senior secured (first lien, then second lien)</li>
+<li>Senior unsecured</li>
+<li>Subordinated</li>
+<li>Preferred shares, then common shares</li>
+</ol>
+<p><strong>Secured</strong> lenders have a claim on specific assets. If those do not cover the debt, the rest ranks with unsecured claims. All creditors in one class rank equally (<strong>pari passu</strong>).</p>
+<h3>In practice</h3>
+<p>The order is not always followed exactly in bankruptcy. A negotiated plan may give junior holders something to gain their consent and save time. Recovery also varies with the industry and the point in the cycle.</p>
+<h3>Issuer and issue ratings</h3>
+<p>The <strong>issuer</strong> rating normally applies to its senior unsecured debt. An <strong>issue</strong> may be notched up for strong collateral, or down for subordination. Notching is larger for weaker issuers, because recovery matters more when default is closer.</p>
+<p><strong>Structural subordination</strong> arises when a parent company relies on subsidiaries. The subsidiaries' own lenders are paid first from their assets.</p>
+
+<h2>Formulas</h2>
+<h3>Coverage</h3>
+\[ \text{Coverage} = \frac{\text{EBIT}}{\text{Interest}} \]
+\[ \text{Coverage}_{\text{EBITDA}} = \frac{\text{EBITDA}}{\text{Interest}} \]
+<p>Where \(\text{EBIT}\) is operating profit and \(\text{EBITDA}\) adds back depreciation and amortisation. Higher is safer.</p>
+<h3>Leverage</h3>
+\[ \text{Leverage} = \frac{\text{Debt}}{\text{EBITDA}} \]
+\[ \text{Cash leverage} = \frac{\text{RCF}}{\text{Net debt}} \]
+<p>Where \(\text{RCF}\) (retained cash flow) is operating cash flow before working capital changes, less dividends, and net debt is debt less cash. For the first, lower is safer. For the second, higher is safer.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> definitions differ by agency, especially for cash flow. Use the formula in the question.</p></blockquote>
+<h3>Recovery for a class</h3>
+\[ \text{RR}_k = \min\left(1, \frac{\text{Value left}_k}{\text{Claims}_k}\right) \]
+<p>Where \(\text{Value left}_k\) is what remains after paying higher-ranking classes and \(\text{Claims}_k\) is what class \(k\) is owed.</p>
+
+<h2>Worked example</h2>
+<p>Two companies each earn EBITDA of 500.</p>
+<ul>
+<li>X: depreciation 150, debt 1,500, interest 90</li>
+<li>Y: depreciation 100, debt 2,400, interest 170</li>
+</ul>
+<ol>
+<li>EBIT coverage: X has \(350/90 = 3.9\) and Y has \(400/170 = 2.4.\)</li>
+<li>Debt to EBITDA: X has 3.0 and Y has 4.8.</li>
+<li>If EBITDA falls 30% to 350, coverage drops to \(200/90 = 2.2\) for X and \(250/170 = 1.5\) for Y.</li>
+</ol>
+<p>X is stronger now and has more room in a downturn.</p>
+<p><strong>Recovery.</strong> Suppose Y fails and its assets bring 1,500. It owes 900 secured, 1,000 senior unsecured and 500 subordinated. The collateral covers the secured debt in full.</p>
+<ol>
+<li>Secured: paid 900, a recovery of 100%.</li>
+<li>Left for the rest: \(1{,}500 - 900 = 600.\)</li>
+<li>Senior unsecured: \(600/1{,}000 = 60\%.\)</li>
+<li>Subordinated: 0%.</li>
+</ol>
+<p>Three lenders to one company end with 100%, 60% and nothing. They shared the same probability of default. Only their place in the queue was different.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Judging credit with equity measures such as growth in earnings per share.</li>
+<li>Ignoring <em>when</em> debt falls due. A profitable company can fail to refinance.</li>
+<li>Assuming secured means fully repaid.</li>
+<li>Assuming absolute priority always holds in a restructuring.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>EBITDA is 240, depreciation is 60 and interest is 45. What is EBIT coverage?</summary>
+<p>\(180/45 = 4.0\) times.</p>
+</details>
+<details>
+<summary>Why might a company's secured bond be rated one notch above its issuer rating?</summary>
+<p>Collateral raises the expected recovery, so expected loss is lower.</p>
+</details>
+<details>
+<summary>A holding company's bonds yield more than its main subsidiary's bonds. Why?</summary>
+<p>Structural subordination. The subsidiary's lenders have first claim on its assets and cash.</p>
+</details>
+<details>
+<summary>Assets bring 400. Secured claims are 300 and senior unsecured claims are 250. What do the unsecured creditors recover?</summary>
+<p>\(100/250 = 40\%.\)</p>
+</details>
+<details>
+<summary>Net debt to EBITDA is falling only because the company sold a division. Is credit quality improving?</summary>
+<p>Not necessarily. Future EBITDA has gone as well. Compare the ratio using continuing operations.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00043 (solvency ratios). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-accounting-bundle">OpenStax, Principles of Accounting, Volume 1</a>: interest coverage and ratio analysis. CC BY-NC-SA 4.0.</li>
+<li>Not confirmed in a source above: priority of claims, notching and recovery practice. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

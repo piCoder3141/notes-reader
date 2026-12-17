@@ -1,0 +1,100 @@
+<article data-topic="Fixed Income" data-level="1" data-module="12">
+<h1>FI 12 · Convexity</h1>
+<p><em>2027 Level I, Fixed Income, module 12 of 19: Yield-Based Bond Convexity and Portfolio Properties.</em></p>
+
+<h2>Overview</h2>
+<p>Duration draws a straight line through a curve. Convexity measures how far the curve bends away from it. For an ordinary bond the bend always helps the holder: prices rise more than duration says and fall less.</p>
+
+<h2>Key concepts</h2>
+<h3>What convexity adds</h3>
+<p>For a given change in yield, the true price of an option-free bond is always above the straight-line estimate. The gap grows with the <em>square</em> of the yield change, so it hardly matters for 10 basis points and matters a lot for 200.</p>
+<h3>What raises convexity</h3>
+<ul>
+<li>Longer maturity</li>
+<li>Lower coupon</li>
+<li>Lower yield</li>
+<li>Cash flows that are more <em>spread out</em> in time, for the same duration</li>
+</ul>
+<p>The first three also raise duration. The last is different: two portfolios can have equal duration and different convexity. A <strong>barbell</strong> (short and long bonds) has more than a <strong>bullet</strong> (all in the middle).</p>
+<h3>Is more always better?</h3>
+<p>Between two bonds with the same price, yield and duration, the more convex one does better whichever way yields move. So investors pay for it, usually by accepting a lower yield. It is worth most when yields are volatile.</p>
+<h3>Portfolios</h3>
+<p>There are two ways to find portfolio duration. One uses the total cash flows of the portfolio, which is exact but awkward. The common one takes the <strong>weighted average</strong> of the bonds' durations and convexities, using market value weights. The average assumes a <strong>parallel shift</strong>: every yield moves by the same amount. In reality, short yields often move more than long ones, and credit spreads move too.</p>
+
+<h2>Formulas</h2>
+<h3>Percentage price change</h3>
+\[ \%\Delta P \approx -\text{ModD}\,\Delta y + \tfrac{1}{2}\,C\,(\Delta y)^2 \]
+<p>Where \(\text{ModD}\) is modified duration, \(C\) is yearly convexity, and \(\Delta y\) is the change in yearly yield. The second term is the <strong>convexity adjustment</strong>, and is positive for an option-free bond.</p>
+<h3>Approximate convexity</h3>
+\[ C \approx \frac{P_- + P_+ - 2P_0}{(\Delta y)^2 \times P_0} \]
+<p>Where \(P_-\) and \(P_+\) are full prices when the yield falls and rises by \(\Delta y,\) and \(P_0\) is the starting price.</p>
+<h3>Money convexity</h3>
+\[ \text{MoneyC} = C \times P_{\text{full}} \]
+\[ \Delta P \approx -\text{MoneyD}\,\Delta y + \tfrac{1}{2}\,\text{MoneyC}\,(\Delta y)^2 \]
+<p>Where \(\text{MoneyD}\) is money duration.</p>
+<h3>Portfolio measures</h3>
+\[ D_p = \sum_{i} w_i D_i \]
+\[ C_p = \sum_{i} w_i C_i \]
+<p>Where \(w_i\) is bond \(i\)'s share of total market value.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> some data services divide convexity by 100. If a figure looks far too small, check its scale before using it.</p></blockquote>
+
+<h2>Worked example</h2>
+<p>A 20-year bond with a 5% yearly coupon yields 5% and trades at par.</p>
+<ol>
+<li>Modified duration: 12.46. Convexity: 211.3.</li>
+<li>If yields rise by 2 points, duration alone says \(-12.46 \times 0.02 = -24.92\%.\)</li>
+<li>Convexity adjustment: \(\tfrac{1}{2} \times 211.3 \times 0.02^2 = +4.23\%.\)</li>
+<li>Estimate: −20.70%. The actual change is −21.19%.</li>
+<li>If yields fall by 2 points: \(24.92 + 4.23 = 29.15\%.\) The actual change is 29.75%.</li>
+</ol>
+<p>The gain from a fall (29.75%) is much larger than the loss from an equal rise (21.19%).</p>
+<p><strong>Portfolio.</strong> You hold 40% in a bond with duration 2 and convexity 6, and 60% in one with duration 12 and convexity 200.</p>
+<ol>
+<li>Duration: \(0.4 \times 2 + 0.6 \times 12 = 8.0.\)</li>
+<li>Convexity: \(0.4 \times 6 + 0.6 \times 200 = 122.4.\)</li>
+</ol>
+<p>A single bond with duration 8 might have convexity near 75. The barbell bends more, so it gains if all yields make a large parallel move in either direction. It loses out if long yields rise while short ones stay put.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Forgetting the one-half.</li>
+<li>Forgetting to square the yield change.</li>
+<li>Making the convexity adjustment negative when yields rise. For option-free bonds it is always positive.</li>
+<li>Weighting by par value instead of market value.</li>
+<li>Trusting portfolio duration when the curve twists.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Modified duration is 8, convexity is 90 and yields rise by 1 point. What is the estimated price change?</summary>
+<p>\(-0.08 + \tfrac{1}{2} \times 90 \times 0.01^2 = -7.55\%.\)</p>
+</details>
+<details>
+<summary>Prices are 102.10 and 98.02 for a 0.5-point fall and rise, and 100.00 now. What is approximate convexity?</summary>
+<p>\((102.10 + 98.02 - 200)/(0.005^2 \times 100) = 48.\)</p>
+</details>
+<details>
+<summary>Two portfolios have the same duration. One holds only 10-year bonds and the other holds 2- and 25-year bonds. Which is more convex?</summary>
+<p>The second. Its cash flows are more spread out.</p>
+</details>
+<details>
+<summary>Why do investors accept a lower yield on a more convex bond?</summary>
+<p>It gains more when yields fall and loses less when they rise, which has value when yields are volatile.</p>
+</details>
+<details>
+<summary>What assumption lies behind the weighted average duration of a portfolio?</summary>
+<p>A parallel shift: all yields change by the same amount.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Bond_duration">Bond duration</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/lballabio/QuantLib">QuantLib</a>. Used to recompute results. BSD-style licence.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

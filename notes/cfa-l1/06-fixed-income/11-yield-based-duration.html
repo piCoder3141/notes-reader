@@ -1,0 +1,105 @@
+<article data-topic="Fixed Income" data-level="1" data-module="11">
+<h1>FI 11 · Duration</h1>
+<p><em>2027 Level I, Fixed Income, module 11 of 19: Yield-Based Bond Duration Measures and Properties.</em></p>
+
+<h2>Overview</h2>
+<p>How much will the price move if yields move a little? Duration answers in one number. Three versions answer in three units: percent, money, and money per basis point.</p>
+
+<h2>Key concepts</h2>
+<h3>The measures</h3>
+<dl>
+<dt>Modified duration</dt><dd>Approximate percentage price change for a one-point change in yield.</dd>
+<dt>Money duration</dt><dd>The same in currency.</dd>
+<dt>Price value of a basis point (PVBP)</dt><dd>Change in full price for a 0.01% change in yield.</dd>
+</dl>
+<p>All are estimates that treat the price-yield curve as a straight line. They work for small changes. For larger ones, add convexity (note FI 12).</p>
+<h3>Approximate modified duration</h3>
+<p>You can estimate it without a formula for the bond: move the yield up and down by the same small amount, reprice, and measure the slope. This also works for complex cash flows, as long as they do not change with yield.</p>
+<h3>What makes duration larger</h3>
+<dl>
+<dt>Longer maturity</dt><dd>Usually larger. A perpetuity's Macaulay duration is \((1 + r)/r.\) For long, deep-discount bonds, duration can rise above that and then fall back.</dd>
+<dt>Lower coupon</dt><dd>Larger, because more value sits in the final payment.</dd>
+<dt>Lower yield</dt><dd>Larger, because distant payments are discounted less.</dd>
+</dl>
+<h3>Between coupon dates</h3>
+<p>As time passes with no change in yield, duration falls smoothly, then jumps up slightly when a coupon is paid. Over the bond's life the trend is down. A hedge based on duration therefore needs regular adjustment, even if yields never move.</p>
+<h3>Floaters and zeros</h3>
+<p>A floating-rate note has duration close to the time until its next reset, so it carries little rate risk. A zero has the most duration for its maturity among ordinary bonds priced near or above par.</p>
+
+<h2>Formulas</h2>
+<h3>Modified duration</h3>
+\[ \text{ModD} = \frac{\text{MacD}}{1 + r} \]
+<p>Where \(\text{MacD}\) is Macaulay duration and \(r\) is the yield <em>per period</em>.</p>
+\[ \%\Delta P \approx -\text{ModD} \times \Delta y \]
+<p>Where \(\%\Delta P\) is the percentage change in full price and \(\Delta y\) is the change in yearly yield, with \(\text{ModD}\) in years.</p>
+<h3>Approximate modified duration</h3>
+\[ \text{ModD} \approx \frac{P_- - P_+}{2 \times \Delta y \times P_0} \]
+<p>Where \(P_-\) and \(P_+\) are full prices when the yield falls and rises by \(\Delta y,\) and \(P_0\) is the starting price.</p>
+<h3>Money duration</h3>
+\[ \text{MoneyD} = \text{ModD} \times P_{\text{full}} \]
+\[ \Delta P \approx -\text{MoneyD} \times \Delta y \]
+<p>Where \(P_{\text{full}}\) is the full price, per 100 of par or for the whole position.</p>
+<h3>PVBP</h3>
+\[ \text{PVBP} = \frac{P_- - P_+}{2} \]
+<p>Where the yield is moved by 0.01% each way. It is also \(\text{MoneyD} \times 0.0001.\)</p>
+
+<h2>Worked example</h2>
+<p>A five-year bond pays a 4% coupon twice a year and yields 5% (2.5% per half-year).</p>
+<ol>
+<li>Price: 95.624.</li>
+<li>Macaulay duration: 9.139 half-years, or 4.570 years.</li>
+<li>Modified duration: \(4.570/1.025 = 4.458.\)</li>
+<li>If the yearly yield rises by 0.50 points: \(-4.458 \times 0.005 = -2.23\%.\)</li>
+<li>The actual change is −2.20%. The estimate is slightly too gloomy, because it ignores convexity.</li>
+</ol>
+<p><strong>Check by repricing.</strong> Move the yearly yield by 5 basis points each way and reprice the bond:</p>
+\[ \frac{95.8374 - 95.4111}{2 \times 0.0005 \times 95.6240} = 4.458 \]
+<p><strong>In money.</strong> An investor holds 10 million of par, worth 9,562,397.</p>
+<ol>
+<li>Money duration: \(4.4581 \times 9{,}562{,}397 = 42{,}629{,}704.\)</li>
+<li>PVBP: \(42{,}629{,}704 \times 0.0001 = 4{,}263.\)</li>
+</ol>
+<p>Each basis point costs or earns about 4,263. If the limit on losses is 100,000 for a 25 basis point move, this position uses \(4{,}263 \times 25 = 106{,}575\) and breaks it.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Dividing Macaulay duration by 1 plus the <em>yearly</em> yield when the bond pays twice a year.</li>
+<li>Leaving out the minus sign.</li>
+<li>Using the flat price for money duration. Use the full price.</li>
+<li>Mixing units: a duration in half-years with a yearly yield change.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Macaulay duration is 7.2 years and the yearly yield is 4% (annual pay). What is modified duration?</summary>
+<p>\(7.2/1.04 = 6.92.\)</p>
+</details>
+<details>
+<summary>Modified duration is 6.5 and yields fall by 0.30 points. What is the approximate price change?</summary>
+<p>\(-6.5 \times (-0.0030) = 1.95\%.\)</p>
+</details>
+<details>
+<summary>Which bond has the larger duration: 10-year 3% or 10-year 7%, both yielding 5%?</summary>
+<p>The 3% bond.</p>
+</details>
+<details>
+<summary>A yield falls by 1 basis point and the price goes from 98.500 to 98.571. It would fall to 98.429 on a 1 basis point rise. What is the PVBP per 100 of par?</summary>
+<p>\((98.571 - 98.429)/2 = 0.071.\)</p>
+</details>
+<details>
+<summary>What is the Macaulay duration of a perpetuity at a yield of 5%?</summary>
+<p>\(1.05/0.05 = 21\) years.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Bond_duration">Bond duration</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/lballabio/QuantLib">QuantLib</a>. Used to recompute results. BSD-style licence.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

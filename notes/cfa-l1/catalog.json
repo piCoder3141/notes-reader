@@ -540,6 +540,123 @@
    "words": 691,
    "verify_flags": 0,
    "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 7,
+   "title": "FI 07 · Yields and spreads",
+   "path": "cfa-l1/06-fixed-income/07-yields-for-fixed-rate-bonds.html",
+   "words": 733,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 8,
+   "title": "FI 08 · FRNs, money market",
+   "path": "cfa-l1/06-fixed-income/08-floating-and-money-market-yields.html",
+   "words": 679,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 9,
+   "title": "FI 09 · Spot, par, forward",
+   "path": "cfa-l1/06-fixed-income/09-term-structure.html",
+   "words": 656,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 10,
+   "title": "FI 10 · Return and Macaulay",
+   "path": "cfa-l1/06-fixed-income/10-interest-rate-risk-and-return.html",
+   "words": 695,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 11,
+   "title": "FI 11 · Duration",
+   "path": "cfa-l1/06-fixed-income/11-yield-based-duration.html",
+   "words": 653,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 12,
+   "title": "FI 12 · Convexity",
+   "path": "cfa-l1/06-fixed-income/12-convexity.html",
+   "words": 693,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 13,
+   "title": "FI 13 · Effective duration",
+   "path": "cfa-l1/06-fixed-income/13-curve-based-measures.html",
+   "words": 780,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 14,
+   "title": "FI 14 · Credit risk",
+   "path": "cfa-l1/06-fixed-income/14-credit-risk.html",
+   "words": 684,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 15,
+   "title": "FI 15 · Sovereign credit",
+   "path": "cfa-l1/06-fixed-income/15-government-credit.html",
+   "words": 744,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 16,
+   "title": "FI 16 · Corporate credit",
+   "path": "cfa-l1/06-fixed-income/16-corporate-credit.html",
+   "words": 713,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 17,
+   "title": "FI 17 · Securitisation",
+   "path": "cfa-l1/06-fixed-income/17-securitization.html",
+   "words": 719,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 18,
+   "title": "FI 18 · ABS and CDOs",
+   "path": "cfa-l1/06-fixed-income/18-asset-backed-securities.html",
+   "words": 777,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 19,
+   "title": "FI 19 · Mortgage securities",
+   "path": "cfa-l1/06-fixed-income/19-mortgage-backed-securities.html",
+   "words": 802,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
   }
  ]
 }

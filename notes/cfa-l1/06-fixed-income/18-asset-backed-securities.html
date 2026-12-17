@@ -1,0 +1,100 @@
+<article data-topic="Fixed Income" data-level="1" data-module="18">
+<h1>FI 18 · ABS and CDOs</h1>
+<p><em>2027 Level I, Fixed Income, module 18 of 19: Asset-Backed Security (ABS) Instrument and Market Features.</em></p>
+
+<h2>Overview</h2>
+<p>Not all securitised debt is mortgages. Credit cards, car loans, solar panels and even other bonds can back a security. Covered bonds look similar but work differently. This note covers each, and the ways they protect investors.</p>
+
+<h2>Key concepts</h2>
+<h3>Covered bonds</h3>
+<p>Covered bonds are issued by a bank, and backed by a separate pool of loans (the <strong>cover pool</strong>) that stays on its balance sheet.</p>
+<dl>
+<dt>Dual recourse</dt><dd>Investors have a claim on the bank <em>and</em> on the pool.</dd>
+<dt>Dynamic pool</dt><dd>The bank must replace loans that default or are repaid.</dd>
+<dt>Overcollateralised</dt><dd>The pool is worth more than the bonds.</dd>
+<dt>Usually one class</dt><dd>No credit tranching.</dd>
+</dl>
+<p>Compared with ABS, they carry less credit risk and usually yield less. If the bank fails, terms differ: <strong>hard bullet</strong> bonds must be paid on time, <strong>soft bullet</strong> bonds allow a delay (often up to a year), and <strong>conditional pass-through</strong> bonds turn into pass-throughs if assets cannot be sold in time.</p>
+<h3>Credit enhancement</h3>
+<p>Internal tools are:</p>
+<dl>
+<dt>Overcollateralisation</dt><dd>More assets than liabilities.</dd>
+<dt>Excess spread</dt><dd>Interest from the pool above what is owed. It absorbs the first losses.</dd>
+<dt>Subordination</dt><dd>Junior classes take losses first.</dd>
+</dl>
+<p>Reserve accounts and outside guarantees also help. Guarantees depend on the guarantor staying strong.</p>
+<h3>Non-mortgage ABS</h3>
+<dl>
+<dt>Amortising pools</dt><dd>Car loans and similar. Principal is repaid over time, and loans are not replaced.</dd>
+<dt>Non-amortising (revolving) pools</dt><dd>Credit cards. During the <strong>lockout</strong> (revolving) period, investors receive only interest, and principal repaid by card users buys new receivables. Then the amortisation period starts. If losses rise too high, <strong>early amortisation</strong> begins at once to protect investors.</dd>
+<dt>Solar ABS</dt><dd>Backed by loans or leases for rooftop panels. Long maturities and attractive to ESG investors, but with a short track record.</dd>
+</dl>
+<h3>Collateralised debt obligations</h3>
+<p>A CDO is backed by a pool of debt that a <strong>collateral manager</strong> may trade. A <strong>CLO</strong> holds leveraged loans and is the main type today. The structure has senior, mezzanine and equity classes. <strong>Coverage tests</strong> check that assets and interest are enough. If a test fails, cash is diverted from junior classes to repay senior ones.</p>
+<p>A <strong>cash flow</strong> CDO pays from the collateral's interest and principal. A <strong>market value</strong> CDO pays by trading it. A <strong>synthetic</strong> CDO takes its exposure through credit derivatives.</p>
+<p>The main risks are default by the underlying borrowers, similar loans failing together, and the manager's skill.</p>
+
+<h2>Formulas</h2>
+<h3>Excess spread</h3>
+\[ \text{XS} = \text{Pool rate} - \text{Fees} - \text{Bond rate} - \text{Loss rate} \]
+<p>Where all terms are yearly percentages. \(\text{Bond rate}\) is the average coupon on the classes.</p>
+<h3>Overcollateralisation ratio</h3>
+\[ \text{OC} = \frac{\text{Pool value}}{\text{Bonds outstanding}} \]
+<p>Where a ratio above 1 gives a cushion.</p>
+<h3>Equity return in a CDO</h3>
+\[ R_E = \frac{\text{Asset income} - \text{Debt interest} - \text{Fees}}{\text{Equity}} \]
+<p>Where all amounts are for one year, before default losses.</p>
+
+<h2>Worked example</h2>
+<p>A CLO buys 100 million of loans paying 8.5%. It is funded by 75 million of senior notes at 6%, 15 million of mezzanine notes at 9% and 10 million of equity. Fees are 0.5 million a year.</p>
+<ol>
+<li>Loan income: \(100 \times 0.085 = 8.50\) million.</li>
+<li>Interest on notes: \(75 \times 0.06 + 15 \times 0.09 = 5.85\) million.</li>
+<li>Left for equity: \(8.50 - 5.85 - 0.50 = 2.15\) million, or 21.5%.</li>
+<li>If 1.5% of loans default each year and 60% is recovered, the yearly loss is \(1.5 \times 0.40 = 0.60\) million. Equity earns \(1.55/10 = 15.5\%.\)</li>
+<li>If defaults reach 5% with the same recovery, the loss is 2.00 million, and equity earns 1.5%.</li>
+</ol>
+<p>Equity behaves like a highly leveraged bet on credit losses staying low. Senior holders see little of this, because 25 million of junior funding stands below them.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Saying covered bond loans leave the bank's balance sheet. They stay on it.</li>
+<li>Expecting principal from a credit card ABS during the lockout period.</li>
+<li>Treating excess spread as certain. It shrinks when the best borrowers leave or losses rise.</li>
+<li>Assuming a pool is diversified because it has many loans. They may all suffer in the same recession.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Which gives investors two claims, a covered bond or an ABS?</summary>
+<p>A covered bond: one on the issuing bank and one on the cover pool.</p>
+</details>
+<details>
+<summary>Pool assets pay 14%, fees are 2%, the notes cost 6% and losses run at 4%. What is the excess spread?</summary>
+<p>\(14 - 2 - 6 - 4 = 2\%.\)</p>
+</details>
+<details>
+<summary>What triggers early amortisation in a credit card ABS, and whom does it protect?</summary>
+<p>A sharp rise in losses or a fall in excess spread. It protects noteholders by starting to repay principal at once.</p>
+</details>
+<details>
+<summary>What happens when a CLO fails its coverage test?</summary>
+<p>Cash due to equity and junior notes is used to repay senior notes until the test is passed.</p>
+</details>
+<details>
+<summary>Why do covered bonds usually yield less than similar ABS?</summary>
+<p>They carry less credit risk: two sources of repayment, a pool that is topped up, and the bank's own interest in its quality.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Securitization">Securitization</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li>Not confirmed in a source above: covered bond features, solar ABS and CDO mechanics. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

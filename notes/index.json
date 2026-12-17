@@ -248,7 +248,7 @@
   },
   {
    "path": "cfa-l1/05-equities/06-dcf-and-growth-models.html",
-   "sha": "e5ee279c7677fa32f9d55de7f940bb596974d707",
+   "sha": "d8c70ae07cbde73fca0b610358a19f0fc8e4e2b8",
    "size": 7011
   },
   {
@@ -310,6 +310,71 @@
    "path": "cfa-l1/06-fixed-income/06-prices-and-yields.html",
    "sha": "ce01298aa2d0efda16334d723a8ea71bcaeb6b5b",
    "size": 6345
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/07-yields-for-fixed-rate-bonds.html",
+   "sha": "8bc8f1be4a8fd2db2fcb428f14e5f261e7be7baa",
+   "size": 7070
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/08-floating-and-money-market-yields.html",
+   "sha": "4f7adbcccb53e9af201ef0f1e39ab4f331f25839",
+   "size": 6980
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/09-term-structure.html",
+   "sha": "112b1fd61a3c920f47d4b4fbe254523618a03875",
+   "size": 6294
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/10-interest-rate-risk-and-return.html",
+   "sha": "fe4e6e03f3fdcc06c64f46d0fdff1d1905dce3d1",
+   "size": 6231
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/11-yield-based-duration.html",
+   "sha": "a8ef488d4bc0ea36f029f20225d7bff7512ffb1a",
+   "size": 6152
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/12-convexity.html",
+   "sha": "4ca853573f3112c249e04b19290bcf57a7371d8b",
+   "size": 6414
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/13-curve-based-measures.html",
+   "sha": "36c7c8015424674553ab680a29f1e6c615d31a2a",
+   "size": 7173
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/14-credit-risk.html",
+   "sha": "15221738b9dd824639d184ae6bb2837373ae4328",
+   "size": 6529
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/15-government-credit.html",
+   "sha": "0c51747b95175b50213cc4ab6fd662bf1949d251",
+   "size": 6669
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/16-corporate-credit.html",
+   "sha": "c0cd5b5fa154f488618e0551775e9b1d9edf1bd5",
+   "size": 7128
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/17-securitization.html",
+   "sha": "779a16889ea036167a9b52efc7fcd56e8b8706c2",
+   "size": 6416
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/18-asset-backed-securities.html",
+   "sha": "da0aff48808f4cebbabecc808599dab528622699",
+   "size": 6909
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/19-mortgage-backed-securities.html",
+   "sha": "0c630fd0cecb30a9284831b5ed7f435d5648b35c",
+   "size": 7835
   }
  ]
 }

@@ -1,0 +1,104 @@
+<article data-topic="Fixed Income" data-level="1" data-module="14">
+<h1>FI 14 · Credit risk</h1>
+<p><em>2027 Level I, Fixed Income, module 14 of 19: Credit Risk.</em></p>
+
+<h2>Overview</h2>
+<p>Credit risk is the chance that a borrower does not pay in full and on time. It breaks into two questions: how likely is that, and how much would you lose? This note covers both, plus ratings and what moves spreads.</p>
+
+<h2>Key concepts</h2>
+<h3>The parts</h3>
+<dl>
+<dt>Probability of default (POD)</dt><dd>The chance that the issuer misses a required payment, usually over a year.</dd>
+<dt>Exposure at default (EAD)</dt><dd>How much is owed at that moment.</dd>
+<dt>Recovery rate (RR)</dt><dd>The share recovered.</dd>
+<dt>Loss given default (LGD)</dt><dd>The loss if default happens, as a share of exposure or in money.</dd>
+</dl>
+<p><strong>Expected loss</strong> combines them. Investment-grade analysis focuses on the probability, because defaults are rare. High-yield analysis looks closely at both.</p>
+<h3>Sources of risk</h3>
+<p>Top-down factors are the economy, the political setting and the currency. Bottom-up factors are often listed as the <strong>Cs of credit</strong>: capacity (cash flow), capital, collateral, covenants and character.</p>
+<h3>Ratings</h3>
+<p>Agencies give letter grades to issuers and to individual issues. Investment grade runs from AAA/Aaa to BBB−/Baa3. An issue can be rated above or below its issuer, depending on seniority and security. This is called <strong>notching</strong>.</p>
+<dl>
+<dt>Uses</dt><dd>Quick comparison, investment rules, and setting prices.</dd>
+<dt>Limits</dt><dd>Ratings lag market prices. Agencies make mistakes. Some risks, such as lawsuits or takeovers, are hard to rate. A rating speaks mostly about default, not price risk.</dd>
+</dl>
+<p>Split ratings happen when agencies disagree.</p>
+<h3>What moves yield spreads</h3>
+<p>A yield spread pays for credit risk and liquidity.</p>
+<dl>
+<dt>Macroeconomic</dt><dd>Spreads narrow in expansions and widen in recessions. High-yield spreads move much more, and the gap between low and high quality widens.</dd>
+<dt>Market</dt><dd>Less dealer capacity, heavy new supply or funding stress widen spreads.</dd>
+<dt>Issuer-specific</dt><dd>Profits, debt levels and events at one company.</dd>
+</dl>
+<h3>Spread and return</h3>
+<p>Holding a bond with a spread earns extra income if nothing changes. If the spread widens, the price falls by roughly spread duration times the change.</p>
+
+<h2>Formulas</h2>
+<h3>Expected loss</h3>
+\[ \text{EL} = \text{POD} \times \text{LGD} \]
+\[ \text{LGD} = \text{EAD} \times (1 - \text{RR}) \]
+<p>Where \(\text{EL}\) is expected loss, \(\text{POD}\) is the probability of default, \(\text{EAD}\) is the exposure, and \(\text{RR}\) is the recovery rate.</p>
+<h3>Fair credit spread</h3>
+\[ \text{Spread} \approx \text{POD} \times \text{LGD}_{\%} \]
+<p>Where \(\text{LGD}_{\%}\) is loss given default as a share of exposure and \(\text{POD}\) is yearly.</p>
+<h3>Price effect of a spread change</h3>
+\[ \%\Delta P \approx -\text{ModD}\,\Delta s + \tfrac{1}{2}C(\Delta s)^2 \]
+<p>Where \(\Delta s\) is the change in spread, \(\text{ModD}\) is modified (spread) duration, and \(C\) is convexity.</p>
+
+<h2>Worked example</h2>
+<p>A fund lends 5 million by buying a company's bonds at par. Yearly probability of default is 2%, the recovery rate is 40%, and the bond's spread is 180 basis points.</p>
+<ol>
+<li>Loss given default: \(5{,}000{,}000 \times 0.60 = 3{,}000{,}000.\)</li>
+<li>Expected loss a year: \(0.02 \times 3{,}000{,}000 = 60{,}000,\) or 1.20% of the holding.</li>
+<li>The spread pays 1.80% for an expected loss of 1.20%. The other 0.60% pays for liquidity, tax, and the discomfort of not knowing.</li>
+</ol>
+<p>Now the economy weakens and the spread widens to 255 basis points. Modified duration is 6 and convexity is 45.</p>
+<ol>
+<li>Price change: \(-6 \times 0.0075 + \tfrac{1}{2} \times 45 \times 0.0075^2 = -4.37\%.\)</li>
+<li>The loss is about \(5{,}000{,}000 \times 4.37\% = 218{,}672.\)</li>
+</ol>
+<p>No payment has been missed, but the fund has lost more than three years of expected default losses. For most bond investors, spread risk shows up long before default does.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Mixing up recovery rate and loss given default. They add up to 100%.</li>
+<li>Assuming a rating predicts price stability.</li>
+<li>Treating the whole spread as payment for default.</li>
+<li>Expecting investment-grade and high-yield spreads to move by the same amount.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Yearly probability of default is 4% and the recovery rate is 35%. What is expected loss as a percentage?</summary>
+<p>\(0.04 \times 0.65 = 2.6\%.\)</p>
+</details>
+<details>
+<summary>A bond's spread tightens by 40 basis points, and modified duration is 5. What is the approximate price effect?</summary>
+<p>A gain of about \(5 \times 0.40\% = 2.0\%.\)</p>
+</details>
+<details>
+<summary>A subordinated bond is rated lower than its issuer. Why?</summary>
+<p>It ranks behind senior debt, so recovery would be lower. Agencies lower the rating to reflect this.</p>
+</details>
+<details>
+<summary>In a recession, which spreads widen more?</summary>
+<p>High-yield spreads, in most cases by far.</p>
+</details>
+<details>
+<summary>A bond trades at a wide spread while its rating has not changed for a year. What might this mean?</summary>
+<p>The market sees rising risk that the agencies have not yet recognised.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00061, m00064 (default risk, ratings). CC BY-NC-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Yield_spread">Yield spread</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li>Not confirmed in a source above: expected loss framework, rating agency limits and spread drivers. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>
