@@ -1,0 +1,99 @@
+<article data-topic="Quantitative Methods" data-level="1" data-module="6">
+<h1>QM 08 · Conditional expectations and Bayesian updating</h1>
+<p><em>2027 Level I, Quantitative Methods, module 6 of 11: Statistical Distributions for Financial Asset Prices and Returns.</em></p>
+<h2>Overview</h2>
+<p>Forecasts change when you learn something. A conditional expectation is a forecast that uses a piece of information, such as "the economy is in recession". Bayes' formula tells you how far to move a probability when evidence arrives. Together they cover most scenario analysis.</p>
+
+<h2>Key concepts</h2>
+<h3>Conditional probability</h3>
+<p>\(P(A \mid B)\) is the chance of \(A\) once you know that \(B\) has happened. Events are <strong>independent</strong> if knowing \(B\) leaves the chance of \(A\) unchanged.</p>
+
+<h3>Conditional expectation</h3>
+<p>A conditional mean, variance or covariance is worked out inside one scenario. To get back to the unconditional figure, average across scenarios using their probabilities. Means average directly. Variances need an extra term, because the scenario means differ from one another.</p>
+
+<h3>Bayesian updating</h3>
+<p>Start with a <strong>prior</strong> probability. See the evidence. Ask how likely that evidence would be if each possible explanation were true. Combine these to get a <strong>posterior</strong> probability. The posterior becomes the prior for the next piece of evidence.</p>
+<p>Evidence only moves your view if it is more likely under one explanation than under the others. A signal that appears equally often in every state teaches you nothing.</p>
+
+<h2>Formulas</h2>
+<h3>Conditional and total probability</h3>
+\[ P(A \mid B) = \frac{P(A \cap B)}{P(B)} \]
+<p>Where \(P(A \cap B)\) is the probability that both happen, and \(P(B)\) is not zero.</p>
+\[ P(A) = \sum_{i=1}^{n} P(A \mid S_i)\,P(S_i) \]
+<p>Where \(S_1, \dots, S_n\) are scenarios that do not overlap and together cover every possibility.</p>
+
+<h3>Total expectation</h3>
+\[ E(X) = \sum_{i=1}^{n} E(X \mid S_i)\,P(S_i) \]
+<p>Where \(E(X \mid S_i)\) is the expected value of \(X\) within scenario \(S_i.\)</p>
+
+<h3>Total variance</h3>
+\[ \sigma^2(X) = \underbrace{\sum_{i} P(S_i)\,\sigma^2(X \mid S_i)}_{\text{within scenarios}} \]
+\[ {} + \underbrace{\sum_{i} P(S_i)\,[E(X \mid S_i) - E(X)]^2}_{\text{between scenarios}} \]
+<p>Where \(\sigma^2(X \mid S_i)\) is the variance within scenario \(S_i.\) The two lines form one formula.</p>
+<p>Covariance splits the same way: the average of the covariances within each scenario, plus the covariance between the scenario means.</p>
+<blockquote><p><strong>Verify against the official curriculum:</strong> the total variance and covariance splits are standard results, but the open sources used here do not state them in this form. They were checked by simulation instead (two million draws reproduced the example below). Check how the curriculum presents them.</p></blockquote>
+<h3>Bayes' formula</h3>
+\[ P(H \mid E) = \frac{P(E \mid H)}{P(E)}\times P(H) \]
+<p>Where \(H\) is the event of interest, \(E\) is the evidence, \(P(H)\) is the prior, \(P(E \mid H)\) is the chance of the evidence if \(H\) is true, \(P(E)\) is the total probability of the evidence, and \(P(H \mid E)\) is the posterior.</p>
+
+<h2>Worked example</h2>
+<p><strong>Scenarios.</strong> There is a 30% chance of recession. In a recession the expected equity return is −10% with standard deviation 18%. In an expansion it is 12% with standard deviation 10%.</p>
+<ol>
+<li>Expected return: \(0.3(-10) + 0.7(12) = 5.4\%.\)</li>
+<li>Within-scenario variance: \(0.3(324) + 0.7(100) = 167.2.\)</li>
+<li>Between-scenario variance: \(0.3(-15.4)^2 + 0.7(6.6)^2 = 101.64.\)</li>
+<li>Total variance: \(167.2 + 101.64 = 268.84,\) so the standard deviation is 16.4%.</li>
+</ol>
+<p>Averaging only the two variances would give a standard deviation of 12.9% and understate the risk. Not knowing <em>which</em> scenario you will face is itself a source of risk.</p>
+<p><strong>Updating.</strong> You think there is a 40% chance that a company is strong. Strong companies beat earnings forecasts 70% of the time, and weak ones 25% of the time. The company beats.</p>
+<ol>
+<li>Total probability of a beat: \(0.4(0.70) + 0.6(0.25) = 0.43.\)</li>
+<li>Posterior: \(0.4(0.70)/0.43 = 65.1\%.\)</li>
+</ol>
+<p>If it beats again next quarter, use 65.1% as the new prior. Assuming the two quarters are independent given the company's type, the posterior rises to 83.9%.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Confusing \(P(A \mid B)\) with \(P(B \mid A).\) The chance of a beat given strength is 70%; the chance of strength given a beat is 65.1%.</li>
+<li>Ignoring the prior. If few companies are strong to begin with, even good evidence leaves the posterior modest.</li>
+<li>Leaving out the between-scenario term in the variance.</li>
+<li>Using scenarios that overlap, or whose probabilities do not add to 1.</li>
+</ul>
+<p><strong>Exam habit:</strong> draw a probability tree. Multiply along the branches, add the branches that match the evidence, then divide the branch you want by that sum.</p>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>In the updating example, suppose the company misses forecasts instead. What is the probability that it is strong?</summary>
+<p>Misses have probability \(0.4(0.30) + 0.6(0.75) = 0.57.\) The posterior is \(0.12/0.57 = 21.1\%.\)</p>
+</details>
+<details>
+<summary>A signal appears 60% of the time before rallies and 60% of the time before falls. You see the signal. How should your view change?</summary>
+<p>It should not. The evidence is equally likely either way, so the posterior equals the prior.</p>
+</details>
+<details>
+<summary>Why is the total variance in the example larger than the average of the two scenario variances?</summary>
+<p>The scenario means are far apart (−10% and 12%). That spread adds uncertainty on top of the variation inside each scenario.</p>
+</details>
+<details>
+<summary>When would the between-scenario term be zero?</summary>
+<p>When every scenario has the same expected value.</p>
+</details>
+<details>
+<summary>Bonds are expected to return 4% in a recession and 1% in an expansion, with the same 30% and 70% probabilities. What is the expected bond return, and what is the sign of the covariance between the scenario means of equities and bonds?</summary>
+<p>\(0.3(4) + 0.7(1) = 1.9\%.\) The covariance is negative (−13.86), because bonds do better in the scenario where equities do worse.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/OpenIntroStat/openintro-statistics">OpenIntro Statistics</a>: ch. 3 (conditional probability, Bayes). CC BY-SA 3.0.</li>
+<li><a href="https://github.com/openstax/osbooks-introductory-statistics-bundle">OpenStax, Introductory Business Statistics 2e</a>: m54220, m54259 (probability rules, trees). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/QuantEcon/lecture-python-intro">QuantEcon, A First Course in Quantitative Economics</a>: bayes_intro (Bayesian updating). licence not stated in the repository.</li>
+<li>The total variance split was checked with a simulation written for this note.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

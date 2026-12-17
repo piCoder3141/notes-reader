@@ -1,0 +1,140 @@
+{
+ "version": 1,
+ "notes": [
+  {
+   "topic": "Quantitative Methods",
+   "module": 1,
+   "title": "QM 01 · Required returns and risk premia",
+   "path": "cfa-l1/01-quantitative-methods/01-required-returns-and-risk-premia.html",
+   "words": 893,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Quantitative Methods",
+   "module": 2,
+   "title": "QM 02 · Types of return",
+   "path": "cfa-l1/01-quantitative-methods/02-types-of-return.html",
+   "words": 868,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Quantitative Methods",
+   "module": 3,
+   "title": "QM 03 · Money-weighted, time-weighted and index returns",
+   "path": "cfa-l1/01-quantitative-methods/03-benchmarking-returns.html",
+   "words": 907,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Quantitative Methods",
+   "module": 4,
+   "title": "QM 04 · Time value of money",
+   "path": "cfa-l1/01-quantitative-methods/04-time-value-of-money.html",
+   "words": 833,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Quantitative Methods",
+   "module": 4,
+   "title": "QM 05 · Cash flow additivity and no-arbitrage",
+   "path": "cfa-l1/01-quantitative-methods/05-cash-flow-additivity.html",
+   "words": 893,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Quantitative Methods",
+   "module": 5,
+   "title": "QM 06 · Statistical characteristics of returns",
+   "path": "cfa-l1/01-quantitative-methods/06-statistical-characteristics.html",
+   "words": 977,
+   "verify_flags": 2,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Quantitative Methods",
+   "module": 6,
+   "title": "QM 07 · Distributions and their moments",
+   "path": "cfa-l1/01-quantitative-methods/07-distributions-and-moments.html",
+   "words": 909,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Quantitative Methods",
+   "module": 6,
+   "title": "QM 08 · Conditional expectations and Bayesian updating",
+   "path": "cfa-l1/01-quantitative-methods/08-conditional-expectations-and-bayes.html",
+   "words": 810,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Quantitative Methods",
+   "module": 7,
+   "title": "QM 09 · Sampling, the central limit theorem and confidence intervals",
+   "path": "cfa-l1/01-quantitative-methods/09-estimation-and-confidence-intervals.html",
+   "words": 843,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Quantitative Methods",
+   "module": 7,
+   "title": "QM 10 · Hypothesis testing",
+   "path": "cfa-l1/01-quantitative-methods/10-hypothesis-testing.html",
+   "words": 901,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Quantitative Methods",
+   "module": 8,
+   "title": "QM 11 · Portfolio risk, the efficient frontier and the CML",
+   "path": "cfa-l1/01-quantitative-methods/11-portfolio-risk-and-return.html",
+   "words": 917,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Quantitative Methods",
+   "module": 9,
+   "title": "QM 12 · Historical, bootstrap and Monte Carlo simulation",
+   "path": "cfa-l1/01-quantitative-methods/12-simulation.html",
+   "words": 925,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Quantitative Methods",
+   "module": 10,
+   "title": "QM 13 · Simple linear regression: fit and assumptions",
+   "path": "cfa-l1/01-quantitative-methods/13-regression-fit-and-assumptions.html",
+   "words": 832,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Quantitative Methods",
+   "module": 10,
+   "title": "QM 14 · Regression: inference, prediction and beta",
+   "path": "cfa-l1/01-quantitative-methods/14-regression-inference-and-capm.html",
+   "words": 863,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Quantitative Methods",
+   "module": 11,
+   "title": "QM 15 · Introduction to financial data science",
+   "path": "cfa-l1/01-quantitative-methods/15-financial-data-science.html",
+   "words": 917,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  }
+ ]
+}

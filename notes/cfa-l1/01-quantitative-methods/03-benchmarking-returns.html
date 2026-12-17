@@ -1,0 +1,117 @@
+<article data-topic="Quantitative Methods" data-level="1" data-module="3">
+<h1>QM 03 · Money-weighted, time-weighted and index returns</h1>
+<p><em>2027 Level I, Quantitative Methods, module 3 of 11: Benchmarking Returns.</em></p>
+<h2>Overview</h2>
+<p>Two investors in the same fund can earn very different returns if one added money just before a fall. Measuring the fund and measuring the investor are separate jobs. The first half of this note covers that split. The second half covers how an index decides what "the market" returned.</p>
+
+<h2>Key concepts</h2>
+<h3>Money-weighted return</h3>
+<p>The <strong>money-weighted return</strong> (MWR) is the internal rate of return on all cash flows between the investor and the portfolio. Periods with more money invested count for more. It answers: what did <em>this investor's money</em> earn?</p>
+
+<h3>Time-weighted return</h3>
+<p>The <strong>time-weighted return</strong> (TWR) cuts the history at every external cash flow, finds the return of each piece, and compounds the pieces. The size and timing of deposits drop out. It answers: what did <em>one unit of money</em> earn if it stayed in throughout?</p>
+
+<h3>Which one to use</h3>
+<ul>
+<li>Use TWR to judge a manager who does not control when clients add or withdraw money.</li>
+<li>Use MWR when the manager does control the cash flows, as in private equity, or when the investor wants a personal result.</li>
+<li>With no external flows, the two are identical.</li>
+</ul>
+
+<h3>Index weighting methods</h3>
+<dl>
+<dt>Price weighting</dt><dd>Each share counts in proportion to its price. Simple, but a high price has no economic meaning, and a share split shifts weight away from the company that splits.</dd>
+<dt>Equal weighting</dt><dd>Each share starts with the same weight. It tilts towards small companies and needs regular rebalancing, because prices drift.</dd>
+<dt>Market-capitalisation weighting</dt><dd>Weight follows price times shares outstanding. It needs little rebalancing but leans towards shares that have already risen.</dd>
+<dt>Float-adjusted weighting</dt><dd>As above, but only shares available to outside investors are counted.</dd>
+<dt>Fundamental weighting</dt><dd>Weight follows a size measure such as sales, earnings or dividends. It breaks the link with price and usually tilts towards value shares.</dd>
+</dl>
+
+<h3>Price return and total return</h3>
+<p>A <strong>price index</strong> tracks prices only. A <strong>total return index</strong> also reinvests dividends and other distributions. When dividends are positive, the total return version grows faster.</p>
+
+<h2>Formulas</h2>
+<h3>Money-weighted return</h3>
+\[ \sum_{t=0}^{T} \frac{CF_t}{(1 + r_{MW})^{t}} = 0 \]
+<p>Where \(CF_t\) is the net cash flow at time \(t\) from the investor's side (deposits negative, withdrawals and final value positive), \(T\) is the final date, and \(r_{MW}\) is the money-weighted return.</p>
+
+<h3>Time-weighted return</h3>
+\[ r_{TW} = \left[ \prod_{i=1}^{n} (1 + R_i) \right]^{1/Y} - 1 \]
+<p>Where \(R_i\) is the return in sub-period \(i,\) \(n\) is the number of sub-periods between cash flows, and \(Y\) is the total length in years. For periods under one year, report the cumulative return and do not annualise.</p>
+
+<h3>Index level</h3>
+\[ I_t = \frac{\sum_{i=1}^{N} P_{i,t}\,Q_{i,t}}{D_t} \]
+<p>Where \(P_{i,t}\) is the price of security \(i,\) \(Q_{i,t}\) is its share count in the index, \(N\) is the number of securities, and \(D_t\) is the divisor. Set every \(Q\) equal for a price-weighted index. Multiply \(Q\) by the free-float fraction for a float-adjusted one.</p>
+
+<h3>Total return index</h3>
+\[ TRI_t = TRI_{t-1}\times\frac{I_t + Inc_t}{I_{t-1}} \]
+<p>Where \(TRI\) is the total return index level, \(I\) is the price index level, and \(Inc_t\) is income for the period in index points.</p>
+
+<h2>Worked example</h2>
+<p><strong>Returns.</strong> An investor puts in 100,000. The fund gains 20% in year 1, so the balance is 120,000. She adds 130,000, taking it to 250,000. The fund then loses 10%, and she ends with 225,000.</p>
+<ol>
+<li>Time-weighted: \(\sqrt{1.20 \times 0.90} - 1 = 3.92\%\) a year.</li>
+<li>Money-weighted: solve \(-100 - \dfrac{130}{1+r} + \dfrac{225}{(1+r)^2} = 0,\) in thousands. This gives \(r = -1.52\%\) a year.</li>
+</ol>
+<p>The fund made money, but she lost money because most of her cash arrived just before the bad year.</p>
+<p><strong>Index.</strong> Three shares move as follows:</p>
+<ul>
+<li>A: 50 to 55, 100 shares, 100% float</li>
+<li>B: 20 to 18, 500 shares, 80% float</li>
+<li>C: 10 to 12, 1,000 shares, 50% float</li>
+</ul>
+<ol>
+<li>Price-weighted: \(85/80 - 1 = 6.25\%.\)</li>
+<li>Equal-weighted: \((10 - 10 + 20)/3 = 6.67\%.\)</li>
+<li>Cap-weighted: \(26{,}500/25{,}000 - 1 = 6.00\%.\)</li>
+<li>Float-adjusted: \(18{,}700/18{,}000 - 1 = 3.89\%.\)</li>
+</ol>
+<p>The same three price moves give four different "market" returns. Float adjustment matters here because half of C, the best performer, is not available to buy.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Starting a new TWR sub-period at year-end instead of at each external cash flow.</li>
+<li>Getting signs wrong in the MWR equation. From the investor's side, deposits are outflows.</li>
+<li>Treating dividends reinvested inside the fund as external flows. They are not.</li>
+<li>Letting a share split change a price-weighted index. The divisor must be reset so the index level does not move.</li>
+</ul>
+<p><strong>Calculator tip:</strong> enter the flows in the cash-flow worksheet and compute IRR for the MWR. TWR needs only multiplication and a root.</p>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>An investor adds a large sum just before a very strong year. Which is higher, MWR or TWR?</summary>
+<p>MWR. More money was exposed to the strong year, and MWR gives that year more weight.</p>
+</details>
+<details>
+<summary>After the price move in the example, the price-weighted index is \(85/3 = 28.33.\) Share A then splits 2-for-1. What is the new divisor?</summary>
+<p>A now trades at 27.50, so the prices sum to 57.50. The level must stay at 28.33, so the divisor is \(57.50/28.33 = 2.03.\)</p>
+</details>
+<details>
+<summary>Why does an equal-weighted index need more trading than a cap-weighted one?</summary>
+<p>Price moves push its weights away from equality, so winners must be sold and losers bought at each rebalance. Cap weights move with prices by themselves.</p>
+</details>
+<details>
+<summary>Which return measure suits a pension fund manager whose client decides all contributions?</summary>
+<p>TWR, because it removes the effect of cash flows that the manager does not control.</p>
+</details>
+<details>
+<summary>A price index rises 4% in a year when its members pay dividends. Is the total return index up by more or less than 4%?</summary>
+<p>More. It includes the reinvested dividends as well as the price change.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00101 (internal rate of return). CC BY-NC-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Rate_of_return">Rate of return</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Time-weighted_return">Time-weighted return</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Stock_market_index">Stock market index</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://www.spglobal.com/spdji/en/documents/methodologies/methodology-index-math.pdf">S&amp;P Dow Jones Indices, Index Mathematics Methodology</a>. © S&amp;P Dow Jones Indices, all rights reserved.</li>
+<li><a href="https://github.com/numpy/numpy-financial">numpy-financial</a>. Used to recompute results. BSD licence.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

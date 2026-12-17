@@ -1,0 +1,112 @@
+<article data-topic="Quantitative Methods" data-level="1" data-module="9">
+<h1>QM 12 · Historical, bootstrap and Monte Carlo simulation</h1>
+<p><em>2027 Level I, Quantitative Methods, module 9 of 11: Simulation of Financial Asset Prices and Returns.</em></p>
+<h2>Overview</h2>
+<p>Some questions have no neat formula. What is the worst 5% outcome of a strategy with changing weights? What is an option worth if its payoff depends on the whole price path? Simulation answers by generating many possible outcomes and counting. The three methods here differ in one thing: where the random outcomes come from.</p>
+
+<h2>Key concepts</h2>
+<h3>Historical simulation</h3>
+<p>Apply actual past returns to today's portfolio, one period at a time, and study the results. No distribution is assumed, so fat tails and skew in the record are kept.</p>
+<p>Its weakness is that it knows only what happened in the window you chose. An event that has not occurred cannot appear.</p>
+
+<h3>Bootstrap resampling</h3>
+<p>Treat your one sample as if it were the population. Draw a new sample of the <em>same size, with replacement</em>, calculate the statistic, and repeat thousands of times. The spread of those results estimates the statistic's standard error.</p>
+<ul>
+<li>It is useful when there is no formula for the standard error, as for a median or a Sharpe ratio.</li>
+<li>It cannot repair a small or unrepresentative sample.</li>
+<li>The plain version assumes independent observations. If returns are related over time, resample <em>blocks</em> of consecutive returns instead.</li>
+</ul>
+<p>The older <strong>jackknife</strong> leaves out one observation at a time, without replacement. It gives the same answer every time, while two bootstrap runs differ slightly.</p>
+
+<h3>Monte Carlo simulation</h3>
+<p>Choose a model and its parameters, draw random numbers from it, and turn them into prices or payoffs. The steps are:</p>
+<ol>
+<li>Define the quantity you want, such as an option value or the chance of a shortfall.</li>
+<li>Specify the model for the risk factors, for example lognormal prices.</li>
+<li>Set the parameters and the time grid.</li>
+<li>Draw random values and build one path.</li>
+<li>Calculate the result for that path.</li>
+<li>Repeat many times. Average the results, or read off percentiles.</li>
+</ol>
+<p>It can test scenarios that history never showed, and it handles path-dependent payoffs. But the output is only as good as the model, and it gives estimates instead of exact answers.</p>
+
+<h3>Spreadsheet building blocks</h3>
+<p>These functions exist in both Excel and Google Sheets:</p>
+<dl>
+<dt><code>RAND()</code></dt><dd>A uniform random number between 0 and 1.</dd>
+<dt><code>NORM.INV(RAND(), mean, sd)</code></dt><dd>A random draw from a normal distribution.</dd>
+<dt><code>INDEX(range, RANDBETWEEN(1, n))</code></dt><dd>One bootstrap draw from a list of \(n\) returns.</dd>
+<dt><code>PERCENTILE.INC(range, 0.05)</code></dt><dd>The 5th percentile of the simulated results.</dd>
+</dl>
+<p>Random cells recalculate whenever the sheet changes. Paste them as values to keep a run.</p>
+
+<h2>Formulas</h2>
+<h3>Simulated lognormal price</h3>
+\[ S_{t+\Delta t} = S_t \exp\left[\left(\mu - \tfrac{1}{2}\sigma^2\right)\Delta t + \sigma\sqrt{\Delta t}\;Z\right] \]
+<p>Where \(S_t\) is the price now, \(\Delta t\) is the step in years, \(\mu\) is the annual expected growth rate (continuously compounded), \(\sigma\) is annual volatility, and \(Z\) is a standard normal draw.</p>
+
+<h3>Monte Carlo estimate and its error</h3>
+\[ \hat{\theta} = \frac{1}{M}\sum_{m=1}^{M} g_m \]
+\[ SE = \frac{s_g}{\sqrt{M}} \]
+<p>Where \(g_m\) is the result of trial \(m,\) \(M\) is the number of trials, and \(s_g\) is the standard deviation of the results.</p>
+
+<h3>Bootstrap standard error</h3>
+\[ SE_{boot} = \sqrt{\frac{1}{B - 1}\sum_{b=1}^{B}\left(\hat{\theta}_b - \bar{\theta}\right)^2} \]
+<p>Where \(\hat{\theta}_b\) is the statistic from resample \(b,\) \(\bar{\theta}\) is the average of all the resampled statistics, and \(B\) is the number of resamples.</p>
+
+<h2>Worked example</h2>
+<p><strong>One Monte Carlo step.</strong> A price of 100 has expected growth of 8% and volatility of 20% a year. The step is one month and the random draw is \(Z = 0.5.\)</p>
+<ol>
+<li>Drift: \((0.08 - 0.02)/12 = 0.0050.\)</li>
+<li>Shock: \(0.20 \times \sqrt{1/12} \times 0.5 = 0.0289.\)</li>
+<li>New price: \(100 \times e^{0.0339} = 103.44.\)</li>
+</ol>
+<p><strong>One bootstrap draw.</strong> The sample returns are 2, −1, 4, 0 and 5, with mean 2.0. The random positions are 3, 3, 1, 5 and 2. The resample is 4, 4, 2, 5, −1, with mean 2.8. Note that 4 appears twice and 0 not at all.</p>
+<p>With only five observations there are \(5^5 = 3{,}125\) possible ordered resamples, so the exact answer can be listed. The standard deviation of all those means is 1.02. The textbook formula \(s/\sqrt{n}\) gives 1.14. They differ because the bootstrap treats the sample as the population and so uses a divisor of \(n.\) The gap disappears as \(n\) grows.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Resampling without replacement. A full-size draw without replacement just shuffles the same data.</li>
+<li>Thinking more resamples add information. They reduce simulation noise, but the original sample still sets the limit.</li>
+<li>Treating Monte Carlo output as proof. It repeats the assumptions you put in.</li>
+<li>Using the real-world growth rate to price an option. Pricing uses the risk-free rate; risk and planning studies use expected returns.</li>
+</ul>
+<blockquote><p><strong>Verify against the official curriculum:</strong> the 2027 module is described as teaching these methods in Excel and Google Sheets. Check which functions it uses, because percentile functions differ in how they interpolate.</p></blockquote>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A run of 10,000 trials has a payoff standard deviation of 14.2. What is the standard error, and how many trials would halve it?</summary>
+<p>\(14.2/\sqrt{10{,}000} = 0.142.\) Halving it takes four times as many trials: 40,000.</p>
+</details>
+<details>
+<summary>Which method cannot produce a loss bigger than any single-period loss in its data set, for a fixed portfolio over one period?</summary>
+<p>Historical simulation. Single draws in a plain bootstrap have the same limit. Monte Carlo does not.</p>
+</details>
+<details>
+<summary>Why would you resample blocks of returns instead of single returns?</summary>
+<p>To keep patterns over time, such as volatility clustering. Drawing single returns destroys them.</p>
+</details>
+<details>
+<summary>In the Monte Carlo example, the next draw is \(Z = -1.2,\) starting again from 100. What is the price?</summary>
+<p>\(100 \times \exp(0.005 - 0.0577 \times 1.2) = 93.77.\)</p>
+</details>
+<details>
+<summary>An analyst wants a standard error for a sample Sharpe ratio and has 10 years of monthly data but no formula. Which method fits best?</summary>
+<p>The bootstrap. It estimates the sampling variation of almost any statistic from the sample itself.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://www.cfainstitute.org/sites/default/files/curriculum-update-2027.pdf">CFA Institute, 2027 curriculum update</a>. © CFA Institute, public page. Used for scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Bootstrapping_(statistics)">Bootstrapping (statistics)</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/QuantEcon/lecture-python-intro">QuantEcon, A First Course in Quantitative Economics</a>: monte_carlo (lognormal paths, option pricing). licence not stated in the repository.</li>
+<li><a href="https://github.com/openstax/osbooks-introductory-statistics-bundle">OpenStax, Introductory Business Statistics 2e</a>: m54534 (standard error). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/scipy/scipy">SciPy documentation in code</a>. Used to recompute results. BSD licence.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

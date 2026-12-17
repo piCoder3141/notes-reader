@@ -1,0 +1,118 @@
+<article data-topic="Quantitative Methods" data-level="1" data-module="11">
+<h1>QM 15 · Introduction to financial data science</h1>
+<p><em>2027 Level I, Quantitative Methods, module 11 of 11: Introduction to Financial Data Science.</em></p>
+<h2>Overview</h2>
+<p>Investment firms now use data that is too large or too messy for a spreadsheet, and models that learn patterns instead of being told them. This module is descriptive. You need the vocabulary, a sense of which tool suits which job, and a clear view of what goes wrong.</p>
+
+<h2>Key concepts</h2>
+<h3>Big data</h3>
+<p>Big data is usually described by a few Vs:</p>
+<dl>
+<dt>Volume</dt><dd>The quantity of data.</dd>
+<dt>Velocity</dt><dd>How fast it arrives, up to real time.</dd>
+<dt>Variety</dt><dd>The mix of formats: structured tables, semi-structured web pages, and unstructured text, images or audio.</dd>
+<dt>Veracity</dt><dd>How far the data can be trusted.</dd>
+</dl>
+<p><strong>Alternative data</strong> comes from outside the usual filings and price feeds. Examples are card transactions, satellite images, web traffic and social media posts. Before using it, check that it was collected legally, respects privacy, and covers enough history to test.</p>
+
+<h3>Artificial intelligence and machine learning</h3>
+<p><strong>Artificial intelligence</strong> is the broad aim of getting computers to do tasks that normally need human judgement. <strong>Machine learning</strong> is one route: the program improves by finding patterns in data instead of following fixed rules.</p>
+<dl>
+<dt>Supervised learning</dt><dd>Trained on examples with known answers. Predicting default from past loans is a <em>classification</em> task. Predicting a return is a <em>regression</em> task.</dd>
+<dt>Unsupervised learning</dt><dd>No answers are given. The program looks for structure, such as groups of shares that behave alike.</dd>
+<dt>Reinforcement learning</dt><dd>Learns by trial and error from rewards. Trade execution is one use.</dd>
+<dt>Deep learning</dt><dd>Uses neural networks with many layers. It can serve any of the types above and is strong on images, speech and text.</dd>
+</dl>
+
+<h3>Language models</h3>
+<p><strong>Natural language processing</strong> turns text or speech into something a computer can analyse, such as a sentiment score for an earnings call. A <strong>large language model</strong> is trained on huge amounts of text to predict what comes next. That lets it summarise, translate, answer questions and draft code. It can also state false things fluently, so its output must be checked against sources.</p>
+
+<h3>Uses in finance</h3>
+<ul>
+<li>Investment research: finding signals and screening documents</li>
+<li>Trading: cutting market impact and choosing how to execute orders</li>
+<li>Risk management: stress tests, model checks and early warnings</li>
+<li>Credit and insurance: scoring and pricing</li>
+<li>Operations and compliance: fraud detection, surveillance and data quality checks</li>
+<li>Client service: automated advice and support</li>
+</ul>
+
+<h3>Overfitting</h3>
+<p>An <strong>overfitted</strong> model has learned the noise in its training data as well as the pattern, so it fails on new data. An <strong>underfitted</strong> model is too simple to catch the pattern at all. The main defence is to split the data:</p>
+<ul>
+<li><strong>Training set:</strong> fits the model.</li>
+<li><strong>Validation set:</strong> tunes it and compares versions.</li>
+<li><strong>Test set:</strong> used once, at the end, to judge performance on unseen data.</li>
+</ul>
+<p>With time series, split by date. Random splits let the model learn from the future.</p>
+
+<h3>Risks</h3>
+<ul>
+<li><strong>Black box:</strong> results that nobody can explain are hard to audit or defend.</li>
+<li><strong>Bias:</strong> a model trained on skewed data repeats the skew.</li>
+<li><strong>Concentration:</strong> many firms relying on a few outside suppliers creates a shared weak point.</li>
+<li><strong>Crowding:</strong> similar models can act alike and make market moves larger.</li>
+<li><strong>Privacy and security:</strong> personal or confidential data may leak.</li>
+</ul>
+<blockquote><p><strong>Verify against the official curriculum:</strong> the list of Vs, the AI definitions and the way learning types are grouped vary between publishers. The sources used here confirm the uses and risks better than the definitions, so learn the official wording.</p></blockquote>
+<h2>Formulas</h2>
+<p>The outline asks for description, so these are background. They help when a question compares two classifiers.</p>
+\[ Precision = \frac{TP}{TP + FP} \]
+\[ Recall = \frac{TP}{TP + FN} \]
+\[ Accuracy = \frac{TP + TN}{TP + TN + FP + FN} \]
+<p>Where \(TP\) and \(TN\) are correct positive and negative calls, \(FP\) is false alarms, and \(FN\) is missed cases.</p>
+
+<h2>Worked example</h2>
+<p>A model screens 200 loans for default. 60 loans really default. The model flags 50, and 40 of those flags are right.</p>
+<ol>
+<li>\(TP = 40,\) \(FP = 10,\) \(FN = 20\) and \(TN = 130.\)</li>
+<li>Precision: \(40/50 = 80\%.\) Four in five flags are right.</li>
+<li>Recall: \(40/60 = 66.7\%.\) One default in three is missed.</li>
+<li>Accuracy: \(170/200 = 85\%.\)</li>
+</ol>
+<p>Which matters more depends on cost. If a missed default costs far more than an extra review, favour recall. Accuracy can mislead when defaults are rare: if only 10 of 200 loans defaulted, a model that flags nothing would still be 95% accurate.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Saying unsupervised learning needs no data. It needs no <em>labels</em>.</li>
+<li>Judging a model by its result on the training data.</li>
+<li>Reusing the test set until the result looks good. It then becomes training data.</li>
+<li>Treating more data as better data. A large biased sample is still biased.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A fund wants to sort 2,000 shares into groups that trade alike, with no groups defined beforehand. Which type of learning fits?</summary>
+<p>Unsupervised learning, specifically clustering.</p>
+</details>
+<details>
+<summary>A model predicts 92% of direction changes correctly in training and 51% on new data. What is the likely problem?</summary>
+<p>Overfitting. It learned noise that does not repeat.</p>
+</details>
+<details>
+<summary>Is a stream of photographs of car parks structured or unstructured data? What might it be used for?</summary>
+<p>Unstructured. It could be used to estimate shop visits before sales are reported.</p>
+</details>
+<details>
+<summary>Why is a random train/test split a poor choice for daily price data?</summary>
+<p>Days after the test date end up in the training set, so the model sees the future. Split by date instead.</p>
+</details>
+<details>
+<summary>An analyst uses a large language model to summarise a filing. What is the key control?</summary>
+<p>Check the figures and claims against the filing itself. The model can produce statements that sound right but are false.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://www.cfainstitute.org/sites/default/files/curriculum-update-2027.pdf">CFA Institute, 2027 curriculum update</a>. © CFA Institute, public page. Used for scope only.</li>
+<li><a href="https://www.fsb.org/2017/11/artificial-intelligence-and-machine-learning-in-financial-service/">Financial Stability Board, AI and machine learning in financial services (2017)</a>. © FSB. Summary page only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00004 (data and technology). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/scikit-learn/scikit-learn">scikit-learn</a>. Used to recompute results. BSD licence.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

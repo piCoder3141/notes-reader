@@ -5,6 +5,86 @@
    "path": "Welcome.md",
    "sha": "dfbf75ea62ad75028e693eee8a4c5a3b0224e773",
    "size": 1612
+  },
+  {
+   "path": "cfa-l1/00-start-here.html",
+   "sha": "e36a52453ae7ad18d6356592473627842f421c70",
+   "size": 3172
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/01-required-returns-and-risk-premia.html",
+   "sha": "65229ce8d310eeb5b4141a11689991c4895109dd",
+   "size": 7879
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/02-types-of-return.html",
+   "sha": "7274c3ace44d829dc3f712ed21c6b2a7fcad8cf1",
+   "size": 8061
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/03-benchmarking-returns.html",
+   "sha": "40d4c84fb05751338f75a6962ab8b24a748bbab7",
+   "size": 8345
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/04-time-value-of-money.html",
+   "sha": "935b9f0cedd6bd1bb56909b0f3ec2d2fb844fc37",
+   "size": 7550
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/05-cash-flow-additivity.html",
+   "sha": "41b68266f8cdf79bb7c2cc79b61ef1e57eb52697",
+   "size": 7918
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/06-statistical-characteristics.html",
+   "sha": "463e3c7c5826e9d7282f3f1f3cf1907e7e5bced6",
+   "size": 9567
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/07-distributions-and-moments.html",
+   "sha": "4aea22da716beae6845ee20f9178c9e35470dc51",
+   "size": 8890
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/08-conditional-expectations-and-bayes.html",
+   "sha": "d2f2bace38f9cb705522dffaf6562a6dbac5e5bd",
+   "size": 7739
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/09-estimation-and-confidence-intervals.html",
+   "sha": "9ad963f9c8ed58ed4316710b65b7992539bba5ed",
+   "size": 7921
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/10-hypothesis-testing.html",
+   "sha": "53c627f8bfe3ef676d13f35b554b11c423e71f88",
+   "size": 8427
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/11-portfolio-risk-and-return.html",
+   "sha": "541f83b17b49bcc351175d4806fa19de2bb6e9a1",
+   "size": 8569
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/12-simulation.html",
+   "sha": "8724aaafb854c33847b749efb2598b3560bad26d",
+   "size": 8507
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/13-regression-fit-and-assumptions.html",
+   "sha": "37500ad4427d90c91e35977f06ad1bb5aeab83b2",
+   "size": 8106
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/14-regression-inference-and-capm.html",
+   "sha": "19b76f529bc39e5aa1ed6b520a3938468c9aba21",
+   "size": 8407
+  },
+  {
+   "path": "cfa-l1/01-quantitative-methods/15-financial-data-science.html",
+   "sha": "4ab8a67a9ca1a3f63e4e632a58ac479f63982859",
+   "size": 8318
   }
  ]
 }

@@ -1,0 +1,136 @@
+<article data-topic="Quantitative Methods" data-level="1" data-module="7">
+<h1>QM 10 · Hypothesis testing</h1>
+<p><em>2027 Level I, Quantitative Methods, module 7 of 11: Estimation and Hypothesis Testing.</em></p>
+<h2>Overview</h2>
+<p>A hypothesis test asks whether a sample result is too unusual to blame on chance. You assume a claim is true, work out how surprising the data would be, and reject the claim if the surprise passes a limit you set beforehand.</p>
+
+<h2>Key concepts</h2>
+<h3>The steps</h3>
+<ol>
+<li>State the null \(H_0\) and the alternative \(H_a.\) The null always contains the equality.</li>
+<li>Choose the test statistic and its distribution.</li>
+<li>Set the significance level \(\alpha.\)</li>
+<li>State the decision rule.</li>
+<li>Collect the data and calculate the statistic.</li>
+<li>Decide, then ask whether the result matters economically.</li>
+</ol>
+
+<h3>One tail or two</h3>
+<p>Use a two-sided test for "is it different from". Use a one-sided test for "is it greater than" or "is it less than". What you hope to show usually goes in the alternative.</p>
+
+<h3>Errors and power</h3>
+<dl>
+<dt>Type I error</dt><dd>Rejecting a true null. Its probability is \(\alpha,\) the significance level.</dd>
+<dt>Type II error</dt><dd>Failing to reject a false null. Its probability is \(\beta.\)</dd>
+<dt>Power</dt><dd>The chance of rejecting a false null: \(1 - \beta.\)</dd>
+</dl>
+<p>For a fixed sample size, lowering \(\alpha\) raises \(\beta.\) Only a larger sample reduces both.</p>
+
+<h3>The p-value</h3>
+<p>The p-value is the chance of a result at least as extreme as yours <em>if the null is true</em>. It is also the smallest significance level at which you would reject. Reject when the p-value is below \(\alpha.\)</p>
+
+<h3>Parametric or nonparametric</h3>
+<p>Parametric tests make assumptions about the distribution and test a parameter such as a mean. Nonparametric tests use ranks or signs. Choose them when:</p>
+<ul>
+<li>the data are far from normal and the sample is small</li>
+<li>outliers would dominate a mean</li>
+<li>the data are ranks</li>
+<li>the question is not about a parameter.</li>
+</ul>
+<p>They need fewer assumptions, but have less power when the parametric assumptions do hold. Common pairs are:</p>
+<ul>
+<li>one-sample or paired t-test: Wilcoxon signed-rank test</li>
+<li>two-sample t-test: Mann-Whitney U test</li>
+<li>Pearson correlation: Spearman rank correlation.</li>
+</ul>
+
+<h2>Formulas</h2>
+<h3>Single mean</h3>
+\[ t = \frac{\bar{X} - \mu_0}{s/\sqrt{n}} \qquad df = n - 1 \]
+<p>Where \(\mu_0\) is the hypothesised mean, and \(\bar{X},\) \(s\) and \(n\) are the sample mean, standard deviation and size.</p>
+
+<h3>Two means, independent samples</h3>
+\[ t = \frac{(\bar{X}_1 - \bar{X}_2) - d_0}{\sqrt{s_p^2/n_1 + s_p^2/n_2}} \]
+\[ s_p^2 = \frac{(n_1 - 1)s_1^2 + (n_2 - 1)s_2^2}{n_1 + n_2 - 2} \]
+<p>Where \(d_0\) is the hypothesised difference, often zero, and \(s_p^2\) is the pooled variance. It assumes equal population variances and has \(n_1 + n_2 - 2\) degrees of freedom.</p>
+
+<h3>Paired differences</h3>
+\[ t = \frac{\bar{d} - \mu_{d0}}{s_d/\sqrt{n}} \qquad df = n - 1 \]
+<p>Where \(\bar{d}\) and \(s_d\) are the mean and standard deviation of the paired differences, \(\mu_{d0}\) is the hypothesised mean difference, and \(n\) is the number of <em>pairs</em>.</p>
+
+<h3>Variances</h3>
+\[ \chi^2 = \frac{(n - 1)s^2}{\sigma_0^2} \]
+\[ F = \frac{s_1^2}{s_2^2} \]
+<p>Where \(\sigma_0^2\) is the hypothesised variance. Chi-square has \(n - 1\) degrees of freedom. \(F\) has \(n_1 - 1\) and \(n_2 - 1.\)</p>
+
+<h3>Correlation</h3>
+\[ t = \frac{r\sqrt{n - 2}}{\sqrt{1 - r^2}} \qquad df = n - 2 \]
+<p>Where \(r\) is the sample correlation. The same form is used for Spearman's \(r_s\) in large samples.</p>
+\[ r_s = 1 - \frac{6\sum d_i^2}{n(n^2 - 1)} \]
+<p>Where \(d_i\) is the difference between the two ranks of observation \(i.\) Valid only with no tied ranks.</p>
+
+<h3>Independence in a table</h3>
+\[ \chi^2 = \sum \frac{(O - E)^2}{E} \]
+<p>Where \(O\) is the observed count and \(E\) is the expected count (row total times column total, over the grand total). With \(R\) rows and \(C\) columns, \(df = (R - 1)(C - 1).\)</p>
+
+<h2>Worked example</h2>
+<p>A manager claims to beat a benchmark. Over 25 months, the mean excess return is 0.6% with standard deviation 2.0%. Test whether the true mean differs from zero at 5%.</p>
+<ol>
+<li>\(H_0: \mu = 0\) and \(H_a: \mu \ne 0.\)</li>
+<li>\(t = 0.6/(2.0/\sqrt{25}) = 1.50,\) with 24 degrees of freedom.</li>
+<li>Critical values: \(\pm 2.064.\)</li>
+<li>1.50 lies between them, so do not reject. The two-sided p-value is 0.147.</li>
+</ol>
+<p>This does not prove the manager has no skill. If the true mean really were 0.6%, and returns were normal, this test would detect it only about 30% of the time. With 100 months, power would rise to about 84%.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Saying "accept the null". Say "fail to reject".</li>
+<li>Reading the p-value as the chance that the null is true.</li>
+<li>Using the two-sample test on paired data, such as two funds over the same months.</li>
+<li>Running many tests and reporting the best one. With 20 independent tests at 5% and no real effects, the chance of at least one false positive is 64%.</li>
+<li>Treating statistical significance as profit. Costs, taxes and risk still count.</li>
+</ul>
+<blockquote><p><strong>Verify against the official curriculum:</strong> the table of nonparametric pairings and the large-sample t-test for Spearman's coefficient are summarised from general statistics sources. Check which tests the 2027 module names.</p></blockquote>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A correlation of 0.35 comes from 40 observations. Is it significant at 5%, two-sided? The critical value is 2.024.</summary>
+<p>\(t = 0.35\sqrt{38}/\sqrt{1 - 0.1225} = 2.30.\) This is above 2.024, so reject the null of zero correlation.</p>
+</details>
+<details>
+<summary>Two analysts rank six funds. The ranks are 1, 2, 3, 4, 5, 6 and 2, 1, 4, 3, 6, 5. What is Spearman's coefficient?</summary>
+<p>Every rank difference is 1 in size, so \(\sum d_i^2 = 6.\) \(r_s = 1 - 36/210 = 0.83.\)</p>
+</details>
+<details>
+<summary>A sample of 30 has variance 36. Test \(H_0: \sigma^2 \le 25\) at 5%. The critical chi-square value is 42.56.</summary>
+<p>\(\chi^2 = 29 \times 36/25 = 41.76.\) This is below 42.56, so fail to reject.</p>
+</details>
+<details>
+<summary>You cut the significance level from 5% to 1% without changing the sample. What happens to the chance of each type of error?</summary>
+<p>Type I error falls. Type II error rises, so power falls.</p>
+</details>
+<details>
+<summary>Two funds are measured over the same 60 months. Which test of equal mean returns fits best?</summary>
+<p>A paired t-test on the monthly differences. The same market moves affect both funds, so the samples are not independent.</p>
+</details>
+<details>
+<summary>A test gives a p-value of 0.03. What do you decide at the 5% and 1% levels?</summary>
+<p>Reject at 5%. Do not reject at 1%.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-introductory-statistics-bundle">OpenStax, Introductory Business Statistics 2e</a>: m55606 to m55610, m55674, m55694, m55697, m55703, m55726, m64421. CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/OpenIntroStat/openintro-statistics">OpenIntro Statistics</a>: ch. 5, 6 and 7 (tests, power). CC BY-SA 3.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient">Spearman's rank correlation coefficient</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/scipy/scipy">SciPy documentation in code</a>. Used to recompute results. BSD licence.</li>
+<li><a href="https://github.com/statsmodels/statsmodels">statsmodels</a>. Used to recompute results. BSD licence.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

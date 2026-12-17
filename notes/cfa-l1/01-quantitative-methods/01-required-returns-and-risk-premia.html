@@ -1,0 +1,114 @@
+<article data-topic="Quantitative Methods" data-level="1" data-module="1">
+<h1>QM 01 · Required returns and risk premia</h1>
+<p><em>2027 Level I, Quantitative Methods, module 1 of 11: Returns of Financial Assets and Instruments.</em></p>
+<h2>Overview</h2>
+<p>An interest rate or a required return is a price with several parts. Part of it pays you for waiting, part for lost purchasing power, and the rest for risks you would rather not carry. This note breaks a return into those parts and shows how to add and remove them.</p>
+
+<h2>Key concepts</h2>
+<h3>Three ways to read the same number</h3>
+<p>Suppose 100 today is worth 106 in a year. The 6% can be read in three ways:</p>
+<dl>
+<dt>Required rate of return</dt><dd>The lowest return an investor will accept before committing money.</dd>
+<dt>Discount rate</dt><dd>The rate that converts a future amount into its value today.</dd>
+<dt>Opportunity cost</dt><dd>The return given up on the next best use of the money.</dd>
+</dl>
+<p>Which word you use depends on the question. The arithmetic does not change.</p>
+
+<h3>Expected, required and realised returns</h3>
+<ul>
+<li><strong>Expected return</strong> is a forecast: the probability-weighted average of what might happen.</li>
+<li><strong>Required return</strong> is a hurdle set by the risks taken.</li>
+<li><strong>Realised return</strong> is what actually happened.</li>
+</ul>
+<p>If the expected return is above the required return, the asset looks cheap. If it is below, the asset looks expensive. A realised return that misses both says little about whether the decision was sound.</p>
+
+<h3>The building blocks</h3>
+<dl>
+<dt>Real risk-free rate</dt><dd>Compensation for postponing consumption, with no inflation and no default risk.</dd>
+<dt>Inflation premium</dt><dd>Compensation for the average inflation expected over the life of the investment.</dd>
+<dt>Default risk premium</dt><dd>Compensation for the chance of late, partial or missing payment.</dd>
+<dt>Liquidity premium</dt><dd>Compensation for having to accept a worse price if you need to sell quickly.</dd>
+<dt>Maturity premium</dt><dd>Compensation for the greater price sensitivity of long-dated debt to rate changes.</dd>
+<dt>Equity risk premium</dt><dd>The extra return investors want for holding shares instead of a risk-free asset.</dd>
+</dl>
+<p>A short-term government bill is the usual stand-in for the <strong>nominal risk-free rate</strong>. It already includes expected inflation, so it is not a real rate.</p>
+
+<h2>Formulas</h2>
+<h3>Nominal risk-free rate</h3>
+\[ 1 + r_{nom} = (1 + r_{real})(1 + \pi) \]
+<p>Where \(r_{nom}\) is the nominal risk-free rate, \(r_{real}\) is the real risk-free rate, and \(\pi\) is expected inflation.</p>
+\[ r_{nom} \approx r_{real} + \pi \]
+<p>Same symbols. The approximation drops the cross term \(r_{real} \times \pi,\) which is small when both rates are small.</p>
+
+<h3>Required return on a risky asset</h3>
+\[ r = r_{nom} + RP_1 + RP_2 + \dots + RP_k \]
+<p>Where \(r\) is the required return and each \(RP_j\) is one risk premium, such as default, liquidity or maturity.</p>
+
+<h3>Real return earned</h3>
+\[ r_{real\,earned} = \frac{1 + R}{1 + \pi} - 1 \]
+<p>Where \(R\) is the nominal return earned and \(\pi\) is the inflation that actually occurred.</p>
+
+<h3>After-tax real return</h3>
+\[ r_{after\text{-}tax\,real} = \frac{1 + R(1 - t)}{1 + \pi} - 1 \]
+<p>Where \(t\) is the tax rate on the nominal return. Tax applies to the nominal return, so remove tax first and inflation second.</p>
+<blockquote><p><strong>Verify against the official curriculum:</strong> textbooks differ on whether to add or compound these pieces. OpenStax subtracts inflation from the nominal rate, while the exact link is the ratio above. Use the compounded form when a question gives enough precision to tell the answers apart, and check which form the curriculum uses for risk premiums.</p></blockquote>
+<h2>Worked example</h2>
+<p>The real risk-free rate is 1.2% and expected inflation is 2.5%. A five-year corporate bond carries premiums of 1.1% for default, 0.4% for maturity and 0.3% for liquidity.</p>
+<ol>
+<li>Nominal risk-free rate: \(1.012 \times 1.025 - 1 = 3.73\%.\) Simple addition gives 3.70%.</li>
+<li>Total risk premium: \(1.1 + 0.4 + 0.3 = 1.8\%.\)</li>
+<li>Required return: \(3.73 + 1.80 = 5.53\%.\)</li>
+</ol>
+<p>Now suppose an investor earns 7.0% in a year when inflation is 2.5% and tax is 20%.</p>
+<ol>
+<li>Real return before tax: \(1.07 / 1.025 - 1 = 4.39\%.\)</li>
+<li>Nominal return after tax: \(7.0\% \times (1 - 0.20) = 5.6\%.\)</li>
+<li>Real return after tax: \(1.056 / 1.025 - 1 = 3.02\%.\)</li>
+</ol>
+<p>Tax takes 1.37 percentage points of real return, close to a third of the total. That is more than the 20% headline rate, because the inflation part of the return is taxed too.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Calling a Treasury bill yield a real rate. It is nominal.</li>
+<li>Adding an inflation premium to a rate that is already nominal, which counts inflation twice.</li>
+<li>Using realised inflation to build a required return. Required returns use <em>expected</em> inflation.</li>
+<li>Comparing two bonds that differ in maturity, liquidity and credit quality, then calling the whole yield gap a default premium.</li>
+<li>Adjusting for inflation before tax. The order matters.</li>
+</ul>
+<p><strong>Exam habit:</strong> to isolate one premium, find two securities that match on everything except that one risk, and take the difference in yield.</p>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Two bonds from the same issuer have the same maturity. One trades rarely and yields 0.6% more. Which premium does the gap measure?</summary>
+<p>The liquidity premium. Issuer and maturity match, so default and maturity risk are the same for both bonds.</p>
+</details>
+<details>
+<summary>The real risk-free rate is 1.2%, expected inflation is 2.5% and the total risk premium is 1.8%. What is the required return if all three are compounded?</summary>
+<p>\(1.012 \times 1.025 \times 1.018 - 1 = 5.60\%.\) Adding the premium instead of compounding it gives 5.53%.</p>
+</details>
+<details>
+<summary>An investor earns 3% nominal while inflation runs at 4%. Is the real return positive?</summary>
+<p>No. \(1.03 / 1.04 - 1 = -0.96\%.\) Money grew but purchasing power fell.</p>
+</details>
+<details>
+<summary>Why can an asset with a high expected return still be unattractive?</summary>
+<p>Because its required return may be higher still. Attractiveness depends on the gap between the two, not on the expected return alone.</p>
+</details>
+<details>
+<summary>Expected inflation rises while the real risk-free rate and all risk premiums stay the same. What happens to nominal required returns and to the prices of existing fixed-rate bonds?</summary>
+<p>Nominal required returns rise. Existing bonds pay fixed cash flows, so discounting them at a higher rate lowers their prices.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00021 (interest rates). CC BY-NC-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Rate_of_return">Rate of return</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li>The exact link between real and nominal rates was derived for this note.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

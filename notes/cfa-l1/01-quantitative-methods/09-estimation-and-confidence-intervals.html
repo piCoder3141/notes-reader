@@ -1,0 +1,114 @@
+<article data-topic="Quantitative Methods" data-level="1" data-module="7">
+<h1>QM 09 · Sampling, the central limit theorem and confidence intervals</h1>
+<p><em>2027 Level I, Quantitative Methods, module 7 of 11: Estimation and Hypothesis Testing.</em></p>
+<h2>Overview</h2>
+<p>You almost never see a whole population of returns. You see a sample, and you use it to estimate something you cannot observe. This note explains how samples are drawn, why averages behave so well, and how to report an estimate honestly with a range around it.</p>
+
+<h2>Key concepts</h2>
+<h3>Sampling methods</h3>
+<dl>
+<dt>Simple random</dt><dd>Every member of the population has the same chance of selection.</dd>
+<dt>Systematic</dt><dd>Every \(k\)-th member is chosen from a list.</dd>
+<dt>Stratified random</dt><dd>The population is split into groups, and a random sample is taken from <em>each</em> group in proportion to its size. Bond index tracking often works this way, with groups based on maturity, sector and rating.</dd>
+<dt>Cluster</dt><dd>The population is split into clusters that each resemble the whole, and only <em>some</em> clusters are sampled. It is cheaper but usually less precise.</dd>
+<dt>Convenience and judgmental</dt><dd>Non-probability methods, based on ease of access or expert choice. Both risk bias.</dd>
+</dl>
+
+<h3>Biases to recognise</h3>
+<ul>
+<li><strong>Data snooping:</strong> searching the same data until something looks significant.</li>
+<li><strong>Sample selection bias:</strong> leaving out part of the population. Survivorship bias, where failed funds vanish from a database, is the classic case.</li>
+<li><strong>Look-ahead bias:</strong> using information that was not available at the time.</li>
+<li><strong>Time-period bias:</strong> relying on a window that is too short or too unusual.</li>
+</ul>
+
+<h3>Central limit theorem</h3>
+<p>Take random samples of size \(n\) from a population with mean \(\mu\) and finite variance \(\sigma^2.\) When \(n\) is large, the sample mean is approximately normal with mean \(\mu\) and variance \(\sigma^2/n.\) The population itself does not need to be normal. A common rule of thumb is \(n \ge 30,\) though heavily skewed data need more.</p>
+
+<h3>Good estimators</h3>
+<dl>
+<dt>Unbiased</dt><dd>Its expected value equals the true parameter.</dd>
+<dt>Efficient</dt><dd>No other unbiased estimator has a smaller sampling variance.</dd>
+<dt>Consistent</dt><dd>It gets closer to the truth as the sample grows.</dd>
+</dl>
+
+<h2>Formulas</h2>
+<h3>Standard error of the mean</h3>
+\[ \sigma_{\bar{X}} = \frac{\sigma}{\sqrt{n}} \]
+\[ s_{\bar{X}} = \frac{s}{\sqrt{n}} \]
+<p>Where \(\sigma\) is the population standard deviation, \(s\) is the sample standard deviation (used when \(\sigma\) is unknown), and \(n\) is the sample size.</p>
+
+<h3>Confidence interval for a mean</h3>
+\[ \bar{X} \pm z_{\alpha/2}\,\frac{\sigma}{\sqrt{n}} \]
+<p>Use this when \(\sigma\) is known. \(\bar{X}\) is the sample mean, and \(z_{\alpha/2}\) is the standard normal value that leaves \(\alpha/2\) in the upper tail, where \(1 - \alpha\) is the confidence level.</p>
+\[ \bar{X} \pm t_{\alpha/2,\,n-1}\,\frac{s}{\sqrt{n}} \]
+<p>Use this when \(\sigma\) is unknown, which is nearly always. \(t_{\alpha/2,\,n-1}\) is the matching value from the t-distribution with \(n - 1\) degrees of freedom.</p>
+
+<h3>Sample size for a target margin</h3>
+\[ n = \left(\frac{z_{\alpha/2}\,\sigma}{E}\right)^2 \]
+<p>Where \(E\) is the largest margin of error you will accept. Always round up.</p>
+
+<h3>Which value to use</h3>
+<ul>
+<li>Normal population, \(\sigma\) known: use \(z.\)</li>
+<li>Normal population, \(\sigma\) unknown: use \(t.\)</li>
+<li>Non-normal population, large sample: use \(t,\) or \(z\) as an approximation. If \(\sigma\) is known, use \(z.\)</li>
+<li>Non-normal population, small sample: neither is reliable.</li>
+</ul>
+
+<h2>Worked example</h2>
+<p>A fund has 36 monthly returns with mean 1.1% and sample standard deviation 4.5%. Build a 95% confidence interval for the true mean.</p>
+<ol>
+<li>Standard error: \(4.5/\sqrt{36} = 0.75\%.\)</li>
+<li>Critical value: \(t_{0.025,\,35} = 2.030.\)</li>
+<li>Margin: \(2.030 \times 0.75 = 1.52\%.\)</li>
+<li>Interval: from −0.42% to 2.62%.</li>
+</ol>
+<p>With \(z = 1.96\) the interval would be −0.37% to 2.57%, a little too narrow. Either way it includes zero. Three years of data cannot rule out a true mean of zero, even though the sample mean looks healthy.</p>
+<p>How many months would pin the mean down to within 1 percentage point? Assuming the standard deviation is 4.5%, \(n = (1.96 \times 4.5/1)^2 = 77.8,\) so 78 months.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Saying "there is a 95% chance that the true mean is in this interval". The true mean is fixed. About 95% of intervals built this way would contain it.</li>
+<li>Confusing standard deviation with standard error. The first describes single returns, the second describes the average.</li>
+<li>Expecting double the data to halve the error. You need four times the data.</li>
+<li>Mixing up stratified and cluster sampling. Stratified samples <em>every</em> group; cluster samples <em>some</em>.</li>
+</ul>
+<blockquote><p><strong>Verify against the official curriculum:</strong> the 30-observation rule is a convention, not a theorem. Confirm how the curriculum words the choice between \(z\) and \(t\) for large samples.</p></blockquote>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A sample of 64 has standard deviation 20. What is the standard error, and what sample size would halve it?</summary>
+<p>\(20/\sqrt{64} = 2.5.\) Halving it to 1.25 needs four times the data: 256 observations.</p>
+</details>
+<details>
+<summary>A normal population has unknown variance. A sample of 25 has mean 8 and standard deviation 3. What is the 95% confidence interval, given \(t_{0.025,24} = 2.064\)?</summary>
+<p>\(8 \pm 2.064 \times 3/5,\) which is 6.76 to 9.24.</p>
+</details>
+<details>
+<summary>You raise the confidence level from 95% to 99% and keep the same sample. Does the interval get wider or narrower?</summary>
+<p>Wider. More confidence requires a larger critical value.</p>
+</details>
+<details>
+<summary>A study of hedge fund returns uses a database that deletes funds when they close. Which bias is present, and in which direction?</summary>
+<p>Survivorship bias. Closed funds tend to be poor performers, so average returns are overstated.</p>
+</details>
+<details>
+<summary>Does the central limit theorem say that a large sample of returns will itself look normal?</summary>
+<p>No. It is about the distribution of the sample <em>mean</em>. The returns keep whatever shape they had.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-introductory-statistics-bundle">OpenStax, Introductory Business Statistics 2e</a>: m54036, m54534, m55461, m55462, m56644 (sampling, CLT, intervals, sample size). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/OpenIntroStat/openintro-statistics">OpenIntro Statistics</a>: ch. 1, 5 and 7. CC BY-SA 3.0.</li>
+<li><a href="https://github.com/QuantEcon/lecture-python-intro">QuantEcon, A First Course in Quantitative Economics</a>: lln_clt_intro. licence not stated in the repository.</li>
+<li><a href="https://github.com/scipy/scipy">SciPy documentation in code</a>. Used to recompute results. BSD licence.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>
