@@ -1,5 +1,5 @@
 <article data-topic="Quantitative Methods" data-level="1" data-module="5">
-<h1>QM 06 · Statistical characteristics of returns</h1>
+<h1>QM 06 · Describing returns</h1>
 <p><em>2027 Level I, Quantitative Methods, module 5 of 11: Statistical Characteristics of Asset Returns.</em></p>
 <h2>Overview</h2>
 <p>A return series can be summed up by four questions. Where is its centre? How spread out is it? Is it lopsided? How heavy are its tails? A fifth question, how it moves with another series, matters as soon as you hold more than one asset.</p>
@@ -42,12 +42,12 @@
 \[ s_{down} = \sqrt{\frac{\sum_{X_i \le B} (X_i - B)^2}{n - 1}} \]
 \[ CV = \frac{s}{\bar{X}} \]
 <p>Where \(B\) is the target (use \(\bar{X}\) for the plain semi-deviation), the sum covers only observations at or below \(B,\) \(n\) is the size of the <em>whole</em> sample, and \(CV\) is the coefficient of variation.</p>
-<blockquote><p><strong>Verify against the official curriculum:</strong> sources differ on the semi-deviation divisor. This note uses \(n - 1\) with the full sample size. The empyrical risk library divides by \(n\) instead, and the Wikipedia article does not say which divisor to use.</p></blockquote>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> sources differ on the semi-deviation divisor. This note uses \(n - 1\) with the full sample size. The empyrical risk library divides by \(n\) instead, and the Wikipedia article does not say which divisor to use.</p></blockquote>
 <h3>Shape</h3>
 \[ S = \frac{1}{n}\,\frac{\sum_{i=1}^{n} (X_i - \bar{X})^3}{s^3} \]
 \[ K_E = \frac{1}{n}\,\frac{\sum_{i=1}^{n} (X_i - \bar{X})^4}{s^4} - 3 \]
 <p>Where \(S\) is approximate skewness and \(K_E\) is approximate excess kurtosis, both for large samples.</p>
-<blockquote><p><strong>Verify against the official curriculum:</strong> the U.S. NIST handbook computes \(s\) with \(n\) in these two ratios, while OpenStax uses the sample \(s\) with \(n - 1.\) The gap fades in large samples but is visible in small ones.</p></blockquote>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> the U.S. NIST handbook computes \(s\) with \(n\) in these two ratios, while OpenStax uses the sample \(s\) with \(n - 1.\) The gap fades in large samples but is visible in small ones.</p></blockquote>
 <h3>Co-movement</h3>
 \[ s_{XY} = \frac{\sum_{i=1}^{n} (X_i - \bar{X})(Y_i - \bar{Y})}{n - 1} \]
 \[ r_{XY} = \frac{s_{XY}}{s_X s_Y} \]

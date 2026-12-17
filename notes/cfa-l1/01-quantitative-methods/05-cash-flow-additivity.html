@@ -1,5 +1,5 @@
 <article data-topic="Quantitative Methods" data-level="1" data-module="4">
-<h1>QM 05 · Cash flow additivity and no-arbitrage</h1>
+<h1>QM 05 · No-arbitrage pricing</h1>
 <p><em>2027 Level I, Quantitative Methods, module 4 of 11: The Time Value of Money in Finance.</em></p>
 <h2>Overview</h2>
 <p>Present values dated at the same moment can be added and subtracted. That plain fact is strong enough to set forward interest rates, forward exchange rates and option prices. If two routes give the same future cash flows, they must cost the same today, or someone can make a riskless profit.</p>
@@ -30,7 +30,7 @@
 <p>Where \(S\) is the spot rate quoted as units of price currency per one unit of base currency, \(F\) is the one-year forward rate in the same quote, \(r_p\) is the price-currency interest rate, and \(r_b\) is the base-currency interest rate.</p>
 <p>With continuous compounding over \(T\) years:</p>
 \[ F = S\, e^{(r_p - r_b)T} \]
-<blockquote><p><strong>Verify against the official curriculum:</strong> quote conventions differ between sources. This note writes 85.00 INR per USD with INR as the price currency. Confirm how the curriculum labels the two currencies before you decide which rate goes on top.</p></blockquote>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> quote conventions differ between sources. This note writes 85.00 INR per USD with INR as the price currency. Confirm how the curriculum labels the two currencies before you decide which rate goes on top.</p></blockquote>
 <h3>One-period option value by replication</h3>
 \[ h = \frac{c_u - c_d}{S_u - S_d} \]
 <p>Where \(h\) is the hedge ratio (units of the asset per option), \(c_u\) and \(c_d\) are the option payoffs after an up or down move, and \(S_u\) and \(S_d\) are the asset prices after those moves.</p>

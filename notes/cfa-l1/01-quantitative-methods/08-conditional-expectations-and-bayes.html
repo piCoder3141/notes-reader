@@ -1,5 +1,5 @@
 <article data-topic="Quantitative Methods" data-level="1" data-module="6">
-<h1>QM 08 · Conditional expectations and Bayesian updating</h1>
+<h1>QM 08 · Conditioning and Bayes</h1>
 <p><em>2027 Level I, Quantitative Methods, module 6 of 11: Statistical Distributions for Financial Asset Prices and Returns.</em></p>
 <h2>Overview</h2>
 <p>Forecasts change when you learn something. A conditional expectation is a forecast that uses a piece of information, such as "the economy is in recession". Bayes' formula tells you how far to move a probability when evidence arrives. Together they cover most scenario analysis.</p>
@@ -31,7 +31,7 @@
 \[ {} + \underbrace{\sum_{i} P(S_i)\,[E(X \mid S_i) - E(X)]^2}_{\text{between scenarios}} \]
 <p>Where \(\sigma^2(X \mid S_i)\) is the variance within scenario \(S_i.\) The two lines form one formula.</p>
 <p>Covariance splits the same way: the average of the covariances within each scenario, plus the covariance between the scenario means.</p>
-<blockquote><p><strong>Verify against the official curriculum:</strong> the total variance and covariance splits are standard results, but the open sources used here do not state them in this form. They were checked by simulation instead (two million draws reproduced the example below). Check how the curriculum presents them.</p></blockquote>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> the total variance and covariance splits are standard results, but the open sources used here do not state them in this form. They were checked by simulation instead (two million draws reproduced the example below). Check how the curriculum presents them.</p></blockquote>
 <h3>Bayes' formula</h3>
 \[ P(H \mid E) = \frac{P(E \mid H)}{P(E)}\times P(H) \]
 <p>Where \(H\) is the event of interest, \(E\) is the evidence, \(P(H)\) is the prior, \(P(E \mid H)\) is the chance of the evidence if \(H\) is true, \(P(E)\) is the total probability of the evidence, and \(P(H \mid E)\) is the posterior.</p>

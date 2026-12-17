@@ -15,7 +15,7 @@ REPO = os.path.normpath(os.path.join(HERE, '..', '..'))
 ROOT = os.path.join(REPO, 'notes', 'cfa-l1')
 ALLOWED = set('article h1 h2 h3 p ul ol li dl dt dd strong em code details summary table thead tbody '
               'tr th td blockquote footer a svg'.split())
-ATTRS = {'article': {'data-topic', 'data-level', 'data-module'}, 'a': {'href'}}
+ATTRS = {'article': {'data-topic', 'data-level', 'data-module'}, 'a': {'href'}, 'blockquote': {'data-note'}}
 MATH = re.compile(r'\\\((.+?)\\\)|\\\[(.+?)\\\]', re.S)
 errors = []
 
@@ -52,6 +52,8 @@ for path in files:
     h1 = art.findall('.//h1')
     if len(h1) != 1:
         bad(path, 'needs exactly one h1 (the app uses it as the title)')
+    elif len(text_of(h1[0])) > 30:
+        bad(path, 'title longer than 30 characters is cut off in the library')
     if len(art.findall('.//details')) not in (4, 5, 6):
         bad(path, 'recall check needs 4 to 6 questions')
     if art.find('footer') is None:
@@ -66,6 +68,8 @@ for path in files:
             bad(path, 'formula split across tags: ' + rest.strip()[:60])
         if '$' in rest or '\\' in rest:
             bad(path, 'stray $ or backslash: ' + rest.strip()[:60])
+        if 'qquad' in t:
+            bad(path, 'put one formula on each line (no \\qquad)')
         for m in MATH.finditer(t):
             exprs.append({'f': os.path.relpath(path, ROOT), 'tex': (m.group(1) or m.group(2)).strip(),
                           'd': m.group(2) is not None})
@@ -92,6 +96,24 @@ sys.path.insert(0, HERE)
 import numbers_quant
 n_claims, fails = numbers_quant.run(ROOT)
 errors += fails
+
+# later topics: every calculated number is stored with the expression that produced it
+import finlib
+for jpath in sorted(glob.glob(os.path.join(HERE, 'numbers', '*.json'))):
+    folder = os.path.basename(jpath)[:-5]
+    for slug, rec in json.load(open(jpath, encoding='utf-8')).items():
+        env = {a: getattr(finlib, a) for a in dir(finlib) if a[0] != '_'}
+        for line in rec['setup']:
+            exec(line, env)
+        npath = os.path.join(ROOT, folder, slug + '.html')
+        src = open(npath, encoding='utf-8').read()
+        for expr, spec, shown in rec['items']:
+            n_claims += 1
+            v = eval(expr, env)
+            now = format(v, spec) if spec else str(v)
+            plain = shown.replace('\\%', '%').replace('{,}', ',').replace('−', '-')
+            if now.lstrip('-') != plain.lstrip('-') or shown not in src:
+                bad(npath, 'number %s: shown %s, recomputed %s' % (expr, shown, now))
 
 print('%d notes, %d formulas (KaTeX %s), %d recomputed numbers' % (len(files), len(exprs), res['v'], n_claims))
 for r in rows:

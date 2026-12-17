@@ -100,6 +100,9 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline
 #pages li{margin:.2em 0}
 #pages li>p{margin:0 0 .4em}
 #pages blockquote{margin:0 0 .85em;padding:0 0 0 .9em;border-left:3px solid var(--line);color:var(--muted)}
+#pages blockquote[data-note="verify"]{color:var(--fg);background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:.6em .8em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#pages blockquote[data-note="verify"] p{margin:0}
+#pages blockquote[data-note="verify"] strong{color:var(--accent)}
 #pages pre{font-family:var(--mono);font-size:.8em;line-height:1.45;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:.7em .8em;white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 .9em;text-align:left;hyphens:none}
 #pages code{font-family:var(--mono);font-size:.86em;background:var(--surface);padding:.08em .3em;border-radius:4px;hyphens:none;overflow-wrap:anywhere}
 #pages pre code{background:none;padding:0;font-size:1em}

@@ -1,5 +1,5 @@
 <article data-topic="Quantitative Methods" data-level="1" data-module="10">
-<h1>QM 13 · Simple linear regression: fit and assumptions</h1>
+<h1>QM 13 · Regression: the fit</h1>
 <p><em>2027 Level I, Quantitative Methods, module 10 of 11: Applications of Simple Linear Regression in Finance.</em></p>
 <h2>Overview</h2>
 <p>Simple linear regression draws the best straight line through pairs of data and tells you how much of the variation the line explains. This note covers how the line is chosen, what must hold for its statistics to be trusted, and how to judge the fit. The next note uses the line for testing and prediction.</p>
@@ -45,7 +45,7 @@
 \[ SSR = \sum (\hat{Y}_i - \bar{Y})^2 \]
 \[ SSE = \sum (Y_i - \hat{Y}_i)^2 \]
 <p>Where \(SST\) is total variation, \(SSR\) is the part explained by the regression, \(SSE\) is the unexplained part, and \(\hat{Y}_i\) is the fitted value.</p>
-<blockquote><p><strong>Verify against the official curriculum:</strong> abbreviations are not universal. Some books and software use SSR for the sum of squared <em>residuals</em>, which is the opposite meaning. Check the definition before using a table.</p></blockquote>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> abbreviations are not universal. Some books and software use SSR for the sum of squared <em>residuals</em>, which is the opposite meaning. Check the definition before using a table.</p></blockquote>
 <h3>Goodness of fit</h3>
 \[ R^2 = \frac{SSR}{SST} = 1 - \frac{SSE}{SST} \]
 \[ s_e = \sqrt{\frac{SSE}{n - 2}} \]

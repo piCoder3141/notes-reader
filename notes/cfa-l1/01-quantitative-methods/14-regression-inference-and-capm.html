@@ -1,5 +1,5 @@
 <article data-topic="Quantitative Methods" data-level="1" data-module="10">
-<h1>QM 14 · Regression: inference, prediction and beta</h1>
+<h1>QM 14 · Regression: inference</h1>
 <p><em>2027 Level I, Quantitative Methods, module 10 of 11: Applications of Simple Linear Regression in Finance.</em></p>
 <h2>Overview</h2>
 <p>A fitted line is an estimate from a sample, so its slope has sampling error and its forecasts have a range. This note tests the coefficients, builds prediction intervals, handles curved relationships with logs, and applies the result to the capital asset pricing model (CAPM).</p>
@@ -38,7 +38,7 @@
 \[ \hat{Y}_f \pm t_{\alpha/2,\,n-2}\; s_f \]
 \[ s_f = s_e\sqrt{1 + \frac{1}{n} + \frac{(X_f - \bar{X})^2}{(n - 1)s_X^2}} \]
 <p>Where \(\hat{Y}_f\) is the forecast at \(X_f,\) \(s_f\) is the standard error of the forecast, \(n\) is the sample size, and \(s_X^2\) is the sample variance of \(X.\) Note that \((n - 1)s_X^2 = \sum (X_i - \bar{X})^2.\)</p>
-<blockquote><p><strong>Verify against the official curriculum:</strong> two OpenStax books disagree here. The finance text labels the last denominator as the standard deviation of \(X;\) the business statistics text uses the sum of squared deviations. The sum of squares is correct: it matches the statsmodels library and is the version used above.</p></blockquote>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> two OpenStax books disagree here. The finance text labels the last denominator as the standard deviation of \(X;\) the business statistics text uses the sum of squared deviations. The sum of squares is correct: it matches the statsmodels library and is the version used above.</p></blockquote>
 <h3>CAPM and beta</h3>
 \[ E(R_i) = R_f + \beta_i\,[E(R_M) - R_f] \]
 \[ \beta_i = \frac{Cov(R_i, R_M)}{\sigma_M^2} = \frac{\rho_{iM}\,\sigma_i}{\sigma_M} \]

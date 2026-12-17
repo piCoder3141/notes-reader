@@ -8,23 +8,23 @@
   },
   {
    "path": "cfa-l1/00-start-here.html",
-   "sha": "a212b45910dc676c4166ff01ea1f71c8118652c7",
-   "size": 3301
+   "sha": "4d0b28c2073cfa9dbbc4e41dab93e1721b6ebb68",
+   "size": 3000
   },
   {
    "path": "cfa-l1/01-quantitative-methods/01-required-returns-and-risk-premia.html",
-   "sha": "65229ce8d310eeb5b4141a11689991c4895109dd",
-   "size": 7879
+   "sha": "547a98c03875840d7a19eb36bcb201bdd0cf5a31",
+   "size": 7882
   },
   {
    "path": "cfa-l1/01-quantitative-methods/02-types-of-return.html",
-   "sha": "7274c3ace44d829dc3f712ed21c6b2a7fcad8cf1",
-   "size": 8061
+   "sha": "095f5ad216d048fed38e787ef1978c68558ad603",
+   "size": 8080
   },
   {
    "path": "cfa-l1/01-quantitative-methods/03-benchmarking-returns.html",
-   "sha": "40d4c84fb05751338f75a6962ab8b24a748bbab7",
-   "size": 8345
+   "sha": "832c6dcb4608b3784246fe5c433ab95d616d8362",
+   "size": 8318
   },
   {
    "path": "cfa-l1/01-quantitative-methods/04-time-value-of-money.html",
@@ -33,58 +33,58 @@
   },
   {
    "path": "cfa-l1/01-quantitative-methods/05-cash-flow-additivity.html",
-   "sha": "41b68266f8cdf79bb7c2cc79b61ef1e57eb52697",
-   "size": 7918
+   "sha": "d2c8805004eba83114156371c64ecc09ba843ad7",
+   "size": 7920
   },
   {
    "path": "cfa-l1/01-quantitative-methods/06-statistical-characteristics.html",
-   "sha": "463e3c7c5826e9d7282f3f1f3cf1907e7e5bced6",
-   "size": 9567
+   "sha": "d8de9225be908cf09d63824b54361daa8e172f4c",
+   "size": 9585
   },
   {
    "path": "cfa-l1/01-quantitative-methods/07-distributions-and-moments.html",
-   "sha": "4aea22da716beae6845ee20f9178c9e35470dc51",
-   "size": 8890
+   "sha": "3853659b4a1a428ae3b18aa3ab7e6857dbd1e0b4",
+   "size": 8891
   },
   {
    "path": "cfa-l1/01-quantitative-methods/08-conditional-expectations-and-bayes.html",
-   "sha": "d2f2bace38f9cb705522dffaf6562a6dbac5e5bd",
-   "size": 7739
+   "sha": "afdb2a2f5e579227200a55eab58fa34948635405",
+   "size": 7734
   },
   {
    "path": "cfa-l1/01-quantitative-methods/09-estimation-and-confidence-intervals.html",
-   "sha": "9ad963f9c8ed58ed4316710b65b7992539bba5ed",
-   "size": 7921
+   "sha": "8390af33a430faab6fb990f160dcada218399f66",
+   "size": 7890
   },
   {
    "path": "cfa-l1/01-quantitative-methods/10-hypothesis-testing.html",
-   "sha": "53c627f8bfe3ef676d13f35b554b11c423e71f88",
-   "size": 8427
+   "sha": "9e9aa835caa77a0a959a532363135581d5abbb4a",
+   "size": 8443
   },
   {
    "path": "cfa-l1/01-quantitative-methods/11-portfolio-risk-and-return.html",
-   "sha": "541f83b17b49bcc351175d4806fa19de2bb6e9a1",
-   "size": 8569
+   "sha": "f09cd0c02073b84e5f61b21991437d882c6dfc5b",
+   "size": 8560
   },
   {
    "path": "cfa-l1/01-quantitative-methods/12-simulation.html",
-   "sha": "8724aaafb854c33847b749efb2598b3560bad26d",
-   "size": 8507
+   "sha": "866bc2e07b82cc0333dc597afca58f62d171c8bf",
+   "size": 8488
   },
   {
    "path": "cfa-l1/01-quantitative-methods/13-regression-fit-and-assumptions.html",
-   "sha": "37500ad4427d90c91e35977f06ad1bb5aeab83b2",
-   "size": 8106
+   "sha": "7f2035b07ae467757b35810b44e1c4c9cf88c730",
+   "size": 8099
   },
   {
    "path": "cfa-l1/01-quantitative-methods/14-regression-inference-and-capm.html",
-   "sha": "19b76f529bc39e5aa1ed6b520a3938468c9aba21",
-   "size": 8407
+   "sha": "a80eed7f982450c735a4c125ec15fe3240cae21e",
+   "size": 8405
   },
   {
    "path": "cfa-l1/01-quantitative-methods/15-financial-data-science.html",
-   "sha": "4ab8a67a9ca1a3f63e4e632a58ac479f63982859",
-   "size": 8318
+   "sha": "593a6b436b5ab4a5e48d40b7948590896f5114b2",
+   "size": 8321
   }
  ]
 }
