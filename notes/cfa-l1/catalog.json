@@ -135,6 +135,78 @@
    "words": 915,
    "verify_flags": 1,
    "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Economics",
+   "module": 1,
+   "title": "EC 01 · Market structures",
+   "path": "cfa-l1/02-economics/01-firm-and-market-structures.html",
+   "words": 872,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Economics",
+   "module": 2,
+   "title": "EC 02 · Business cycles",
+   "path": "cfa-l1/02-economics/02-business-cycles.html",
+   "words": 803,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Economics",
+   "module": 3,
+   "title": "EC 03 · Fiscal policy",
+   "path": "cfa-l1/02-economics/03-fiscal-policy.html",
+   "words": 781,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Economics",
+   "module": 4,
+   "title": "EC 04 · Monetary policy",
+   "path": "cfa-l1/02-economics/04-monetary-policy.html",
+   "words": 827,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Economics",
+   "module": 5,
+   "title": "EC 05 · Geopolitics",
+   "path": "cfa-l1/02-economics/05-geopolitics.html",
+   "words": 724,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Economics",
+   "module": 6,
+   "title": "EC 06 · International trade",
+   "path": "cfa-l1/02-economics/06-international-trade.html",
+   "words": 790,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Economics",
+   "module": 7,
+   "title": "EC 07 · Capital flows and FX",
+   "path": "cfa-l1/02-economics/07-capital-flows-and-fx.html",
+   "words": 820,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Economics",
+   "module": 8,
+   "title": "EC 08 · Exchange rate maths",
+   "path": "cfa-l1/02-economics/08-exchange-rate-calculations.html",
+   "words": 736,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
   }
  ]
 }

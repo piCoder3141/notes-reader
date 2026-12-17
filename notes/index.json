@@ -85,6 +85,46 @@
    "path": "cfa-l1/01-quantitative-methods/15-financial-data-science.html",
    "sha": "593a6b436b5ab4a5e48d40b7948590896f5114b2",
    "size": 8321
+  },
+  {
+   "path": "cfa-l1/02-economics/01-firm-and-market-structures.html",
+   "sha": "f2b7e9d7a92e50c5c21a803a62ebb366f28612d3",
+   "size": 7475
+  },
+  {
+   "path": "cfa-l1/02-economics/02-business-cycles.html",
+   "sha": "cf90ca02e222aa2b30b8d6e412428f1efaabf5e8",
+   "size": 7239
+  },
+  {
+   "path": "cfa-l1/02-economics/03-fiscal-policy.html",
+   "sha": "734eceb57f4d44da13cf6232c64b879f3d0f8eb1",
+   "size": 6923
+  },
+  {
+   "path": "cfa-l1/02-economics/04-monetary-policy.html",
+   "sha": "9f91884c3533e36618130ba186f3227e7401ae36",
+   "size": 7282
+  },
+  {
+   "path": "cfa-l1/02-economics/05-geopolitics.html",
+   "sha": "846c290de8f7475918d8cc7147d807d952c3ba24",
+   "size": 6956
+  },
+  {
+   "path": "cfa-l1/02-economics/06-international-trade.html",
+   "sha": "a6fda157e05bf0225473a2a3385842ad2e1301b9",
+   "size": 6935
+  },
+  {
+   "path": "cfa-l1/02-economics/07-capital-flows-and-fx.html",
+   "sha": "0135decdb25534abd50518ee6f15619aba975e12",
+   "size": 7182
+  },
+  {
+   "path": "cfa-l1/02-economics/08-exchange-rate-calculations.html",
+   "sha": "64ca510eb79755eae1dd7cba95506cac987d55e8",
+   "size": 6688
   }
  ]
 }
