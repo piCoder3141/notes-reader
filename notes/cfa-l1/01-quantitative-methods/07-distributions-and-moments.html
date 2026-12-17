@@ -1,0 +1,116 @@
+<article data-topic="Quantitative Methods" data-level="1" data-module="6">
+<h1>QM 07 · Distributions</h1>
+<p><em>2027 Level I, Quantitative Methods, module 6 of 11: Statistical Distributions for Financial Asset Prices and Returns.</em></p>
+<h2>Overview</h2>
+<p>The last note described data you already have. This one describes models of what could happen. A probability distribution lists the possible outcomes and how likely each one is, and its moments (mean, variance, skewness, kurtosis) sum up its shape.</p>
+
+<h2>Key concepts</h2>
+<h3>Unconditional moments</h3>
+<p>An <strong>expected value</strong> is a probability-weighted average of outcomes. Variance is the probability-weighted average of squared distance from that mean. Covariance does the same for the product of two distances. "Unconditional" means no extra information about the state of the world has been used.</p>
+
+<h3>Distributions to know</h3>
+<dl>
+<dt>Discrete uniform</dt><dd>A finite set of equally likely outcomes, such as a fair die.</dd>
+<dt>Continuous uniform</dt><dd>Equal density over an interval. It is the starting point for random number generation.</dd>
+<dt>Bernoulli and binomial</dt><dd>One yes/no trial, and the number of successes in \(n\) independent trials with the same probability. Used for up/down price trees and default counts.</dd>
+<dt>Normal</dt><dd>Symmetric and bell-shaped, fully described by its mean and variance. Any weighted sum of jointly normal variables is also normal.</dd>
+<dt>Lognormal</dt><dd>If the log of a variable is normal, the variable is lognormal. It cannot go below zero and is right-skewed, so it suits <em>prices</em>. If log returns are normal, prices are lognormal.</dd>
+<dt>Student's t</dt><dd>Symmetric with fatter tails than the normal. It approaches the normal as the degrees of freedom grow.</dd>
+<dt>Chi-square and F</dt><dd>Never negative and right-skewed. Chi-square is built from sums of squared standard normals, and F from a ratio of two chi-squares, each divided by its degrees of freedom. Used for tests about variances.</dd>
+</dl>
+
+<h3>Why the normal is only a first approximation</h3>
+<p>Real asset returns usually show fatter tails than the normal, and equity indices often show negative skew. A normal model therefore understates how often extreme losses happen.</p>
+
+<h2>Formulas</h2>
+<h3>Moments of a discrete distribution</h3>
+\[ E(X) = \sum_{i} P(X_i)\,X_i \]
+\[ \sigma^2(X) = \sum_{i} P(X_i)\,[X_i - E(X)]^2 \]
+\[ Cov(X,Y) = \sum_{i} P_i\,(X_i - \mu_X)(Y_i - \mu_Y) \]
+<p>Where \(X_i\) and \(Y_i\) are the outcomes in scenario \(i,\) \(P(X_i)\) or \(P_i\) is the probability of that scenario, and \(\mu_X\) and \(\mu_Y\) are short for \(E(X)\) and \(E(Y).\)</p>
+
+<h3>Uniform and binomial</h3>
+\[ E(X) = \frac{a + b}{2} \]
+\[ \sigma^2 = \frac{(b - a)^2}{12} \]
+<p>Where \(a\) and \(b\) are the lower and upper limits of a continuous uniform distribution.</p>
+\[ P(X = x) = \frac{n!}{(n - x)!\,x!}\,p^x (1 - p)^{n - x} \]
+<p>Where \(n\) is the number of trials, \(x\) is the number of successes, and \(p\) is the probability of success. The mean is \(np\) and the variance is \(np(1 - p).\)</p>
+
+<h3>Standardising a normal variable</h3>
+\[ Z = \frac{X - \mu}{\sigma} \]
+<p>Where \(\mu\) is the mean and \(\sigma\) is the standard deviation of \(X.\) \(Z\) is standard normal, with mean 0 and variance 1.</p>
+
+<h3>Lognormal mean and variance</h3>
+\[ E(Y) = e^{\mu + \sigma^2/2} \]
+\[ \sigma^2(Y) = e^{2\mu + \sigma^2}\left(e^{\sigma^2} - 1\right) \]
+<p>Where \(\mu\) and \(\sigma^2\) are the mean and variance of \(\ln Y,\) not of \(Y\) itself. The median of \(Y\) is \(e^{\mu}.\)</p>
+
+<h3>Shape of the main distributions</h3>
+<dl>
+<dt>Normal</dt><dd>Skewness 0, excess kurtosis 0.</dd>
+<dt>Continuous uniform</dt><dd>Skewness 0, excess kurtosis −1.2. It has no tails at all.</dd>
+<dt>Binomial</dt><dd>Symmetric when \(p = 0.5.\) Skewed right when \(p\) is below 0.5 and left when it is above.</dd>
+<dt>Student's t</dt><dd>Skewness 0 when \(\nu &gt; 3.\) Variance is \(\nu/(\nu - 2)\) for \(\nu &gt; 2.\) Excess kurtosis is \(6/(\nu - 4)\) for \(\nu &gt; 4.\)</dd>
+</dl>
+<p>Where \(\nu\) is the degrees of freedom. With \(\nu = 6,\) the variance is 1.5 and the excess kurtosis is 3, so the tails are far heavier than the normal's.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> the t-distribution moments were confirmed with the SciPy library, not with a second textbook. The outline asks for the "principal moments of key distributions", so check which of these you need to know by heart.</p></blockquote>
+<h2>Worked example</h2>
+<p><strong>Scenarios.</strong> Equities return −8%, 5% or 14%, and bonds return 3%, 2% or −1%, in three scenarios with probabilities 0.2, 0.5 and 0.3.</p>
+<ol>
+<li>Expected equity return: \(0.2(-8) + 0.5(5) + 0.3(14) = 5.1\%.\)</li>
+<li>Equity variance: \(0.2(-13.1)^2 + 0.5(-0.1)^2 + 0.3(8.9)^2 = 58.09,\) so the standard deviation is 7.62%.</li>
+<li>Expected bond return: \(0.2(3) + 0.5(2) + 0.3(-1) = 1.3\%.\)</li>
+<li>Covariance: \(0.2(-13.1)(1.7) + 0.5(-0.1)(0.7) + 0.3(8.9)(-2.3) = -10.63.\)</li>
+</ol>
+<p>The negative covariance says bonds tend to do well when equities do badly in these scenarios.</p>
+<p><strong>Normal.</strong> A portfolio's annual return is normal with mean 7% and standard deviation 12%. The chance of a loss is:</p>
+\[ P(R &lt; 0) = P\left(Z &lt; \frac{0 - 7}{12}\right) \]
+\[ = N(-0.58) \approx 28\% \]
+<p>Where \(N(\cdot)\) is the cumulative standard normal probability. About 90% of outcomes lie within 1.645 standard deviations of the mean: from −12.74% to 26.74%.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Treating a density as a probability. For a continuous variable, the chance of any single exact value is zero.</li>
+<li>Dividing a scenario variance by \(n - 1.\) Probabilities already do the weighting.</li>
+<li>Saying prices are normally distributed. The usual model makes log <em>returns</em> normal and <em>prices</em> lognormal.</li>
+<li>Assuming the expected growth factor is \(e^{\mu}.\) That is the median. The mean is higher because of the right skew.</li>
+</ul>
+<p><strong>Worth memorising:</strong> about 68%, 95% and 99.7% of normal outcomes lie within 1, 2 and 3 standard deviations. Two-sided critical values are 1.645 (90%), 1.960 (95%) and 2.576 (99%).</p>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A stock rises in any month with probability 0.6, independently. What is the chance of exactly four rises in five months?</summary>
+<p>\(5 \times 0.6^4 \times 0.4 = 0.2592,\) or about 26%.</p>
+</details>
+<details>
+<summary>A variable is uniform between 4 and 12. What are its mean and standard deviation?</summary>
+<p>Mean \((4 + 12)/2 = 8.\) Variance \(8^2/12 = 5.33,\) so the standard deviation is 2.31.</p>
+</details>
+<details>
+<summary>Log returns have mean 6% and standard deviation 20%. Compare the mean and the median growth factor.</summary>
+<p>The median is \(e^{0.06} = 1.0618.\) The mean is \(e^{0.06 + 0.02} = 1.0833.\)</p>
+</details>
+<details>
+<summary>For the portfolio with mean 7% and standard deviation 12%, what return marks the worst 5% of outcomes?</summary>
+<p>\(7 - 1.645 \times 12 = -12.74\%.\)</p>
+</details>
+<details>
+<summary>Why is a t-distribution often a better description of daily returns than a normal one?</summary>
+<p>It has fatter tails, so it gives large moves a more realistic probability.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00081, m00082 (distributions). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/openstax/osbooks-introductory-statistics-bundle">OpenStax, Introductory Business Statistics 2e</a>: m54267, m54473, m54496, m55693, m55704 (binomial, uniform, normal, chi-square, F). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/OpenIntroStat/openintro-statistics">OpenIntro Statistics</a>: ch. 3 and 4. CC BY-SA 3.0.</li>
+<li><a href="https://github.com/QuantEcon/lecture-python-intro">QuantEcon, A First Course in Quantitative Economics</a>: prob_dist, monte_carlo (lognormal). licence not stated in the repository.</li>
+<li><a href="https://github.com/scipy/scipy">SciPy documentation in code</a>. Used to recompute results. BSD licence.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

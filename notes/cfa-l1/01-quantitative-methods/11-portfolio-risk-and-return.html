@@ -1,0 +1,108 @@
+<article data-topic="Quantitative Methods" data-level="1" data-module="8">
+<h1>QM 11 · Portfolio risk, return</h1>
+<p><em>2027 Level I, Quantitative Methods, module 8 of 11: The Return and Risk of a Financial Portfolio.</em></p>
+<h2>Overview</h2>
+<p>A portfolio's return is the average of its parts, but its risk usually is not. Assets that do not move together cancel some of each other's swings. This note measures that effect, finds the best mixes, and shows how an investor's attitude to risk picks one of them.</p>
+
+<h2>Key concepts</h2>
+<h3>Diversification</h3>
+<p>Portfolio standard deviation equals the weighted average of the parts only when correlation is +1. Anything lower gives less risk for the same expected return. With two assets and a correlation of −1, some mix has no risk at all.</p>
+<p>As you add more assets, individual variances fade and average covariance takes over. The risk that can be removed is <strong>nonsystematic</strong>. The risk that stays is <strong>systematic</strong>.</p>
+
+<h3>Minimum-variance and efficient frontiers</h3>
+<dl>
+<dt>Minimum-variance frontier</dt><dd>For each expected return, the portfolio of risky assets with the least risk.</dd>
+<dt>Global minimum-variance portfolio</dt><dd>The single portfolio with the lowest risk of all. It sits at the left-most tip.</dd>
+<dt>Efficient frontier</dt><dd>The part of the curve above that tip. No portfolio on it can be beaten on return without taking more risk.</dd>
+</dl>
+
+<h3>Adding a risk-free asset</h3>
+<p>Mix a risk-free asset with any risky portfolio and the results lie on a straight line, the <strong>capital allocation line</strong> (CAL). Its slope is the risky portfolio's Sharpe ratio. The best CAL just touches the efficient frontier, and the touching point is the <strong>tangency portfolio</strong>.</p>
+<p>If all investors share the same expectations, they all hold the same tangency portfolio. That makes it the <strong>market portfolio</strong>, and the line through it is the <strong>capital market line</strong> (CML).</p>
+
+<h3>Choosing a point on the line</h3>
+<p>An indifference curve joins the risk and return pairs that an investor likes equally. The optimal portfolio is where the highest reachable curve touches the CAL. A more risk-averse investor has steeper curves and holds more of the risk-free asset. The <em>mix</em> of risky assets does not change; only the amount held does. This is called two-fund separation.</p>
+
+<h2>Formulas</h2>
+<h3>Two-asset portfolio</h3>
+\[ E(R_p) = w_1 E(R_1) + w_2 E(R_2) \]
+\[ \sigma_p^2 = w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2w_1 w_2\,\rho_{12}\,\sigma_1\sigma_2 \]
+<p>Where \(w_1\) and \(w_2\) are weights that sum to 1, \(E(R_i)\) is the expected return, \(\sigma_i\) is the standard deviation, and \(\rho_{12}\) is the correlation. \(\rho_{12}\sigma_1\sigma_2\) is the covariance.</p>
+
+<h3>Many assets</h3>
+\[ \sigma_p^2 = \sum_{i=1}^{n}\sum_{j=1}^{n} w_i w_j\,Cov(R_i, R_j) \]
+<p>Where \(Cov(R_i, R_j)\) is the covariance between assets \(i\) and \(j,\) and equals the variance when \(i = j.\) There are \(n(n-1)/2\) distinct covariances.</p>
+
+<h3>Minimum-variance weight, two assets</h3>
+\[ w_1^{*} = \frac{\sigma_2^2 - Cov_{12}}{\sigma_1^2 + \sigma_2^2 - 2\,Cov_{12}} \]
+<p>Where \(w_1^{*}\) is the weight of asset 1 and \(Cov_{12}\) is the covariance. Asset 2 gets the rest.</p>
+
+<h3>Capital allocation line</h3>
+\[ E(R_C) = R_f + \frac{E(R_P) - R_f}{\sigma_P}\,\sigma_C \]
+<p>Where \(C\) is the combined portfolio, \(P\) is the risky portfolio, and \(R_f\) is the risk-free rate. Replace \(P\) with the market portfolio \(M\) to get the CML.</p>
+
+<h3>Utility and the optimal risky share</h3>
+\[ U = E(R) - \tfrac{1}{2}A\sigma^2 \]
+\[ w_P^{*} = \frac{E(R_P) - R_f}{A\,\sigma_P^2} \]
+<p>Where \(U\) is utility, \(A\) is the risk-aversion coefficient (higher means more cautious), and \(w_P^{*}\) is the share placed in the risky portfolio. Use decimals, not percentages.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> the closed form for \(w_P^{*}\) comes from maximising \(U\) along the CAL. The curriculum may test only the idea, so confirm whether you need the calculation.</p></blockquote>
+<h2>Worked example</h2>
+<p>Asset 1 has expected return 10% and standard deviation 20%. Asset 2 has 5% and 8%. Their correlation is 0.10 and the risk-free rate is 3%. In percent-squared units, the covariance is \(0.10 \times 20 \times 8 = 16.\)</p>
+<ol>
+<li><strong>Equal mix:</strong> expected return 7.5%. Variance is \(0.25(400) + 0.25(64) + 0.5(16) = 124,\) so risk is 11.14%. The weighted average of the two risks is 14%.</li>
+<li><strong>Minimum-variance mix:</strong> \(w_1 = (64 - 16)/(400 + 64 - 32) = 11.1\%.\) Risk is 7.66%, lower than holding the safer asset alone, and expected return is 5.56%.</li>
+<li><strong>CAL through the equal mix:</strong> the slope is \((7.5 - 3)/11.14 = 0.404.\)</li>
+<li><strong>Investor with \(A = 4\):</strong> \(w_P = 0.045/(4 \times 0.0124) = 0.907.\) She puts 90.7% in the risky mix and 9.3% in the risk-free asset, for an expected return of 7.08% and risk of 10.10%.</li>
+</ol>
+<p>The equal mix is not the tangency portfolio. That one holds 37.7% in asset 1 and has a slope of 0.411, slightly better than 0.404.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Averaging standard deviations. That is right only when \(\rho = 1.\)</li>
+<li>Forgetting the 2 in the covariance term.</li>
+<li>Putting percentages into the utility formula. With \(\sigma = 20\) instead of 0.20, the risk term is far too large.</li>
+<li>Calling the global minimum-variance portfolio the best one. It has the least risk, not the best trade-off.</li>
+<li>Mixing up the lines. The CML plots return against <em>total</em> risk and holds for efficient portfolios. The security market line uses <em>beta</em> and holds for any asset.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>If the correlation in the example were +1, what would be the risk of the equal mix? And at −1?</summary>
+<p>At +1: \(0.5(20) + 0.5(8) = 14\%.\) At −1: \(|0.5(20) - 0.5(8)| = 6\%.\)</p>
+</details>
+<details>
+<summary>At a correlation of −1, what weight in asset 1 gives zero risk?</summary>
+<p>\(w_1 = \sigma_2/(\sigma_1 + \sigma_2) = 8/28 = 28.6\%.\)</p>
+</details>
+<details>
+<summary>How many distinct covariances are there in a 50-asset portfolio?</summary>
+<p>\(50 \times 49/2 = 1{,}225.\)</p>
+</details>
+<details>
+<summary>Two investors agree on all expected returns and risks, but one is much more risk-averse. How do their portfolios differ?</summary>
+<p>Both hold the same tangency portfolio of risky assets. The cautious one holds more of the risk-free asset.</p>
+</details>
+<details>
+<summary>The risk-free rate is 3% and the market portfolio has a Sharpe ratio of 0.40. What return does the CML give for a portfolio with 12% risk?</summary>
+<p>\(3 + 0.40 \times 12 = 7.8\%.\)</p>
+</details>
+<details>
+<summary>An investor has \(A = 4\) and uses the true tangency portfolio in the example (expected return 6.88%, variance 0.00892). What is her risky share, and what does it mean?</summary>
+<p>\(0.0388/(4 \times 0.00892) = 1.09.\) A share above 1 means she borrows at the risk-free rate to invest about 109% of her wealth.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Modern_portfolio_theory">Modern portfolio theory</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/tidy-finance/website">Tidy Finance</a>: modern portfolio theory, CAPM, constrained optimisation chapters. CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/PyPortfolio/PyPortfolioOpt">PyPortfolioOpt documentation in code</a>. MIT licence.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00096 (Sharpe ratio). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/scipy/scipy">SciPy documentation in code</a>. Used to recompute results. BSD licence.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

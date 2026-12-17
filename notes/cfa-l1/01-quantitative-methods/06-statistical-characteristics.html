@@ -1,0 +1,118 @@
+<article data-topic="Quantitative Methods" data-level="1" data-module="5">
+<h1>QM 06 · Describing returns</h1>
+<p><em>2027 Level I, Quantitative Methods, module 5 of 11: Statistical Characteristics of Asset Returns.</em></p>
+<h2>Overview</h2>
+<p>A return series can be summed up by four questions. Where is its centre? How spread out is it? Is it lopsided? How heavy are its tails? A fifth question, how it moves with another series, matters as soon as you hold more than one asset.</p>
+
+<h2>Key concepts</h2>
+<h3>Centre</h3>
+<dl>
+<dt>Mean</dt><dd>Uses every observation, so one extreme value can pull it a long way.</dd>
+<dt>Median</dt><dd>The middle value after sorting. It resists outliers.</dd>
+<dt>Mode</dt><dd>The most frequent value. A data set can have one, several or none.</dd>
+<dt>Trimmed mean</dt><dd>Drops a fixed share of the highest and lowest values, then averages the rest.</dd>
+<dt>Winsorised mean</dt><dd>Replaces extreme values with the nearest value that is kept, then averages everything.</dd>
+</dl>
+
+<h3>Location</h3>
+<p>Quantiles cut sorted data into equal shares: quartiles into four, quintiles into five, deciles into ten, percentiles into a hundred. The <strong>interquartile range</strong> is the third quartile minus the first.</p>
+
+<h3>Spread</h3>
+<p>The range uses two points only. The mean absolute deviation, variance and standard deviation use all of them. <strong>Semi-deviation</strong> looks only at results below the mean, or below a chosen target, which is closer to what most people mean by risk. The <strong>coefficient of variation</strong> divides spread by the mean, so assets with very different average returns can be compared.</p>
+
+<h3>Shape</h3>
+<dl>
+<dt>Positive (right) skew</dt><dd>Frequent small losses and a few large gains. For a single-peaked distribution, the usual order is mode, then median, then mean.</dd>
+<dt>Negative (left) skew</dt><dd>Frequent small gains and a few large losses. The usual order reverses.</dd>
+<dt>Excess kurtosis</dt><dd>Tail weight compared with a normal distribution. Above zero is fat-tailed (leptokurtic), below zero is thin-tailed (platykurtic), and zero matches the normal (mesokurtic).</dd>
+</dl>
+
+<h3>Co-movement</h3>
+<p><strong>Covariance</strong> shows the direction of joint movement, but its size depends on the units. <strong>Correlation</strong> rescales it to lie between −1 and +1. Both measure <em>linear</em> association only, and neither shows that one series causes the other.</p>
+
+<h2>Formulas</h2>
+<h3>Position of a percentile</h3>
+\[ L_y = (n + 1)\frac{y}{100} \]
+<p>Where \(L_y\) is the position in the sorted data, \(n\) is the number of observations, and \(y\) is the percentile. If \(L_y\) is not a whole number, interpolate between the two neighbours.</p>
+
+<h3>Spread</h3>
+\[ MAD = \frac{\sum_{i=1}^{n} |X_i - \bar{X}|}{n} \]
+\[ s^2 = \frac{\sum_{i=1}^{n} (X_i - \bar{X})^2}{n - 1} \]
+<p>Where \(X_i\) is each observation, \(\bar{X}\) is the sample mean, \(n\) is the sample size, and \(s^2\) is the sample variance. The sample standard deviation \(s\) is its square root.</p>
+\[ s_{down} = \sqrt{\frac{\sum_{X_i \le B} (X_i - B)^2}{n - 1}} \]
+\[ CV = \frac{s}{\bar{X}} \]
+<p>Where \(B\) is the target (use \(\bar{X}\) for the plain semi-deviation), the sum covers only observations at or below \(B,\) \(n\) is the size of the <em>whole</em> sample, and \(CV\) is the coefficient of variation.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> sources differ on the semi-deviation divisor. This note uses \(n - 1\) with the full sample size. The empyrical risk library divides by \(n\) instead, and the Wikipedia article does not say which divisor to use.</p></blockquote>
+<h3>Shape</h3>
+\[ S = \frac{1}{n}\,\frac{\sum_{i=1}^{n} (X_i - \bar{X})^3}{s^3} \]
+\[ K_E = \frac{1}{n}\,\frac{\sum_{i=1}^{n} (X_i - \bar{X})^4}{s^4} - 3 \]
+<p>Where \(S\) is approximate skewness and \(K_E\) is approximate excess kurtosis, both for large samples.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> the U.S. NIST handbook computes \(s\) with \(n\) in these two ratios, while OpenStax uses the sample \(s\) with \(n - 1.\) The gap fades in large samples but is visible in small ones.</p></blockquote>
+<h3>Co-movement</h3>
+\[ s_{XY} = \frac{\sum_{i=1}^{n} (X_i - \bar{X})(Y_i - \bar{Y})}{n - 1} \]
+\[ r_{XY} = \frac{s_{XY}}{s_X s_Y} \]
+<p>Where \(s_{XY}\) is the sample covariance, \(r_{XY}\) is the sample correlation, and \(s_X\) and \(s_Y\) are the sample standard deviations.</p>
+
+<h2>Worked example</h2>
+<p>Eight monthly returns, in percent: 4, −2, 7, 1, −6, 9, 3, 0.</p>
+<ol>
+<li>Mean: \(16/8 = 2.0.\)</li>
+<li>Sorted: −6, −2, 0, 1, 3, 4, 7, 9. Median: \((1 + 3)/2 = 2.0.\)</li>
+<li>75th percentile: \(L = 9 \times 0.75 = 6.75,\) so \(4 + 0.75 \times (7 - 4) = 6.25.\)</li>
+<li>Absolute deviations sum to 30, so \(MAD = 30/8 = 3.75.\)</li>
+<li>Squared deviations sum to 164, so \(s^2 = 164/7 = 23.43\) and \(s = 4.84.\)</li>
+<li>Squared deviations below the mean sum to 85, so the semi-deviation is \(\sqrt{85/7} = 3.48.\)</li>
+<li>\(CV = 4.84/2.0 = 2.42.\)</li>
+<li>Cubed deviations sum to −108, so \(S = (-108/8)/4.84^3 = -0.12,\) a slight left skew.</li>
+</ol>
+<p>A second fund returned 3, −1, 4, 2, −5, 6, 1, −2 in the same months. Its mean is 1.0 and its standard deviation is 3.55. The cross-products of deviations sum to 115, so the covariance is \(115/7 = 16.43.\) The correlation is \(16.43/(4.84 \times 3.55) = 0.96,\) so these two funds offer each other little diversification.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Dividing by \(n\) for a sample variance. Use \(n - 1\) for a sample and \(N\) for a full population.</li>
+<li>Comparing a kurtosis of 3 with an excess kurtosis of 0 as if they differed. They describe the same shape.</li>
+<li>Reading the coefficient of variation when the mean is near zero or negative. It loses its meaning.</li>
+<li>Concluding that zero correlation means no relationship. A perfect U-shape can have zero correlation.</li>
+</ul>
+<p><strong>Calculator tip:</strong> most financial calculators show two standard deviations, \(s_x\) (divides by \(n - 1\)) and \(\sigma_x\) (divides by \(n\)). Here they would be 4.84 and 4.53. Choose \(s_x\) unless you are told the data are the whole population.</p>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Find the 25th percentile of the eight returns.</summary>
+<p>\(L = 9 \times 0.25 = 2.25,\) so it lies a quarter of the way from the second value (−2) to the third (0): \(-2 + 0.25 \times 2 = -1.5.\)</p>
+</details>
+<details>
+<summary>A strategy earns small steady gains and has rare, severe losses. What sign is its skewness, and is the mean likely above or below the median?</summary>
+<p>Negative skew. The rare losses drag the mean below the median.</p>
+</details>
+<details>
+<summary>Fund X has mean 12% and standard deviation 18%. Fund Y has mean 4% and standard deviation 7%. Which has less risk per unit of return?</summary>
+<p>X, with \(CV = 18/12 = 1.50.\) Y has \(CV = 7/4 = 1.75.\)</p>
+</details>
+<details>
+<summary>In a 100-point sample, how do a 5% trimmed mean and a 5% winsorised mean treat the extremes, if 2.5% is cut from each end?</summary>
+<p>Trimming removes the extreme observations and averages what is left. Winsorising keeps the sample size but replaces each extreme with the nearest remaining value.</p>
+</details>
+<details>
+<summary>Both series are measured in percent and then converted to decimals. What happens to the covariance and the correlation?</summary>
+<p>Covariance falls by a factor of 10,000 because both deviations shrink by 100. Correlation does not change.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-introductory-statistics-bundle">OpenStax, Introductory Business Statistics 2e</a>: m53795, m53802, m53804, m53806 (location, centre, skewness, spread). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00079 (spread), m00086 (correlation). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/OpenIntroStat/openintro-statistics">OpenIntro Statistics</a>: ch. 2. CC BY-SA 3.0.</li>
+<li><a href="https://github.com/QuantEcon/lecture-python-intro">QuantEcon, A First Course in Quantitative Economics</a>: prob_dist (skewness, kurtosis). licence not stated in the repository.</li>
+<li><a href="https://www.itl.nist.gov/div898/handbook/eda/section3/eda35b.htm">NIST/SEMATECH e-Handbook, Measures of Skewness and Kurtosis</a>. U.S. government publication.</li>
+<li><a href="https://en.wikipedia.org/wiki/Downside_risk">Downside risk</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/scipy/scipy">SciPy documentation in code</a>. Used to recompute results. BSD licence.</li>
+<li><a href="https://github.com/stefan-jansen/empyrical-reloaded">empyrical-reloaded</a>. Used to recompute results. Apache 2.0 licence.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

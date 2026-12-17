@@ -1,0 +1,105 @@
+<article data-topic="Quantitative Methods" data-level="1" data-module="4">
+<h1>QM 05 · No-arbitrage pricing</h1>
+<p><em>2027 Level I, Quantitative Methods, module 4 of 11: The Time Value of Money in Finance.</em></p>
+<h2>Overview</h2>
+<p>Present values dated at the same moment can be added and subtracted. That plain fact is strong enough to set forward interest rates, forward exchange rates and option prices. If two routes give the same future cash flows, they must cost the same today, or someone can make a riskless profit.</p>
+
+<h2>Key concepts</h2>
+<h3>Cash flow additivity</h3>
+<p>The present value of a set of cash flows equals the sum of the present values of its parts. So you can split a complex stream into simple pieces, or compare two streams by valuing their <em>difference</em>. If the difference has zero present value, the streams are worth the same.</p>
+
+<h3>No-arbitrage</h3>
+<p><strong>Arbitrage</strong> is a riskless profit that needs no money of your own. In markets that work well it disappears quickly, because traders buy the cheap route and sell the expensive one. Pricing by no-arbitrage assumes that this has already happened.</p>
+
+<h3>The method</h3>
+<ol>
+<li>Find two strategies with identical future cash flows.</li>
+<li>Set their costs today equal.</li>
+<li>Solve for the one unknown.</li>
+</ol>
+<p>The three applications below use these same steps.</p>
+
+<h2>Formulas</h2>
+<h3>Implied forward rate</h3>
+\[ (1 + f_{A,B-A})^{B-A} = \frac{(1 + z_B)^B}{(1 + z_A)^A} \]
+<p>Where \(z_A\) and \(z_B\) are annual spot rates for \(A\) and \(B\) years (\(B &gt; A\)), and \(f_{A,B-A}\) is the forward rate that starts in \(A\) years and lasts \(B - A\) years.</p>
+<p>The two routes are: lend for \(B\) years, or lend for \(A\) years and roll over at a rate fixed today.</p>
+
+<h3>Forward exchange rate</h3>
+\[ F = S \times \frac{1 + r_p}{1 + r_b} \]
+<p>Where \(S\) is the spot rate quoted as units of price currency per one unit of base currency, \(F\) is the one-year forward rate in the same quote, \(r_p\) is the price-currency interest rate, and \(r_b\) is the base-currency interest rate.</p>
+<p>With continuous compounding over \(T\) years:</p>
+\[ F = S\, e^{(r_p - r_b)T} \]
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> quote conventions differ between sources. This note writes 85.00 INR per USD with INR as the price currency. Confirm how the curriculum labels the two currencies before you decide which rate goes on top.</p></blockquote>
+<h3>One-period option value by replication</h3>
+\[ h = \frac{c_u - c_d}{S_u - S_d} \]
+<p>Where \(h\) is the hedge ratio (units of the asset per option), \(c_u\) and \(c_d\) are the option payoffs after an up or down move, and \(S_u\) and \(S_d\) are the asset prices after those moves.</p>
+\[ c_0 = h S_0 - \frac{h S_d - c_d}{1 + r} \]
+<p>Where \(c_0\) is the option value today, \(S_0\) is the asset price today, and \(r\) is the risk-free rate for the period. Holding \(h\) units of the asset and being short one option pays the same amount in both states, so that package must earn the risk-free rate.</p>
+<p>The same answer comes from risk-neutral weights:</p>
+\[ c_0 = \frac{q\,c_u + (1 - q)\,c_d}{1 + r} \]
+\[ q = \frac{(1 + r) - d}{u - d} \]
+<p>Where \(u = S_u/S_0,\) \(d = S_d/S_0,\) and \(q\) is the risk-neutral probability of an up move. It needs \(d &lt; 1 + r &lt; u.\)</p>
+
+<h2>Worked example</h2>
+<p><strong>Forward rate.</strong> The one-year spot rate is 3% and the two-year spot rate is 4%.</p>
+\[ f_{1,1} = \frac{1.04^2}{1.03} - 1 = 5.01\% \]
+<p>The forward rate is above both spot rates. The second year has to earn enough to pull the two-year average up from 3% to 4%.</p>
+<p><strong>Forward exchange rate.</strong> Spot is 85.00 INR per USD. One-year rates are 6.5% in INR and 4.0% in USD.</p>
+\[ F = 85.00 \times \frac{1.065}{1.040} = 87.04 \]
+<p>Check the two routes for 1 USD. Invest it in dollars and sell the proceeds forward: \(1.04 \times 87.04 = 90.53\) INR, using the unrounded forward rate. Convert at spot and invest in rupees: \(85.00 \times 1.065 = 90.53\) INR. They match.</p>
+<p><strong>Call option.</strong> An asset at 100 will be worth 120 or 90 in one year. The risk-free rate is 3%. Value a call with strike 105.</p>
+<ol>
+<li>Payoffs: 15 if up, 0 if down.</li>
+<li>Hedge ratio: \(h = 15/30 = 0.5.\)</li>
+<li>Riskless payoff: \(0.5 \times 90 = 45\) in both states (\(0.5 \times 120 - 15 = 45\)).</li>
+<li>Value: \(0.5 \times 100 - 45/1.03 = 6.31.\)</li>
+<li>Check: \(q = (1.03 - 0.90)/0.30 = 0.4333,\) and \(0.4333 \times 15/1.03 = 6.31.\)</li>
+</ol>
+<p>No real-world probability of an up move was needed at any point.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Adding present values that refer to different dates.</li>
+<li>Approximating the forward rate as \(2 \times 4\% - 3\% = 5\%\) when the answer choices are close together. The exact figure is 5.01%.</li>
+<li>Putting the interest rates upside down in the currency formula. Sense check: the currency with the <em>higher</em> interest rate trades at a forward discount.</li>
+<li>Reading \(q\) as a forecast. It is a pricing weight, not a belief.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>At a 10% rate, stream X pays 40 at the end of each of three years. What single payment at the end of year 3 is worth the same?</summary>
+<p>The present value of X is 99.47. Carried forward three years: \(99.47 \times 1.10^3 = 132.40.\)</p>
+</details>
+<details>
+<summary>The two-year spot rate is 3.0% and the three-year spot rate is 3.5%. What is the one-year rate, two years forward?</summary>
+<p>\(1.035^3/1.03^2 - 1 = 4.51\%.\)</p>
+</details>
+<details>
+<summary>In the currency example, a bank quotes a one-year forward of 88.00 INR per USD. Is the dollar cheap or expensive forward, and what would an arbitrageur do?</summary>
+<p>Expensive: fair value is 87.04. Borrow rupees, buy dollars spot, invest them at 4%, and sell the proceeds forward at 88.00. This locks in more rupees than the loan costs.</p>
+</details>
+<details>
+<summary>Using the same tree, what is a put with strike 105 worth?</summary>
+<p>It pays 0 if up and 15 if down. With \(1 - q = 0.5667,\) the value is \(0.5667 \times 15/1.03 = 8.25.\)</p>
+</details>
+<details>
+<summary>A colleague raises the real-world chance of an up move from 50% to 70%. What happens to the replication value of the call?</summary>
+<p>Nothing, as long as today's price, the two possible prices and the risk-free rate stay the same. Replication does not use real-world probabilities.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Forward_rate">Forward rate</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Interest_rate_parity">Interest rate parity</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/">MIT OpenCourseWare 15.401 Finance Theory I, options and fixed-income lectures</a>. CC BY-NC-SA. Search extracts only.</li>
+<li><a href="https://github.com/lballabio/QuantLib">QuantLib</a>. Used to recompute results. BSD-style licence.</li>
+<li><a href="https://github.com/QuantEcon/lecture-python-intro">QuantEcon, A First Course in Quantitative Economics</a>: monte_carlo (risk-neutral pricing). licence not stated in the repository.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>
