@@ -25,6 +25,7 @@ Settings, Pages, Deploy from a branch. Delete `.github/workflows/pages.yml` in t
 - **Notes:** a highlight with a note shows a dotted underline. Notes can be up to 2000 characters.
 - **Bookmarks:** open the menu (tap the middle of the screen) and tap the bookmark icon. A small ribbon shows on bookmarked pages.
 - **List:** the speech-bubble icon in the menu lists every highlight, note and bookmark in the current note. Tap one to jump to it.
+- **All notes at once:** on the notes screen, tap *Highlights and notes* (it appears once you have any). It lists everything grouped by note, with filters for notes, each colour and bookmarks, plus search over highlighted text, your notes and note titles. Tap an item to open that note at the exact spot. The back button returns to the list.
 - **Formulas:** copying a highlight that includes a rendered formula gives its LaTeX source.
 - **Backup:** annotations live only in this browser. On the notes screen, use *Export highlights and notes* to save a JSON file and *Import backup* to restore it (it merges, newest edit wins). Do this now and then, because clearing the browser's site data deletes them.
 
