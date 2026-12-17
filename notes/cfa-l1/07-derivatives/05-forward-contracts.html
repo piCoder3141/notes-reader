@@ -4,6 +4,7 @@
 
 <h2>Overview</h2>
 <p>Price and value are different words here. The forward <em>price</em> is fixed in the contract on day one. The contract's <em>value</em> starts at zero and moves every day. This note follows that value, then applies it to interest rates.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> part of this note was not matched to a published source: forward rate agreement settlement convention.</p></blockquote>
 
 <h2>Key concepts</h2>
 <h3>Three moments</h3>
@@ -25,7 +26,7 @@
 \[ V_t(T) = S_t - \frac{F_0(T)}{(1 + r)^{T - t}} \]
 <p>Where \(V_t(T)\) is the value to the long at time \(t,\) \(S_t\) is the spot price now, \(F_0(T)\) is the agreed forward price, and \(T - t\) is the time left.</p>
 <h3>With income and costs</h3>
-\[ V_t(T) = S_t - \text{PV}_t(I) + \text{PV}_t(C) - \frac{F_0(T)}{(1 + r)^{T - t}} \]
+\[ \begin{aligned} V_t(T) &amp;= S_t - \text{PV}_t(I) + \text{PV}_t(C) \\ &amp;\quad - \frac{F_0(T)}{(1 + r)^{T - t}} \end{aligned} \]
 <p>Where \(\text{PV}_t(I)\) and \(\text{PV}_t(C)\) are present values of remaining income and costs.</p>
 <h3>Value from a new forward price</h3>
 \[ V_t(T) = \frac{F_t(T) - F_0(T)}{(1 + r)^{T - t}} \]
@@ -45,8 +46,9 @@
 <p>The share ended above its starting price, but the forward lost money. It needed to beat the 4% cost of carry.</p>
 <p><strong>Interest rates.</strong> One- and two-year spot rates are 3.0% and 3.5%. The one-year rate, one year forward, is \(1.035^2/1.03 - 1 = 4.00\%.\)</p>
 <p><strong>FRA.</strong> A company will borrow 20 million for three months and fixes the rate at 4.0% with an FRA. When the period starts, the reference rate is 4.8%.</p>
-\[ \frac{(0.048 - 0.040) \times 20{,}000{,}000 \times 0.25}{1 + 0.048 \times 0.25} = 39{,}526 \]
-<p>The company receives this now. It offsets the extra interest of 40,000 that it will pay in three months.</p>
+<p>Interest saved, in three months: \((0.048 - 0.040) \times 20{,}000{,}000 \times 0.25 = 40{,}000.\)</p>
+<p>Value when the period starts: \(40{,}000/(1 + 0.048 \times 0.25) = 39{,}526.\)</p>
+<p>The company receives this now. It offsets the extra 40,000 of interest due in three months.</p>
 
 <h2>Common mistakes</h2>
 <ul>

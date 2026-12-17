@@ -4,6 +4,7 @@
 
 <h2>Overview</h2>
 <p>A forecast model is a chain: revenue drives costs, costs and investment drive cash flow, and cash flow drives value. This note walks along the chain and shows how to fit the model to the company.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> part of this note was not matched to a published source: model selection by company type and scenario weighting practice.</p></blockquote>
 
 <h2>Key concepts</h2>
 <h3>Why build one</h3>
@@ -45,11 +46,11 @@
 
 <h2>Formulas</h2>
 <h3>Free cash flow to the firm from operating profit</h3>
-\[ \text{FCFF} = \text{EBIT}(1 - t) + \text{Dep} - \text{Capex} - \Delta \text{WC} \]
+\[ \begin{aligned} \text{FCFF} &amp;= \text{EBIT}(1 - t) + \text{Dep} \\ &amp;\quad - \text{Capex} - \Delta \text{WC} \end{aligned} \]
 <p>Where \(\text{EBIT}\) is operating profit, \(t\) is the tax rate, \(\text{Dep}\) is depreciation and amortisation, \(\text{Capex}\) is capital spending, and \(\Delta \text{WC}\) is the increase in working capital.</p>
 <h3>Value per share</h3>
-\[ V_0 = \frac{\sum \text{PV}(\text{FCFF}_t) + \text{PV}(\text{TV}) - \text{Net debt}}{N} \]
-<p>Where \(\text{PV}\) is present value at the WACC, \(\text{TV}\) is terminal value, and \(N\) is diluted shares.</p>
+\[ V_0 = \frac{\text{EV} - \text{Net debt}}{N} \]
+<p>Where \(\text{EV}\) is the present value, at the WACC, of all forecast free cash flows plus the terminal value, and \(N\) is diluted shares.</p>
 <h3>Scenario value</h3>
 \[ V = \sum_{i} p_i V_i \]
 <p>Where \(p_i\) and \(V_i\) are the probability and value of scenario \(i.\)</p>

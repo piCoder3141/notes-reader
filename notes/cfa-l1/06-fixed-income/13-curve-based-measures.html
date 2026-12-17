@@ -4,6 +4,7 @@
 
 <h2>Overview</h2>
 <p>Yield duration assumes that a bond's cash flows never change. For a bond that can be called, put or prepaid, they do. The fix is to move the <em>benchmark curve</em> instead of the bond's own yield, and reprice with a model.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> part of this note was not matched to a published source: empirical duration interpretation and callable bond behaviour.</p></blockquote>
 
 <h2>Key concepts</h2>
 <h3>Why yield duration fails with options</h3>
@@ -37,7 +38,7 @@
 \[ \text{EffC} = \frac{\text{PV}_- + \text{PV}_+ - 2\text{PV}_0}{(\Delta \text{Curve})^2 \times \text{PV}_0} \]
 <p>Same symbols.</p>
 <h3>Price change</h3>
-\[ \%\Delta P \approx -\text{EffD}\,\Delta \text{Curve} + \tfrac{1}{2}\text{EffC}(\Delta \text{Curve})^2 \]
+\[ \begin{aligned} \%\Delta P &amp;\approx -\text{EffD}\,\Delta \text{Curve} \\ &amp;\quad + \tfrac{1}{2}\text{EffC}(\Delta \text{Curve})^2 \end{aligned} \]
 <p>Same symbols. The change is in the benchmark curve, with the bond's spread held constant.</p>
 <h3>Key rate durations</h3>
 \[ \text{EffD} = \sum_{k} \text{KeyD}_k \]
@@ -53,7 +54,7 @@
 <li>If the curve falls by 50 basis points: \(4.74 \times 0.005 + \tfrac{1}{2}(-1{,}265)(0.005)^2 = 0.79\%.\) Duration alone would suggest 2.37%, so negative convexity takes away about two-thirds of the gain.</li>
 </ol>
 <p><strong>Key rates.</strong> A portfolio has key rate durations of 0.4 (2-year), 1.1 (5-year), 3.0 (10-year) and 2.5 (30-year), which add up to 7.0. The curve steepens: the 2-year rate falls 0.20, the 5-year is unchanged, the 10-year rises 0.10 and the 30-year rises 0.30.</p>
-\[ -[0.4(-0.20) + 1.1(0) + 3.0(0.10) + 2.5(0.30)] = -0.97\% \]
+<p>Sum of key rate duration times change: \(0.4(-0.20) + 1.1(0)\) \(+\ 3.0(0.10) + 2.5(0.30),\) which is 0.97. The price change is about <strong>−0.97%</strong>.</p>
 <p>The average of those four changes is only 0.05. Effective duration with a 0.05 parallel shift would predict a loss of just 0.35%. The key rates show the real exposure, which is to the long end.</p>
 
 <h2>Common mistakes</h2>

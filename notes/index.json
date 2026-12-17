@@ -8,8 +8,8 @@
   },
   {
    "path": "cfa-l1/00-start-here.html",
-   "sha": "4d0b28c2073cfa9dbbc4e41dab93e1721b6ebb68",
-   "size": 3000
+   "sha": "fe5a49704a61c28d03bc74375e681010a35dfa95",
+   "size": 6733
   },
   {
    "path": "cfa-l1/01-quantitative-methods/01-required-returns-and-risk-premia.html",
@@ -98,8 +98,8 @@
   },
   {
    "path": "cfa-l1/02-economics/03-fiscal-policy.html",
-   "sha": "734eceb57f4d44da13cf6232c64b879f3d0f8eb1",
-   "size": 6923
+   "sha": "a01e86cb01a0cdf69b8d1be9540f02bd5494ac8a",
+   "size": 6943
   },
   {
    "path": "cfa-l1/02-economics/04-monetary-policy.html",
@@ -113,13 +113,13 @@
   },
   {
    "path": "cfa-l1/02-economics/06-international-trade.html",
-   "sha": "b10f7c91829280ad691d30ac917532f30b0ceab7",
-   "size": 6991
+   "sha": "99d8bd3747078c55fab553424dbb3470520f021e",
+   "size": 6997
   },
   {
    "path": "cfa-l1/02-economics/07-capital-flows-and-fx.html",
-   "sha": "497447c587867aa35025aa374cd33b3d3e0f2e78",
-   "size": 7189
+   "sha": "7087cf61f05a9162a29ad00e29a883ce7a0e78c7",
+   "size": 7183
   },
   {
    "path": "cfa-l1/02-economics/08-exchange-rate-calculations.html",
@@ -143,18 +143,18 @@
   },
   {
    "path": "cfa-l1/03-corporate-finance/04-working-capital-and-liquidity.html",
-   "sha": "f7de48be737d1de1d12b453d619d448c8f639980",
-   "size": 7185
+   "sha": "33122fe916a2b8db5ca62bc1ac2865011f28fffe",
+   "size": 7205
   },
   {
    "path": "cfa-l1/03-corporate-finance/05-capital-allocation.html",
-   "sha": "bf3cdfd08782a9eabd8d8d0e0ceaeb45fb0e0643",
-   "size": 7574
+   "sha": "8fde0e3115c0b71cb499b86bacc24ec6f91fb35e",
+   "size": 7623
   },
   {
    "path": "cfa-l1/03-corporate-finance/06-capital-structure.html",
-   "sha": "455af9e4578de4307abd7f58d610aa4e36ee6800",
-   "size": 6584
+   "sha": "1301913c1049c94f87ba65552e8e7104d0e3718c",
+   "size": 6633
   },
   {
    "path": "cfa-l1/03-corporate-finance/07-business-models.html",
@@ -168,8 +168,8 @@
   },
   {
    "path": "cfa-l1/04-financial-statement-analysis/02-income-statements.html",
-   "sha": "a544b2a4a1e6a55063e903a9961667b5b55e4b28",
-   "size": 7471
+   "sha": "59f1e5925185e7d4cd3f85c5186c4aed600de02c",
+   "size": 7722
   },
   {
    "path": "cfa-l1/04-financial-statement-analysis/03-balance-sheets.html",
@@ -183,8 +183,8 @@
   },
   {
    "path": "cfa-l1/04-financial-statement-analysis/05-cash-flow-statements-2.html",
-   "sha": "981c09b8b9718725cc142531898c9f476eacef0b",
-   "size": 6789
+   "sha": "3606b4ba4491feeab323163134999f6386c59997",
+   "size": 6838
   },
   {
    "path": "cfa-l1/04-financial-statement-analysis/06-inventories.html",
@@ -193,8 +193,8 @@
   },
   {
    "path": "cfa-l1/04-financial-statement-analysis/07-long-term-assets.html",
-   "sha": "fadf07dbab89837d592d491dd689465412581795",
-   "size": 7600
+   "sha": "21acc4b544bda553fa0a38531ae11ca46234a67a",
+   "size": 7823
   },
   {
    "path": "cfa-l1/04-financial-statement-analysis/08-long-term-liabilities-and-equity.html",
@@ -203,8 +203,8 @@
   },
   {
    "path": "cfa-l1/04-financial-statement-analysis/09-income-taxes.html",
-   "sha": "a01b26f87a0d5c21c3744c7b0b51b68d072b30fd",
-   "size": 7200
+   "sha": "0b4c0dbdcfc7696ab74c63ab7ec153e602edf22b",
+   "size": 7444
   },
   {
    "path": "cfa-l1/04-financial-statement-analysis/10-financial-reporting-quality.html",
@@ -218,13 +218,13 @@
   },
   {
    "path": "cfa-l1/04-financial-statement-analysis/12-financial-statement-modeling.html",
-   "sha": "43f27d0357fa22b060136a45ef6dc1dfc71dcb6b",
-   "size": 7586
+   "sha": "6e003fd438187ec7884a9d1b14bd5cedc3dcc93a",
+   "size": 7853
   },
   {
    "path": "cfa-l1/05-equities/01-equity-instrument-features.html",
-   "sha": "7ae46e61c561cdbc3f945d259b260a5d273627c2",
-   "size": 7014
+   "sha": "2738fb8a040815fb8284291f93eddd652f120353",
+   "size": 7255
   },
   {
    "path": "cfa-l1/05-equities/02-share-classes-and-voting.html",
@@ -233,8 +233,8 @@
   },
   {
    "path": "cfa-l1/05-equities/03-equity-issuance-and-trading.html",
-   "sha": "688ede63b5115c647bcc0bb8f5ef245b3526c9fa",
-   "size": 7236
+   "sha": "0319542a4537621a1b7382e53285af73ed5f376a",
+   "size": 7481
   },
   {
    "path": "cfa-l1/05-equities/04-sources-of-equity-returns.html",
@@ -248,8 +248,8 @@
   },
   {
    "path": "cfa-l1/05-equities/06-dcf-and-growth-models.html",
-   "sha": "d8c70ae07cbde73fca0b610358a19f0fc8e4e2b8",
-   "size": 7011
+   "sha": "e00ac6d882a5b4669fb2cf4614913fcaf71adee9",
+   "size": 7242
   },
   {
    "path": "cfa-l1/05-equities/07-relative-valuation.html",
@@ -258,8 +258,8 @@
   },
   {
    "path": "cfa-l1/05-equities/08-forecasting-in-valuation.html",
-   "sha": "e88f245afeffb1edda38f8da9cec841e9fea66ea",
-   "size": 6711
+   "sha": "c1d8cf7787f7b21417447f29936e165f54de23f1",
+   "size": 6976
   },
   {
    "path": "cfa-l1/05-equities/09-industry-analysis.html",
@@ -268,8 +268,8 @@
   },
   {
    "path": "cfa-l1/05-equities/10-company-analysis.html",
-   "sha": "1b8a1f6e067335f1cc483a23eeae3e992caa1cd9",
-   "size": 6588
+   "sha": "570007eb0f24cbe77afd087ca039f568516a2d5e",
+   "size": 6813
   },
   {
    "path": "cfa-l1/05-equities/11-equity-research-reports.html",
@@ -283,13 +283,13 @@
   },
   {
    "path": "cfa-l1/06-fixed-income/01-instrument-features.html",
-   "sha": "5003842c14b4c4d0da16f467b69d92c7242f9744",
-   "size": 7002
+   "sha": "4ba8bef09413724c06de77ba17d144d443a715c7",
+   "size": 7205
   },
   {
    "path": "cfa-l1/06-fixed-income/02-cash-flows-and-types.html",
-   "sha": "26c83b590d8dfb5732b6602cc5b1d0834a76eef3",
-   "size": 7198
+   "sha": "c21514748dd5f0bad3ba519c73e51bc0a2c889cf",
+   "size": 7430
   },
   {
    "path": "cfa-l1/06-fixed-income/03-issuance-and-trading.html",
@@ -303,18 +303,18 @@
   },
   {
    "path": "cfa-l1/06-fixed-income/05-government-issuers.html",
-   "sha": "f55ec01518e347c700e7747883e535d4c201c5eb",
-   "size": 6822
+   "sha": "6440914ded068b1729abaa9615c9b91d83d8302b",
+   "size": 7075
   },
   {
    "path": "cfa-l1/06-fixed-income/06-prices-and-yields.html",
-   "sha": "ce01298aa2d0efda16334d723a8ea71bcaeb6b5b",
-   "size": 6345
+   "sha": "ecaf20b55764897af67f86a9f3daddd7c653bf1f",
+   "size": 6526
   },
   {
    "path": "cfa-l1/06-fixed-income/07-yields-for-fixed-rate-bonds.html",
-   "sha": "8bc8f1be4a8fd2db2fcb428f14e5f261e7be7baa",
-   "size": 7070
+   "sha": "0e6c463e00e1d88e11c39b509e8f986d28357b74",
+   "size": 7287
   },
   {
    "path": "cfa-l1/06-fixed-income/08-floating-and-money-market-yields.html",
@@ -328,8 +328,8 @@
   },
   {
    "path": "cfa-l1/06-fixed-income/10-interest-rate-risk-and-return.html",
-   "sha": "fe4e6e03f3fdcc06c64f46d0fdff1d1905dce3d1",
-   "size": 6231
+   "sha": "c0a4bb7c84deec55631af6c56e4a2804498ea50d",
+   "size": 6429
   },
   {
    "path": "cfa-l1/06-fixed-income/11-yield-based-duration.html",
@@ -343,13 +343,13 @@
   },
   {
    "path": "cfa-l1/06-fixed-income/13-curve-based-measures.html",
-   "sha": "36c7c8015424674553ab680a29f1e6c615d31a2a",
-   "size": 7173
+   "sha": "5f9535cb0c85f347ce03098d4131e890f426321e",
+   "size": 7555
   },
   {
    "path": "cfa-l1/06-fixed-income/14-credit-risk.html",
-   "sha": "15221738b9dd824639d184ae6bb2837373ae4328",
-   "size": 6529
+   "sha": "38b5d980fdc46dc8a0b12e9777124f80edfa975a",
+   "size": 6760
   },
   {
    "path": "cfa-l1/06-fixed-income/15-government-credit.html",
@@ -363,13 +363,13 @@
   },
   {
    "path": "cfa-l1/06-fixed-income/17-securitization.html",
-   "sha": "779a16889ea036167a9b52efc7fcd56e8b8706c2",
-   "size": 6416
+   "sha": "9c5e3283f63b75e8ee473506a68a684128f0df44",
+   "size": 6465
   },
   {
    "path": "cfa-l1/06-fixed-income/18-asset-backed-securities.html",
-   "sha": "da0aff48808f4cebbabecc808599dab528622699",
-   "size": 6909
+   "sha": "9ba7956f639a27e359831cde83f9bf8cb83ad896",
+   "size": 7175
   },
   {
    "path": "cfa-l1/06-fixed-income/19-mortgage-backed-securities.html",
@@ -378,13 +378,13 @@
   },
   {
    "path": "cfa-l1/07-derivatives/01-derivative-markets.html",
-   "sha": "1d4a5cc157733fdace8c1db4ffa1fcda3a088baf",
-   "size": 6224
+   "sha": "8198cbf58c4f2aa142408b87be7fe9821e76c4ea",
+   "size": 6439
   },
   {
    "path": "cfa-l1/07-derivatives/02-forwards-swaps-options.html",
-   "sha": "607db91ec1f005e3d37695350cd3f4236b21bf98",
-   "size": 6729
+   "sha": "15bcf9cab5ccf319f9b5ab6cef486c8687f8f862",
+   "size": 6953
   },
   {
    "path": "cfa-l1/07-derivatives/03-uses-of-derivatives.html",
@@ -393,28 +393,28 @@
   },
   {
    "path": "cfa-l1/07-derivatives/04-arbitrage-and-cost-of-carry.html",
-   "sha": "cb0bbfadf4434d18e2f5e617bcba486a5fd59770",
-   "size": 6429
+   "sha": "8ba81622e4b6f70ad536d05692e5ca6f169c5f64",
+   "size": 6639
   },
   {
    "path": "cfa-l1/07-derivatives/05-forward-contracts.html",
-   "sha": "600064b943b47d20c7fe786fdbd6d29840b95668",
-   "size": 6399
+   "sha": "27d5ea7542276faa6706c5d5f0850259b2196419",
+   "size": 6741
   },
   {
    "path": "cfa-l1/07-derivatives/06-futures-contracts.html",
-   "sha": "f14653e2c0df00825fd5fb088c037eca9f7af73f",
-   "size": 6181
+   "sha": "b4d0371d3e20bc6a773a4e3566287ae2a6584e26",
+   "size": 6415
   },
   {
    "path": "cfa-l1/07-derivatives/07-swaps.html",
-   "sha": "ad1485221eedc422ce9a91ada495cd87b14c7d16",
-   "size": 6447
+   "sha": "95cec0f2d510fedf754e5f34de94f8367c805a06",
+   "size": 6638
   },
   {
    "path": "cfa-l1/07-derivatives/08-option-value.html",
-   "sha": "a6b7f66edd3b49820b25340fd6dbb37823ae01de",
-   "size": 6422
+   "sha": "99ba034fa8d1f14c794598ddcab2bc209427cbb2",
+   "size": 6471
   },
   {
    "path": "cfa-l1/07-derivatives/09-put-call-parity.html",
@@ -428,8 +428,8 @@
   },
   {
    "path": "cfa-l1/08-alternative-investments/01-features-and-structures.html",
-   "sha": "2cf3baed9b4ac97e8c115cbbd1f958f735cab124",
-   "size": 6728
+   "sha": "7ad36fef099e849e4efb2c519c1a5aaeaab7093a",
+   "size": 6959
   },
   {
    "path": "cfa-l1/08-alternative-investments/02-performance-and-returns.html",
@@ -438,23 +438,23 @@
   },
   {
    "path": "cfa-l1/08-alternative-investments/03-private-capital.html",
-   "sha": "98f1989964ba02a23458c4077ede011c42587ee8",
-   "size": 7002
+   "sha": "e71154e1382504954bd969d7ac9adb69d655ac06",
+   "size": 7051
   },
   {
    "path": "cfa-l1/08-alternative-investments/04-real-estate-and-infrastructure.html",
-   "sha": "282008d5e28682886aa1c09eb6ea6e35a220d95b",
-   "size": 7212
+   "sha": "74caa652bfc2f13bc6c28219267a2634a672f69c",
+   "size": 7261
   },
   {
    "path": "cfa-l1/08-alternative-investments/05-natural-resources.html",
-   "sha": "c55fb669cd75fabdacacdd25efca33c1d3c2b357",
-   "size": 6683
+   "sha": "903213aa4162367321acd753537712503da9add7",
+   "size": 6746
   },
   {
    "path": "cfa-l1/08-alternative-investments/06-hedge-funds.html",
-   "sha": "e0bb8e51806912b6baa918cd105e9f18f00d3b7e",
-   "size": 7023
+   "sha": "cc57a3e4d1939a010c4b623c67cb2bf6093f3441",
+   "size": 7249
   },
   {
    "path": "cfa-l1/08-alternative-investments/07-digital-assets.html",
@@ -478,8 +478,8 @@
   },
   {
    "path": "cfa-l1/09-portfolio-construction/04-portfolio-planning.html",
-   "sha": "2c4aef6d22f56f58a3ac7f278a75f40412519b3e",
-   "size": 7518
+   "sha": "ad6827da6c53860016e5fff7c92191565ffbda23",
+   "size": 7775
   },
   {
    "path": "cfa-l1/09-portfolio-construction/05-behavioral-biases.html",
@@ -488,8 +488,58 @@
   },
   {
    "path": "cfa-l1/09-portfolio-construction/06-risk-management.html",
-   "sha": "84eafe97504130902ed8a44df344149460ff95a0",
-   "size": 7188
+   "sha": "9479157855714544ff36e7c35b8f049e28fe70ff",
+   "size": 7423
+  },
+  {
+   "path": "cfa-l1/10-ethics/01-ethics-and-trust.html",
+   "sha": "b7ad35127cd896362b9e1e1f942228f5b1d42efc",
+   "size": 6988
+  },
+  {
+   "path": "cfa-l1/10-ethics/02-code-and-standards.html",
+   "sha": "22a527e46850a002c5abb302234e4e528918ec37",
+   "size": 7527
+  },
+  {
+   "path": "cfa-l1/10-ethics/03-standard-1-professionalism.html",
+   "sha": "a90ff2631361cc5fedf131be57214c6f3deab995",
+   "size": 7647
+  },
+  {
+   "path": "cfa-l1/10-ethics/04-standard-2-capital-markets.html",
+   "sha": "7c93bfe4264df0c933e4c27a75982fe6882deba1",
+   "size": 7133
+  },
+  {
+   "path": "cfa-l1/10-ethics/05-standard-3-clients.html",
+   "sha": "ce0d20f6df9d8f06f1c2cff9db728ff4bed228ef",
+   "size": 7530
+  },
+  {
+   "path": "cfa-l1/10-ethics/06-standard-4-employers.html",
+   "sha": "1901b84d5b6fbb8c5c126d43c62348b27d637243",
+   "size": 7346
+  },
+  {
+   "path": "cfa-l1/10-ethics/07-standard-5-analysis.html",
+   "sha": "f54261df22c9a2b0dc9f1fffff44bb4155476c7b",
+   "size": 7202
+  },
+  {
+   "path": "cfa-l1/10-ethics/08-standard-6-conflicts.html",
+   "sha": "989835ae125aede2e6c1a7fb7e1c9a2c01cc178c",
+   "size": 7689
+  },
+  {
+   "path": "cfa-l1/10-ethics/09-standard-7-members-candidates.html",
+   "sha": "249716db0a8833646e79756cb64455d959c1f181",
+   "size": 7268
+  },
+  {
+   "path": "cfa-l1/10-ethics/10-application.html",
+   "sha": "2e6368ffac4f87b170c4460f91dbecdc17daf5a9",
+   "size": 7853
   }
  ]
 }

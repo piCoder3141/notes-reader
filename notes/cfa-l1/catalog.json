@@ -159,7 +159,7 @@
    "module": 3,
    "title": "EC 03 · Fiscal policy",
    "path": "cfa-l1/02-economics/03-fiscal-policy.html",
-   "words": 781,
+   "words": 786,
    "verify_flags": 0,
    "status": "draft - awaiting review"
   },
@@ -186,7 +186,7 @@
    "module": 6,
    "title": "EC 06 · International trade",
    "path": "cfa-l1/02-economics/06-international-trade.html",
-   "words": 790,
+   "words": 789,
    "verify_flags": 0,
    "status": "draft - awaiting review"
   },
@@ -195,7 +195,7 @@
    "module": 7,
    "title": "EC 07 · Capital flows and FX",
    "path": "cfa-l1/02-economics/07-capital-flows-and-fx.html",
-   "words": 820,
+   "words": 817,
    "verify_flags": 1,
    "status": "draft - awaiting review"
   },
@@ -240,7 +240,7 @@
    "module": 4,
    "title": "CF 04 · Working capital",
    "path": "cfa-l1/03-corporate-finance/04-working-capital-and-liquidity.html",
-   "words": 730,
+   "words": 735,
    "verify_flags": 1,
    "status": "draft - awaiting review"
   },
@@ -285,8 +285,8 @@
    "module": 2,
    "title": "FS 02 · Income statements",
    "path": "cfa-l1/04-financial-statement-analysis/02-income-statements.html",
-   "words": 812,
-   "verify_flags": 0,
+   "words": 839,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -330,8 +330,8 @@
    "module": 7,
    "title": "FS 07 · Long-term assets",
    "path": "cfa-l1/04-financial-statement-analysis/07-long-term-assets.html",
-   "words": 809,
-   "verify_flags": 0,
+   "words": 836,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -348,8 +348,8 @@
    "module": 9,
    "title": "FS 09 · Income taxes",
    "path": "cfa-l1/04-financial-statement-analysis/09-income-taxes.html",
-   "words": 837,
-   "verify_flags": 0,
+   "words": 866,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -375,8 +375,8 @@
    "module": 12,
    "title": "FS 12 · Building a model",
    "path": "cfa-l1/04-financial-statement-analysis/12-financial-statement-modeling.html",
-   "words": 841,
-   "verify_flags": 0,
+   "words": 872,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -384,8 +384,8 @@
    "module": 1,
    "title": "EQ 01 · Equity features",
    "path": "cfa-l1/05-equities/01-equity-instrument-features.html",
-   "words": 748,
-   "verify_flags": 0,
+   "words": 773,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -402,8 +402,8 @@
    "module": 3,
    "title": "EQ 03 · Issuing and trading",
    "path": "cfa-l1/05-equities/03-equity-issuance-and-trading.html",
-   "words": 736,
-   "verify_flags": 0,
+   "words": 762,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -429,8 +429,8 @@
    "module": 6,
    "title": "EQ 06 · DCF and growth models",
    "path": "cfa-l1/05-equities/06-dcf-and-growth-models.html",
-   "words": 755,
-   "verify_flags": 0,
+   "words": 773,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -447,8 +447,8 @@
    "module": 8,
    "title": "EQ 08 · Forecasts to value",
    "path": "cfa-l1/05-equities/08-forecasting-in-valuation.html",
-   "words": 734,
-   "verify_flags": 0,
+   "words": 766,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -465,8 +465,8 @@
    "module": 10,
    "title": "EQ 10 · Company analysis",
    "path": "cfa-l1/05-equities/10-company-analysis.html",
-   "words": 698,
-   "verify_flags": 0,
+   "words": 721,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -492,8 +492,8 @@
    "module": 1,
    "title": "FI 01 · Bond features",
    "path": "cfa-l1/06-fixed-income/01-instrument-features.html",
-   "words": 795,
-   "verify_flags": 0,
+   "words": 817,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -501,8 +501,8 @@
    "module": 2,
    "title": "FI 02 · Cash flow types",
    "path": "cfa-l1/06-fixed-income/02-cash-flows-and-types.html",
-   "words": 763,
-   "verify_flags": 0,
+   "words": 788,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -528,8 +528,8 @@
    "module": 5,
    "title": "FI 05 · Government debt",
    "path": "cfa-l1/06-fixed-income/05-government-issuers.html",
-   "words": 715,
-   "verify_flags": 0,
+   "words": 741,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -537,8 +537,8 @@
    "module": 6,
    "title": "FI 06 · Bond pricing",
    "path": "cfa-l1/06-fixed-income/06-prices-and-yields.html",
-   "words": 691,
-   "verify_flags": 0,
+   "words": 709,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -546,8 +546,8 @@
    "module": 7,
    "title": "FI 07 · Yields and spreads",
    "path": "cfa-l1/06-fixed-income/07-yields-for-fixed-rate-bonds.html",
-   "words": 733,
-   "verify_flags": 0,
+   "words": 755,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -573,8 +573,8 @@
    "module": 10,
    "title": "FI 10 · Return and Macaulay",
    "path": "cfa-l1/06-fixed-income/10-interest-rate-risk-and-return.html",
-   "words": 695,
-   "verify_flags": 0,
+   "words": 715,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -600,8 +600,8 @@
    "module": 13,
    "title": "FI 13 · Effective duration",
    "path": "cfa-l1/06-fixed-income/13-curve-based-measures.html",
-   "words": 780,
-   "verify_flags": 0,
+   "words": 820,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -609,8 +609,8 @@
    "module": 14,
    "title": "FI 14 · Credit risk",
    "path": "cfa-l1/06-fixed-income/14-credit-risk.html",
-   "words": 684,
-   "verify_flags": 0,
+   "words": 709,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -645,8 +645,8 @@
    "module": 18,
    "title": "FI 18 · ABS and CDOs",
    "path": "cfa-l1/06-fixed-income/18-asset-backed-securities.html",
-   "words": 777,
-   "verify_flags": 0,
+   "words": 801,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -663,8 +663,8 @@
    "module": 1,
    "title": "DR 01 · Derivative markets",
    "path": "cfa-l1/07-derivatives/01-derivative-markets.html",
-   "words": 685,
-   "verify_flags": 0,
+   "words": 707,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -672,8 +672,8 @@
    "module": 2,
    "title": "DR 02 · Instruments, payoffs",
    "path": "cfa-l1/07-derivatives/02-forwards-swaps-options.html",
-   "words": 757,
-   "verify_flags": 0,
+   "words": 781,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -690,8 +690,8 @@
    "module": 4,
    "title": "DR 04 · Cost of carry",
    "path": "cfa-l1/07-derivatives/04-arbitrage-and-cost-of-carry.html",
-   "words": 751,
-   "verify_flags": 0,
+   "words": 775,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -699,8 +699,8 @@
    "module": 5,
    "title": "DR 05 · Forward valuation",
    "path": "cfa-l1/07-derivatives/05-forward-contracts.html",
-   "words": 715,
-   "verify_flags": 0,
+   "words": 744,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -708,8 +708,8 @@
    "module": 6,
    "title": "DR 06 · Futures pricing",
    "path": "cfa-l1/07-derivatives/06-futures-contracts.html",
-   "words": 688,
-   "verify_flags": 0,
+   "words": 714,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -717,8 +717,8 @@
    "module": 7,
    "title": "DR 07 · Swap valuation",
    "path": "cfa-l1/07-derivatives/07-swaps.html",
-   "words": 725,
-   "verify_flags": 0,
+   "words": 745,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -753,8 +753,8 @@
    "module": 1,
    "title": "AL 01 · Alternatives basics",
    "path": "cfa-l1/08-alternative-investments/01-features-and-structures.html",
-   "words": 721,
-   "verify_flags": 0,
+   "words": 745,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -798,8 +798,8 @@
    "module": 6,
    "title": "AL 06 · Hedge funds",
    "path": "cfa-l1/08-alternative-investments/06-hedge-funds.html",
-   "words": 757,
-   "verify_flags": 0,
+   "words": 782,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -843,8 +843,8 @@
    "module": 4,
    "title": "PC 04 · Planning and the IPS",
    "path": "cfa-l1/09-portfolio-construction/04-portfolio-planning.html",
-   "words": 805,
-   "verify_flags": 0,
+   "words": 831,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   },
   {
@@ -861,8 +861,98 @@
    "module": 6,
    "title": "PC 06 · Risk management",
    "path": "cfa-l1/09-portfolio-construction/06-risk-management.html",
-   "words": 760,
-   "verify_flags": 0,
+   "words": 785,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Ethical and Professional Standards",
+   "module": 1,
+   "title": "ET 01 · Ethics and trust",
+   "path": "cfa-l1/10-ethics/01-ethics-and-trust.html",
+   "words": 823,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Ethical and Professional Standards",
+   "module": 2,
+   "title": "ET 02 · Code and Standards",
+   "path": "cfa-l1/10-ethics/02-code-and-standards.html",
+   "words": 766,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Ethical and Professional Standards",
+   "module": 3,
+   "title": "ET 03 · I Professionalism",
+   "path": "cfa-l1/10-ethics/03-standard-1-professionalism.html",
+   "words": 867,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Ethical and Professional Standards",
+   "module": 4,
+   "title": "ET 04 · II Capital markets",
+   "path": "cfa-l1/10-ethics/04-standard-2-capital-markets.html",
+   "words": 772,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Ethical and Professional Standards",
+   "module": 5,
+   "title": "ET 05 · III Clients",
+   "path": "cfa-l1/10-ethics/05-standard-3-clients.html",
+   "words": 817,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Ethical and Professional Standards",
+   "module": 6,
+   "title": "ET 06 · IV Employers",
+   "path": "cfa-l1/10-ethics/06-standard-4-employers.html",
+   "words": 815,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Ethical and Professional Standards",
+   "module": 7,
+   "title": "ET 07 · V Analysis",
+   "path": "cfa-l1/10-ethics/07-standard-5-analysis.html",
+   "words": 762,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Ethical and Professional Standards",
+   "module": 8,
+   "title": "ET 08 · VI Conflicts",
+   "path": "cfa-l1/10-ethics/08-standard-6-conflicts.html",
+   "words": 808,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Ethical and Professional Standards",
+   "module": 9,
+   "title": "ET 09 · VII Candidates",
+   "path": "cfa-l1/10-ethics/09-standard-7-members-candidates.html",
+   "words": 813,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Ethical and Professional Standards",
+   "module": 10,
+   "title": "ET 10 · Applying the Standards",
+   "path": "cfa-l1/10-ethics/10-application.html",
+   "words": 900,
+   "verify_flags": 1,
    "status": "draft - awaiting review"
   }
  ]
