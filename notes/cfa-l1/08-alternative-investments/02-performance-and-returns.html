@@ -1,0 +1,113 @@
+<article data-topic="Alternative Investments" data-level="1" data-module="2">
+<h1>AL 02 · Measuring returns</h1>
+<p><em>2027 Level I, Alternative Investments, module 2 of 7: Alternative Investment Performance and Returns.</em></p>
+
+<h2>Overview</h2>
+<p>Money in alternatives goes in slowly, comes out unevenly, and is valued by judgement in between. Ordinary return measures can mislead. This note covers how performance is judged and how to get from gross to net.</p>
+
+<h2>Key concepts</h2>
+<h3>Why comparison is hard</h3>
+<dl>
+<dt>Timing of cash flows</dt><dd>Capital is committed, called, invested and returned over years.</dd>
+<dt>Leverage</dt><dd>Borrowing magnifies gains and losses.</dd>
+<dt>Valuation</dt><dd>Many assets are <strong>Level 3</strong>: priced with a model and the manager's assumptions.</dd>
+<dt>Fees and tax</dt><dd>Complicated, and different for each investor.</dd>
+</dl>
+<h3>The life of a private fund</h3>
+<ol>
+<li><strong>Capital commitment:</strong> money is called and invested. Fees are paid and returns are negative.</li>
+<li><strong>Capital deployment:</strong> managers improve the businesses. Cash flow is often still negative.</li>
+<li><strong>Capital distribution:</strong> assets are sold and investors are paid.</li>
+</ol>
+<p>Plot returns against time and you get a <strong>J-curve</strong>: down first, then up. Judging a fund in year 2 says little.</p>
+<h3>Measures</h3>
+<dl>
+<dt>IRR</dt><dd>Suits private funds, because the manager controls cash flow timing. It depends on assumptions about reinvestment, and can be lifted by selling early or by borrowing to delay capital calls.</dd>
+<dt>Multiple of invested capital (MOIC)</dt><dd>Total value over money paid in. Simple, but ignores time.</dd>
+<dt>Time-weighted or yearly returns</dt><dd>Used for hedge funds, with standard deviation and Sharpe ratios. These understate risk when returns are skewed or smoothed.</dd>
+</dl>
+<h3>Leverage</h3>
+<p>Hedge funds borrow through <strong>prime brokers</strong> and derivatives. If losses trigger margin calls, they may have to sell at bad prices. Investors asking for money back at the same time make this worse. <strong>Lockups</strong>, <strong>notice periods</strong> and <strong>gates</strong> (limits on withdrawals) exist to prevent it.</p>
+<h3>Biases in published indexes</h3>
+<dl>
+<dt>Survivorship bias</dt><dd>Failed funds drop out, so averages look too good.</dd>
+<dt>Backfill bias</dt><dd>A fund joins the index with its good history added.</dd>
+</dl>
+<p>Funds also choose whether to report. Investors who joined at different times pay different fees, so one fund can give many net returns.</p>
+
+<h2>Formulas</h2>
+<h3>Multiple of invested capital</h3>
+\[ \text{MOIC} = \frac{\text{Realised} + \text{Unrealised}}{\text{Paid in}} \]
+<p>Where \(\text{Realised}\) is cash already returned, \(\text{Unrealised}\) is the value of remaining investments, and \(\text{Paid in}\) is total capital called.</p>
+<h3>Leveraged return</h3>
+\[ r_L = r + \frac{V_B}{V_C}(r - r_B) \]
+<p>Where \(r\) is the return on the assets, \(V_B\) is borrowed money, \(V_C\) is investors' cash, and \(r_B\) is the borrowing rate.</p>
+<h3>Net return to investors</h3>
+\[ r_i = \frac{P_1 - P_0 - \text{Fees}}{P_0} \]
+<p>Where \(P_0\) and \(P_1\) are opening and closing values before fees, and \(\text{Fees}\) is management plus performance fees.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> check three things in every fee question: whether the management fee uses opening or closing value, whether the performance fee is taken before or after the management fee, and whether a hurdle or high-water mark applies.</p></blockquote>
+
+<h2>Worked example</h2>
+<p>A hedge fund starts with 100 million. It charges a 2% management fee on year-end assets and a 20% performance fee on gains after the management fee. There is a high-water mark and no hurdle.</p>
+<p><strong>Year 1:</strong> assets grow to 125 million.</p>
+<ol>
+<li>Management fee: \(0.02 \times 125 = 2.50\) million.</li>
+<li>Performance fee: \(0.20 \times (125 - 100 - 2.50) = 4.50\) million.</li>
+<li>Net value: \(125 - 2.50 - 4.50 = 118.00\) million. Net return: 18.0%, against 25% gross.</li>
+</ol>
+<p><strong>Year 2:</strong> assets fall to 110 million before fees.</p>
+<ol>
+<li>Management fee: \(0.02 \times 110 = 2.20\) million. No performance fee.</li>
+<li>Net value: \(110 - 2.20 = 107.80\) million. Net return: \(107.80/118 - 1 = -8.6\%.\)</li>
+</ol>
+<p><strong>Year 3:</strong> assets rise to 128 million before fees.</p>
+<ol>
+<li>Management fee: \(0.02 \times 128 = 2.56\) million.</li>
+<li>The high-water mark is 118, not 107.80. Performance fee: \(0.20 \times (128 - 118 - 2.56) = 1.49\) million.</li>
+<li>Net value: 123.95 million. Over three years investors earn 7.4% a year.</li>
+</ol>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Comparing IRRs of funds with very different lengths.</li>
+<li>Charging a performance fee on recovered losses despite a high-water mark.</li>
+<li>Trusting low reported volatility in funds that value their own assets.</li>
+<li>Judging a private fund during the early part of the J-curve.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Investors paid in 80. They have received 60, and the rest is valued at 100. What is the MOIC?</summary>
+<p>\((60 + 100)/80 = 2.0\) times.</p>
+</details>
+<details>
+<summary>Fund A doubles money in 3 years and Fund B in 8. What do MOIC and IRR say?</summary>
+<p>MOIC is 2.0 for both. IRR is far higher for A: about 26% against 9%, for one payment in and one out.</p>
+</details>
+<details>
+<summary>Assets earn 9%, borrowing costs 6%, and debt equals investors' cash. What is the leveraged return?</summary>
+<p>\(9 + 1 \times (9 - 6) = 12\%.\)</p>
+</details>
+<details>
+<summary>Why do hedge fund indexes tend to overstate returns?</summary>
+<p>Failed funds disappear from the data, and new entrants bring favourable past results.</p>
+</details>
+<details>
+<summary>Why does a fund use a gate?</summary>
+<p>To limit withdrawals, so that it is not forced to sell illiquid assets at bad prices.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Hedge_fund">Hedge fund</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Private_equity">Private equity</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/numpy/numpy-financial">numpy-financial</a>. Used to recompute results. BSD licence.</li>
+<li>Not confirmed in a source above: J-curve, MOIC definition and leverage in private funds. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

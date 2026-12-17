@@ -1,0 +1,108 @@
+<article data-topic="Alternative Investments" data-level="1" data-module="7">
+<h1>AL 07 · Digital assets</h1>
+<p><em>2027 Level I, Alternative Investments, module 7 of 7: Introduction to Digital Assets.</em></p>
+
+<h2>Overview</h2>
+<p>A digital asset is a record of ownership on a shared database. Some try to be money, some represent other things, and some are neither. This note covers the technology, the types, and what an investor actually takes on.</p>
+
+<h2>Key concepts</h2>
+<h3>Distributed ledger technology</h3>
+<p>A <strong>distributed ledger</strong> is a database shared among many computers (<strong>nodes</strong>), each with a copy. Changes need agreement, through a <strong>consensus mechanism</strong>, and are protected by <strong>cryptography</strong>. A <strong>blockchain</strong> groups records into linked blocks, so altering an old record would mean altering every later one.</p>
+<dl>
+<dt>Proof of work</dt><dd>Computers compete to solve a hard puzzle. Secure and energy-hungry.</dd>
+<dt>Proof of stake</dt><dd>Participants pledge assets for the right to confirm records. Uses far less energy.</dd>
+<dt>Permissionless</dt><dd>Anyone can join and see every record. No central authority. Bitcoin is an example.</dd>
+<dt>Permissioned</dt><dd>Access is controlled. Faster and cheaper, but depends on whoever is in charge.</dd>
+</dl>
+<h3>Uses in finance</h3>
+<ul>
+<li><strong>Tokenisation:</strong> recording ownership of assets such as property or bonds as tokens, which can be split and transferred easily</li>
+<li>Faster clearing and settlement</li>
+<li>Compliance records that cannot be altered unnoticed</li>
+<li><strong>Smart contracts:</strong> programs that carry out terms automatically when conditions are met</li>
+</ul>
+<h3>Types of digital asset</h3>
+<dl>
+<dt>Cryptocurrencies</dt><dd>Bitcoin and others (<strong>altcoins</strong>). Not issued by a central bank. Some have a fixed supply.</dd>
+<dt>Stablecoins</dt><dd>Aim to keep a steady value by holding reserves, or through an algorithm. They can fail if reserves are weak or confidence goes.</dd>
+<dt>Central bank digital currencies</dt><dd>Digital form of official money.</dd>
+<dt>Tokens</dt><dd><strong>Non-fungible</strong> tokens certify a unique item. <strong>Security</strong> tokens represent ownership of financial assets. <strong>Utility</strong> tokens pay for services on a network. <strong>Governance</strong> tokens give votes.</dd>
+</dl>
+<h3>How they differ from other assets</h3>
+<ul>
+<li>No earnings or interest, so there is nothing to discount. Price depends on adoption and scarcity.</li>
+<li>Rules vary by country and are still developing.</li>
+<li>Trading runs all day, every day, across many venues of uneven quality.</li>
+<li>Limited acceptance as a means of payment.</li>
+</ul>
+<h3>Ways to invest</h3>
+<dl>
+<dt>Direct</dt><dd>Hold coins in a digital <strong>wallet</strong>. Losing the private key means losing the asset.</dd>
+<dt>Centralised exchange</dt><dd>Private companies that hold assets and match orders. Exposed to failure or hacking.</dd>
+<dt>Decentralised exchange</dt><dd>Runs on a blockchain with no central operator. Harder to regulate.</dd>
+<dt>Indirect</dt><dd>Trusts, exchange-traded products, futures, shares in related companies, and hedge funds.</dd>
+</dl>
+<h3>Risk, return and diversification</h3>
+<p>Prices have been extremely volatile, with gains and crashes far beyond those of shares. Correlation with shares was low at first and has risen at times of stress. Fraud, theft, market manipulation and changes in law add risks that ordinary assets do not have.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> this area changes quickly, and the curriculum will lag events. Learn its definitions, and treat any market figures as dated.</p></blockquote>
+
+<h2>Formulas</h2>
+<h3>Portfolio risk with a small holding</h3>
+\[ \sigma_p^2 = w_d^2\sigma_d^2 + w_o^2\sigma_o^2 + 2w_d w_o\,\rho\,\sigma_d\sigma_o \]
+<p>Where \(w_d\) and \(w_o\) are the weights of the digital asset and the rest of the portfolio, \(\sigma_d\) and \(\sigma_o\) are their standard deviations, and \(\rho\) is their correlation.</p>
+<h3>Share of risk from the holding</h3>
+\[ \text{RC}_d = \frac{w_d^2\sigma_d^2 + w_d w_o\,\rho\,\sigma_d\sigma_o}{\sigma_p^2} \]
+<p>Where \(\text{RC}_d\) is the part of total variance that comes from the digital asset.</p>
+
+<h2>Worked example</h2>
+<p>An investor has a balanced portfolio with a standard deviation of 10%. She puts 5% into a digital asset with a standard deviation of 75%. The correlation between them is 0.3.</p>
+<ol>
+<li>Variance from the digital asset alone: \(0.05^2 \times 0.75^2 = 0.00141.\)</li>
+<li>From the rest: \(0.95^2 \times 0.10^2 = 0.00903.\)</li>
+<li>From the two together: \(2 \times 0.05 \times 0.95 \times 0.3 \times 0.75 \times 0.10 = 0.00214.\)</li>
+<li>Portfolio standard deviation: \(\sqrt{0.01257} = 11.2\%.\)</li>
+<li>Share of risk from the 5% holding: 20%.</li>
+</ol>
+<p>A twentieth of the money carries about a fifth of the risk. If the correlation rises to 0.6 in a crisis, the standard deviation becomes 12.1%. The size of a position in money says little about its size in risk.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Using "blockchain" and "cryptocurrency" to mean the same thing. One is a technology, and the other is one use of it.</li>
+<li>Assuming a stablecoin cannot lose value.</li>
+<li>Applying discounted cash flow to an asset with no cash flows.</li>
+<li>Relying on correlations measured in calm periods.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Which consensus mechanism uses far less energy?</summary>
+<p>Proof of stake.</p>
+</details>
+<details>
+<summary>A bank group wants a shared ledger that only its members can use. Which type fits?</summary>
+<p>A permissioned network.</p>
+</details>
+<details>
+<summary>What risk comes with leaving coins on a centralised exchange?</summary>
+<p>The exchange may fail, be hacked or misuse customer assets, and the customer may have little protection.</p>
+</details>
+<details>
+<summary>What is the difference between a security token and a utility token?</summary>
+<p>A security token represents ownership of a financial asset. A utility token pays for services within a network.</p>
+</details>
+<details>
+<summary>Why is it hard to estimate the fundamental value of a cryptocurrency?</summary>
+<p>It produces no earnings, interest or dividends, so its price rests on adoption, scarcity and sentiment.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li>Not confirmed in a source above: distributed ledger design, token types, investment vehicles and risk features. No open source used here covers this module. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

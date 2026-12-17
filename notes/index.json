@@ -425,6 +425,41 @@
    "path": "cfa-l1/07-derivatives/10-binomial-model.html",
    "sha": "6d8ee3c31b8b0767dd230138bb37a42f4ea08d3e",
    "size": 6523
+  },
+  {
+   "path": "cfa-l1/08-alternative-investments/01-features-and-structures.html",
+   "sha": "2cf3baed9b4ac97e8c115cbbd1f958f735cab124",
+   "size": 6728
+  },
+  {
+   "path": "cfa-l1/08-alternative-investments/02-performance-and-returns.html",
+   "sha": "69a779bf959d92451b29e8ec983c886890536db4",
+   "size": 7181
+  },
+  {
+   "path": "cfa-l1/08-alternative-investments/03-private-capital.html",
+   "sha": "98f1989964ba02a23458c4077ede011c42587ee8",
+   "size": 7002
+  },
+  {
+   "path": "cfa-l1/08-alternative-investments/04-real-estate-and-infrastructure.html",
+   "sha": "282008d5e28682886aa1c09eb6ea6e35a220d95b",
+   "size": 7212
+  },
+  {
+   "path": "cfa-l1/08-alternative-investments/05-natural-resources.html",
+   "sha": "c55fb669cd75fabdacacdd25efca33c1d3c2b357",
+   "size": 6683
+  },
+  {
+   "path": "cfa-l1/08-alternative-investments/06-hedge-funds.html",
+   "sha": "e0bb8e51806912b6baa918cd105e9f18f00d3b7e",
+   "size": 7023
+  },
+  {
+   "path": "cfa-l1/08-alternative-investments/07-digital-assets.html",
+   "sha": "2020971bba44c70a32422dcbe3788690ce5f3c2a",
+   "size": 7314
   }
  ]
 }

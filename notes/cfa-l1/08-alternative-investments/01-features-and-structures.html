@@ -1,0 +1,107 @@
+<article data-topic="Alternative Investments" data-level="1" data-module="1">
+<h1>AL 01 · Alternatives basics</h1>
+<p><em>2027 Level I, Alternative Investments, module 1 of 7: Alternative Investment Features, Methods, and Structures.</em></p>
+
+<h2>Overview</h2>
+<p>"Alternative" means anything outside listed shares, ordinary bonds and cash. What these investments share is not what they hold but how they behave: hard to value, hard to sell, and expensive to manage. This note covers the types, the ways in, and the contracts.</p>
+
+<h2>Key concepts</h2>
+<h3>What makes them different</h3>
+<ul>
+<li>Narrow expertise needed from the manager</li>
+<li>Low liquidity and long holding periods</li>
+<li>Less regulation and disclosure</li>
+<li>Limited or unreliable price history</li>
+<li>Higher fees, often tied to performance</li>
+<li>Often low measured correlation with shares and bonds, partly because prices are estimated</li>
+</ul>
+<h3>Categories</h3>
+<dl>
+<dt>Private capital</dt><dd>Private equity and private debt.</dd>
+<dt>Real assets</dt><dd>Real estate, infrastructure, natural resources (land, timber, commodities), and digital assets in some lists.</dd>
+<dt>Hedge funds</dt><dd>Funds using leverage, short selling and derivatives.</dd>
+</dl>
+<h3>Three ways to invest</h3>
+<dl>
+<dt>Fund investing</dt><dd>Give money to a manager who chooses. Least expertise needed, least control, highest fees.</dd>
+<dt>Co-investing</dt><dd>Invest through a fund <em>and</em> directly alongside it in some deals. Lower fees and more learning, but the fund may offer you its weaker deals.</dd>
+<dt>Direct investing</dt><dd>Buy the asset yourself. Most control, no manager fees, but it needs skill, staff and large sums, and is less diversified.</dd>
+</dl>
+<h3>Partnership structure</h3>
+<p>Most funds are <strong>limited partnerships</strong>. The <strong>general partner</strong> (GP) manages the fund and has unlimited liability. <strong>Limited partners</strong> (LPs) supply most of the money and have no role in running it. Investors commit an amount, and the GP <strong>calls</strong> it over time. The rules are in the partnership agreement, and special terms for one investor are in a <strong>side letter</strong>.</p>
+<h3>Pay</h3>
+<dl>
+<dt>Management fee</dt><dd>Typically 1% to 2%. Hedge funds charge it on assets. Private equity funds charge it on <em>committed</em> capital during the investment period.</dd>
+<dt>Performance fee (carried interest)</dt><dd>Often 20% of profit.</dd>
+<dt>Hurdle rate</dt><dd>The return investors must receive before the manager shares in profit. <strong>Hard:</strong> the fee applies only to the part above the hurdle. <strong>Soft:</strong> once the hurdle is passed, the fee applies to all profit.</dd>
+<dt>Catch-up clause</dt><dd>After the hurdle, the GP takes most or all of the next profits until it has its full share of the total.</dd>
+<dt>High-water mark</dt><dd>No performance fee until past losses are recovered.</dd>
+<dt>Clawback</dt><dd>LPs can recover performance fees if later losses show that too much was paid.</dd>
+</dl>
+<h3>Waterfalls</h3>
+<dl>
+<dt>Deal-by-deal (American)</dt><dd>The GP is paid as each deal is sold. Better for the GP.</dd>
+<dt>Whole-of-fund (European)</dt><dd>LPs get back all their capital plus the hurdle first. Better for LPs.</dd>
+</dl>
+
+<h2>Formulas</h2>
+<h3>GP's return with a hard hurdle</h3>
+\[ r_{\text{GP}} = \max[0,\; p\,(r - r_h)] \]
+<p>Where \(p\) is the performance fee rate, \(r\) is the fund's return for the period, and \(r_h\) is the hurdle rate.</p>
+<h3>GP's return with a full catch-up</h3>
+\[ r_{\text{GP}} = \max[0,\; r_{cu} + p\,(r - r_h - r_{cu})] \]
+\[ r_{cu} = \frac{p \times r_h}{1 - p} \]
+<p>Where \(r_{cu}\) is the catch-up amount, for cases where \(r\) is above \(r_h + r_{cu}.\) The GP then ends up with \(p \times r.\)</p>
+
+<h2>Worked example</h2>
+<p>A fund earns 18% on 50 million in one year. The performance fee is 20% with an 8% hurdle. Ignore the management fee.</p>
+<ol>
+<li><strong>Hard hurdle, no catch-up:</strong> \(0.20 \times (18\% - 8\%) = 2.0\%,\) or 1.0 million.</li>
+<li><strong>Full catch-up:</strong> the catch-up amount is \(0.20 \times 8\%/0.80 = 2.0\%.\) The fee is \(2.0 + 0.20 \times (18 - 8 - 2) = 3.6\%,\) or 1.8 million.</li>
+<li>The second equals 20% of the whole 18%, as if there were no hurdle.</li>
+</ol>
+<p>The clause costs investors 0.8 million in this one year. Two funds that both advertise "20% over 8%" can have very different costs.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Confusing a hurdle rate with a high-water mark. The first is a minimum return; the second is a past peak in value.</li>
+<li>Assuming low correlation is real. Smoothed valuations make it look lower than it is.</li>
+<li>Thinking LPs have unlimited liability.</li>
+<li>Charging private equity management fees only on invested money. They are usually based on commitments at first.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Which method gives the investor the most control and the least diversification?</summary>
+<p>Direct investing.</p>
+</details>
+<details>
+<summary>Which waterfall favours limited partners?</summary>
+<p>The whole-of-fund (European) waterfall.</p>
+</details>
+<details>
+<summary>A fund returns 12% with a 5% hard hurdle and a 20% fee. What is the performance fee?</summary>
+<p>\(0.20 \times (12\% - 5\%) = 1.4\%.\)</p>
+</details>
+<details>
+<summary>A fund's value goes from 100 to 120, then 110, then 118. Is a performance fee due in the third year with a high-water mark?</summary>
+<p>No. The value is still below the peak of 120.</p>
+</details>
+<details>
+<summary>What is the purpose of a clawback?</summary>
+<p>To let investors recover performance fees paid on early gains if the fund later loses money.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Private_equity">Private equity</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Hedge_fund">Hedge fund</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li>Not confirmed in a source above: investment method comparison, waterfall types and clawback terms. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

@@ -747,6 +747,69 @@
    "words": 719,
    "verify_flags": 0,
    "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Alternative Investments",
+   "module": 1,
+   "title": "AL 01 · Alternatives basics",
+   "path": "cfa-l1/08-alternative-investments/01-features-and-structures.html",
+   "words": 721,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Alternative Investments",
+   "module": 2,
+   "title": "AL 02 · Measuring returns",
+   "path": "cfa-l1/08-alternative-investments/02-performance-and-returns.html",
+   "words": 734,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Alternative Investments",
+   "module": 3,
+   "title": "AL 03 · Private capital",
+   "path": "cfa-l1/08-alternative-investments/03-private-capital.html",
+   "words": 765,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Alternative Investments",
+   "module": 4,
+   "title": "AL 04 · Real estate, infra",
+   "path": "cfa-l1/08-alternative-investments/04-real-estate-and-infrastructure.html",
+   "words": 723,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Alternative Investments",
+   "module": 5,
+   "title": "AL 05 · Natural resources",
+   "path": "cfa-l1/08-alternative-investments/05-natural-resources.html",
+   "words": 736,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Alternative Investments",
+   "module": 6,
+   "title": "AL 06 · Hedge funds",
+   "path": "cfa-l1/08-alternative-investments/06-hedge-funds.html",
+   "words": 757,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Alternative Investments",
+   "module": 7,
+   "title": "AL 07 · Digital assets",
+   "path": "cfa-l1/08-alternative-investments/07-digital-assets.html",
+   "words": 788,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
   }
  ]
 }
