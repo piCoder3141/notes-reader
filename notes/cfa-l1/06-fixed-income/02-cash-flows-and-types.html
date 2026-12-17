@@ -1,0 +1,115 @@
+<article data-topic="Fixed Income" data-level="1" data-module="2">
+<h1>FI 02 · Cash flow types</h1>
+<p><em>2027 Level I, Fixed Income, module 2 of 19: Fixed-Income Cash Flows and Types.</em></p>
+
+<h2>Overview</h2>
+<p>Two bonds with the same yield and maturity can send cash back on very different timetables. This note covers those timetables, the options buried in some bonds, and how law and tax shape who buys what.</p>
+
+<h2>Key concepts</h2>
+<h3>How principal is repaid</h3>
+<dl>
+<dt>Bullet</dt><dd>All principal at maturity.</dd>
+<dt>Fully amortising</dt><dd>Level payments that repay all principal by the end, as in most mortgages.</dd>
+<dt>Partially amortising</dt><dd>Some principal along the way, then a larger <strong>balloon</strong> at maturity.</dd>
+<dt>Sinking fund</dt><dd>The issuer retires part of the issue each year. Lower credit risk, but holders may be repaid when rates are low.</dd>
+<dt>Waterfall</dt><dd>Classes of investors are paid in order, as in securitised debt.</dd>
+</dl>
+<h3>How interest is paid</h3>
+<dl>
+<dt>Fixed</dt><dd>Same amount each time.</dd>
+<dt>Floating</dt><dd>Reference rate plus a margin. May have a <strong>cap</strong> (maximum, good for the issuer) or a <strong>floor</strong> (minimum, good for the investor).</dd>
+<dt>Step-up</dt><dd>Coupon rises on set dates.</dd>
+<dt>Credit-linked</dt><dd>Coupon changes if the rating changes.</dd>
+<dt>Payment-in-kind (PIK)</dt><dd>Interest paid with more debt. A sign of strain or heavy borrowing.</dd>
+<dt>Inflation-linked</dt><dd>Payments rise with a price index. In a <strong>capital-indexed</strong> bond, principal is adjusted and the coupon rate applies to the new amount.</dd>
+<dt>Zero-coupon and deferred</dt><dd>Little or no interest until later.</dd>
+</dl>
+<h3>Who benefits from built-in options?</h3>
+<dl>
+<dt>Callable</dt><dd>The <em>issuer</em> can repay early, usually when rates fall. Investors want a higher yield.</dd>
+<dt>Putable</dt><dd>The <em>holder</em> can sell back, usually when rates rise. Investors accept a lower yield.</dd>
+<dt>Convertible</dt><dd>The <em>holder</em> can swap into shares. Lower coupon, with a share in gains.</dd>
+<dt>Contingent convertible (CoCo)</dt><dd>Converts or is written down automatically if a bank's capital falls too low. This hurts holders, so it pays more.</dd>
+</dl>
+<h3>Legal and regulatory setting</h3>
+<dl>
+<dt>Domestic</dt><dd>Local issuer, local currency, local market.</dd>
+<dt>Foreign</dt><dd>Foreign issuer selling in a local market, in that currency.</dd>
+<dt>Eurobond</dt><dd>Sold internationally, outside the jurisdiction of the currency's home country. Lighter regulation. The name has nothing to do with the euro or Europe.</dd>
+<dt>Global</dt><dd>Sold in several markets at once.</dd>
+</dl>
+<h3>Tax</h3>
+<p>Interest is normally taxed as income, and price gains often at another rate. Some local government bonds are tax-exempt in certain countries. Bonds issued at a deep discount may be taxed each year on the built-up discount, although no cash has arrived.</p>
+
+<h2>Formulas</h2>
+<h3>Level payment on an amortising loan</h3>
+\[ A = \frac{r \times P}{1 - (1 + r)^{-N}} \]
+<p>Where \(A\) is the payment, \(r\) is the rate per period, \(P\) is the amount borrowed, and \(N\) is the number of payments.</p>
+<h3>Inflation-linked coupon</h3>
+\[ \text{Coupon}_t = \frac{c}{m} \times \text{Par} \times \frac{I_t}{I_0} \]
+<p>Where \(c\) is the real coupon rate, \(m\) is payments a year, and \(I_t/I_0\) is the growth in the price index since issue.</p>
+<h3>Conversion figures</h3>
+\[ \text{CR} = \frac{\text{Par}}{\text{CP}} \]
+\[ \text{CV} = \text{CR} \times S \]
+<p>Where \(\text{CR}\) is the conversion ratio (shares per bond), \(\text{CP}\) is the conversion price, \(\text{CV}\) is conversion value, and \(S\) is the share price.</p>
+<h3>Tax-equivalent yield</h3>
+\[ \text{TEY} = \frac{y_{\text{exempt}}}{1 - t} \]
+<p>Where \(y_{\text{exempt}}\) is the tax-free yield and \(t\) is the investor's tax rate.</p>
+
+<h2>Worked example</h2>
+<p>A four-year loan of 1,000 at 6% is repaid in level yearly payments.</p>
+<ol>
+<li>Payment: \(0.06 \times 1{,}000/(1 - 1.06^{-4}) = 288.59.\)</li>
+<li>Year 1 interest: \(1{,}000 \times 0.06 = 60.00.\) Principal: \(288.59 - 60 = 228.59.\)</li>
+<li>Year 2 interest: \(771.41 \times 0.06 = 46.28,\) so more of the payment repays principal.</li>
+</ol>
+<p>A bullet bond at 6% would pay 60, 60, 60 and 1,060. A lender to a weak borrower would prefer the amortising loan, because less is at risk each year.</p>
+<p><strong>Convertible.</strong> A bond with par of 1,000 converts at 40 a share. The share trades at 46 and the bond at 1,190.</p>
+<ol>
+<li>Conversion ratio: \(1{,}000/40 = 25\) shares.</li>
+<li>Conversion value: \(25 \times 46 = 1{,}150.\)</li>
+<li>The bond trades 40 above that. Investors pay the extra for the bond's income and its protection if the share falls.</li>
+</ol>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Saying a call option benefits investors. It benefits the issuer.</li>
+<li>Assuming a Eurobond is priced in euros.</li>
+<li>Applying inflation to the coupon <em>rate</em> of a capital-indexed bond. It applies to the principal.</li>
+<li>Assuming a CoCo holder chooses when to convert. The trigger decides.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Rates have fallen by two points. Which is more likely to be exercised, a call or a put?</summary>
+<p>The call. The issuer can refinance more cheaply.</p>
+</details>
+<details>
+<summary>An inflation-linked bond has a 2% yearly real coupon and par of 1,000. The price index has risen 8% since issue. What is this year's coupon?</summary>
+<p>\(0.02 \times 1{,}000 \times 1.08 = 21.60.\)</p>
+</details>
+<details>
+<summary>A tax-exempt bond yields 3.3%. What taxable yield is equivalent for an investor taxed at 34%?</summary>
+<p>\(3.3/(1 - 0.34) = 5.0\%.\)</p>
+</details>
+<details>
+<summary>A Japanese company sells US dollar bonds in London to global investors. What type of bond is this?</summary>
+<p>A Eurobond, specifically a Eurodollar bond.</p>
+</details>
+<details>
+<summary>Why does a sinking fund help and hurt investors?</summary>
+<p>It lowers credit risk by repaying some principal early, but that money may have to be reinvested at lower rates.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00054, m00061, m00064 (loan amortisation, bond types, call risk). CC BY-NC-SA 4.0.</li>
+<li>Not confirmed in a source above: contingency provisions, foreign and Eurobond terms, and tax rules. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

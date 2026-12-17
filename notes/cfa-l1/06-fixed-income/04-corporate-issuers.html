@@ -1,0 +1,103 @@
+<article data-topic="Fixed Income" data-level="1" data-module="4">
+<h1>FI 04 · Corporate funding</h1>
+<p><em>2027 Level I, Fixed Income, module 4 of 19: Fixed-Income Markets for Corporate Issuers.</em></p>
+
+<h2>Overview</h2>
+<p>Companies borrow short to run the business and long to build it. Banks do both on a much larger scale. This note covers the short-term options, the repo market that sits underneath them, and how strong and weak borrowers raise long-term money.</p>
+
+<h2>Key concepts</h2>
+<h3>Short-term funding for companies</h3>
+<dl>
+<dt>Uncommitted bank line</dt><dd>Flexible and cheap, but the bank can withdraw it.</dd>
+<dt>Committed (regular) line</dt><dd>The bank must lend up to a limit for a fee, usually for up to a year.</dd>
+<dt>Revolving credit</dt><dd>A multi-year commitment, often with covenants. The most reliable.</dd>
+<dt>Secured loans</dt><dd>Backed by receivables or inventory. <strong>Factoring</strong> is the <em>sale</em> of receivables at a discount.</dd>
+<dt>Commercial paper</dt><dd>Short unsecured notes sold to investors by strong companies. Cheaper than a bank loan, but must be <strong>rolled over</strong>. Issuers keep a backup bank line in case they cannot.</dd>
+</dl>
+<h3>Short-term funding for banks</h3>
+<dl>
+<dt>Deposits</dt><dd>Retail accounts are stable and cheap. Certificates of deposit can be negotiable.</dd>
+<dt>Interbank loans and central bank facilities</dt><dd>Overnight or short.</dd>
+<dt>Commercial paper</dt><dd>Including asset-backed paper issued through a separate entity.</dd>
+<dt>Repurchase agreements</dt><dd>See below.</dd>
+</dl>
+<h3>Repurchase agreements</h3>
+<p>In a <strong>repo</strong>, one party sells a security and agrees to buy it back later at a higher price. In substance it is a secured loan. The price gap is interest, called the <strong>repo rate</strong>. The lender's side is a <strong>reverse repo</strong>.</p>
+<p>The lender gives less than the security is worth. The gap protects against a fall in value.</p>
+<dl>
+<dt>Uses</dt><dd>Cheap funding for dealers, safe short-term lending for cash investors, borrowing a security to sell it short, and monetary policy.</dd>
+<dt>Repo rate is lower when</dt><dd>the collateral is safer or in short supply, the term is shorter, and the collateral is delivered to the lender.</dd>
+<dt>Risks</dt><dd>Default, collateral that falls in value or cannot be sold, margin disputes, and legal risk. In a <strong>triparty</strong> repo, an agent holds and values the collateral.</dd>
+</dl>
+<h3>Long-term funding</h3>
+<dl>
+<dt>Investment grade</dt><dd>Mostly unsecured, standard terms, few covenants, many maturities. Yield is mostly the government rate plus a modest spread. Investors focus on rating changes and spread moves.</dd>
+<dt>High yield</dt><dd>More covenants, often secured, shorter maturities, and usually callable after a few years. Spread is a larger part of yield. Returns behave more like shares, and default and recovery matter most. <strong>Leveraged loans</strong> are floating-rate, secured and repayable early.</dd>
+</dl>
+<p><strong>Fallen angels</strong> are bonds that were investment grade and have been downgraded.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> terms such as <em>haircut</em> and <em>initial margin</em> are defined in different ways. Learn the curriculum's formulas.</p></blockquote>
+
+<h2>Formulas</h2>
+<h3>Repo repayment</h3>
+\[ \text{Repurchase} = \text{Loan} \times \left(1 + r \times \frac{\text{days}}{360}\right) \]
+<p>Where \(\text{Loan}\) is the cash lent, \(r\) is the annual repo rate, and 360 is the money market day count for currencies such as the US dollar.</p>
+<h3>Initial margin and haircut</h3>
+\[ \text{IM} = \frac{\text{Security value}}{\text{Loan}} \]
+\[ \text{Haircut} = \frac{\text{Security value} - \text{Loan}}{\text{Security value}} \]
+<p>Where both measure how much extra security the lender holds.</p>
+<h3>Variation margin</h3>
+\[ \text{VM} = \text{IM} \times \text{Loan}_t - \text{Security value}_t \]
+<p>Where the result is the extra security the lender can demand if it is positive.</p>
+
+<h2>Worked example</h2>
+<p>A dealer holds government bonds worth 10,000,000 and borrows against them for 30 days at a repo rate of 4.5%. The lender requires initial margin of 103%.</p>
+<ol>
+<li>Loan: \(10{,}000{,}000/1.03 = 9{,}708{,}738.\)</li>
+<li>Haircut: \((10{,}000{,}000 - 9{,}708{,}738)/10{,}000{,}000 = 2.91\%.\)</li>
+<li>Repayment: \(9{,}708{,}738 \times (1 + 0.045 \times 30/360) = 9{,}745{,}146.\)</li>
+<li>Interest: 36,408.</li>
+</ol>
+<p>Soon after, the bonds fall to 9,700,000. Ignoring interest so far, the lender needs \(1.03 \times 9{,}708{,}738 = 10{,}000{,}000\) of security, so it asks for 300,000 more. If the dealer cannot supply it, the lender can sell the bonds. Many dealers facing this on the same day is how a repo market turns a price fall into a crisis.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Calling factoring a loan. It is a sale of receivables.</li>
+<li>Thinking a repo is risk-free because it is secured.</li>
+<li>Assuming commercial paper is always available. Rollover risk is the main danger.</li>
+<li>Comparing high-yield bonds only with government bonds. Compare them with equity risk too.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Who is the borrower in a repo, the seller or the buyer of the security?</summary>
+<p>The seller. It receives cash now and buys the security back later.</p>
+</details>
+<details>
+<summary>Security worth 520 backs a loan of 500. What are initial margin and the haircut?</summary>
+<p>Initial margin: \(520/500 = 104\%.\) Haircut: \(20/520 = 3.8\%.\)</p>
+</details>
+<details>
+<summary>Why do companies that issue commercial paper pay for an unused bank line?</summary>
+<p>In case investors refuse to buy new paper when the old matures.</p>
+</details>
+<details>
+<summary>Why are high-yield bonds usually callable?</summary>
+<p>The issuer hopes its credit will improve, and wants to refinance at a lower rate when it does.</p>
+</details>
+<details>
+<summary>What happens to the repo rate if the collateral is in heavy demand?</summary>
+<p>It falls. Lenders accept lower interest to get hold of that security.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00008, m00073 (money market instruments). CC BY-NC-SA 4.0.</li>
+<li>Not confirmed in a source above: repo mechanics, bank funding categories and high-yield terms. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

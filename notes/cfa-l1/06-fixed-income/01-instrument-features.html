@@ -1,0 +1,99 @@
+<article data-topic="Fixed Income" data-level="1" data-module="1">
+<h1>FI 01 · Bond features</h1>
+<p><em>2027 Level I, Fixed Income, module 1 of 19: Fixed-Income Instrument Features.</em></p>
+
+<h2>Overview</h2>
+<p>A bond is a loan cut into tradable pieces. Its value depends on a handful of terms written down on day one. This note covers those terms and the contract that holds them.</p>
+
+<h2>Key concepts</h2>
+<h3>The main features</h3>
+<dl>
+<dt>Issuer</dt><dd>Who owes the money: a government, agency, company, or special entity.</dd>
+<dt>Maturity</dt><dd>When principal is due. <em>Tenor</em> is the time left. Up to one year is <strong>money market</strong>; longer is <strong>capital market</strong>. A <strong>perpetual</strong> bond has no maturity.</dd>
+<dt>Principal (par, face value)</dt><dd>The amount repaid, and the base for coupons.</dd>
+<dt>Coupon</dt><dd>Interest, usually fixed. Paid yearly, twice a year, quarterly or monthly. A <strong>floating-rate note</strong> pays a reference rate plus a fixed spread.</dd>
+<dt>Currency</dt><dd>One currency, or two in a dual-currency bond (coupons in one, principal in another).</dd>
+<dt>Seniority</dt><dd>Senior debt is paid before subordinated (junior) debt.</dd>
+<dt>Contingency features</dt><dd>Built-in options, such as calls, puts and conversion.</dd>
+</dl>
+<h3>Price relative to par</h3>
+<p>A bond trades at a <strong>premium</strong> above par, at <strong>par</strong>, or at a <strong>discount</strong> below par. A <strong>zero-coupon</strong> bond pays no interest along the way and trades at a discount when rates are positive.</p>
+<h3>Yield and the yield curve</h3>
+<p><strong>Yield to maturity</strong> is the single rate that makes the present value of promised payments equal to the price. A chart of yields against maturity for one type of issuer is a <strong>yield curve</strong>. It usually slopes up.</p>
+<h3>The indenture</h3>
+<p>The <strong>indenture</strong> is the legal contract. It covers the terms, sources of repayment, any security, and covenants. A <strong>trustee</strong> acts for bondholders.</p>
+<dl>
+<dt>Sources of repayment</dt><dd>Taxes for sovereigns. Project fees or taxes for local governments. Operating cash flow for companies. Cash from the asset pool for securitised debt.</dd>
+<dt>Secured or unsecured</dt><dd>Secured debt has a claim on specific assets (<strong>collateral</strong>).</dd>
+<dt>Credit enhancement</dt><dd>Guarantees, extra collateral or reserve accounts that lower risk.</dd>
+</dl>
+<h3>Covenants</h3>
+<dl>
+<dt>Affirmative</dt><dd>Things the issuer <em>must</em> do: pay on time, file accounts, insure and maintain assets, follow the law. They rarely limit the business.</dd>
+<dt>Negative</dt><dd>Things the issuer must <em>not</em> do: borrow above a limit, pay large dividends, sell key assets, or pledge assets to others (<strong>negative pledge</strong>). These protect lenders and do limit the business.</dd>
+</dl>
+<p>Three clauses appear often. <strong>Cross-default</strong>: missing a payment on one debt puts others in default. <strong>Pari passu</strong>: this debt ranks equally with other senior unsecured debt. An <strong>incurrence test</strong> applies only when the issuer takes an action, such as new borrowing.</p>
+
+<h2>Formulas</h2>
+<h3>Coupon payment</h3>
+\[ \text{PMT} = \frac{c \times \text{FV}}{m} \]
+<p>Where \(c\) is the yearly coupon rate, \(\text{FV}\) is par value, and \(m\) is the number of payments a year.</p>
+<h3>Floating coupon</h3>
+\[ \text{PMT}_t = \frac{(\text{MRR}_{t-1} + \text{QM}) \times \text{FV}}{m} \]
+<p>Where \(\text{MRR}_{t-1}\) is the market reference rate set at the start of the period and \(\text{QM}\) is the quoted margin.</p>
+<h3>Current yield</h3>
+\[ \text{CY} = \frac{c \times \text{FV}}{P} \]
+<p>Where \(P\) is the bond's price.</p>
+
+<h2>Worked example</h2>
+<p>A company issues a five-year bond with par value of 1,000, a 5% coupon paid twice a year, and a covenant that debt may not exceed 4.0 times EBITDA. The market yield is 6%.</p>
+<ol>
+<li>Each coupon: \(0.05 \times 1{,}000/2 = 25.00.\)</li>
+<li>Price: ten payments of 25 and 1,000 at the end, discounted at 3% per half-year, give 957.35.</li>
+<li>The coupon is below the market yield, so the bond trades at a discount.</li>
+<li>Current yield: \(50/957.35 = 5.22\%.\)</li>
+</ol>
+<p>The company has debt of 760 and EBITDA of 200, so leverage is \(760/200 = 3.8\) times. If it borrowed another 80, leverage would be \(840/200 = 4.2\) times. Under an incurrence covenant it could not take on the new debt. If EBITDA fell to 180 without new borrowing, leverage would be 4.2 times, but an incurrence covenant would not be broken, because the company took no action.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Mixing up coupon rate and yield. The coupon is fixed by contract; the yield moves with the price.</li>
+<li>Using the new reference rate for the coupon about to be paid. It was set at the start of the period.</li>
+<li>Calling covenants that require regular accounts "negative". They are affirmative.</li>
+<li>Thinking secured debt cannot lose money. Collateral may be worth less than the loan.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A floating-rate note pays the reference rate plus 1.2%, quarterly, on par of 100. The reference rate was 4.0% at the start of the quarter and is 4.4% now. What is the payment?</summary>
+<p>\((4.0 + 1.2)/4 = 1.30.\)</p>
+</details>
+<details>
+<summary>Is a limit on dividend payments an affirmative or a negative covenant?</summary>
+<p>Negative.</p>
+</details>
+<details>
+<summary>A bond with a 4% coupon trades at 108. Is its yield above or below 4%?</summary>
+<p>Below. It trades at a premium.</p>
+</details>
+<details>
+<summary>What is the source of repayment for a typical sovereign bond?</summary>
+<p>The government's power to tax, and in its own currency its ability to issue money.</p>
+</details>
+<details>
+<summary>What does a cross-default clause do?</summary>
+<p>It treats a default on one of the issuer's debts as a default on this one too, so lenders can act together early.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00061, m00064, m00043 (bond characteristics, risk, covenants). CC BY-NC-SA 4.0.</li>
+<li>Not confirmed in a source above: covenant types and legal form detail. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

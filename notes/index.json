@@ -220,6 +220,96 @@
    "path": "cfa-l1/04-financial-statement-analysis/12-financial-statement-modeling.html",
    "sha": "43f27d0357fa22b060136a45ef6dc1dfc71dcb6b",
    "size": 7586
+  },
+  {
+   "path": "cfa-l1/05-equities/01-equity-instrument-features.html",
+   "sha": "7ae46e61c561cdbc3f945d259b260a5d273627c2",
+   "size": 7014
+  },
+  {
+   "path": "cfa-l1/05-equities/02-share-classes-and-voting.html",
+   "sha": "1a188b812f9d860c4ce8681d72e78f21b8ef11fa",
+   "size": 7080
+  },
+  {
+   "path": "cfa-l1/05-equities/03-equity-issuance-and-trading.html",
+   "sha": "688ede63b5115c647bcc0bb8f5ef245b3526c9fa",
+   "size": 7236
+  },
+  {
+   "path": "cfa-l1/05-equities/04-sources-of-equity-returns.html",
+   "sha": "2b7d09240158364981d91f05d48050b7a0801c5d",
+   "size": 7066
+  },
+  {
+   "path": "cfa-l1/05-equities/05-introduction-to-valuation.html",
+   "sha": "e51bd93e9581957d99d7be4ebdabc7685871f074",
+   "size": 6480
+  },
+  {
+   "path": "cfa-l1/05-equities/06-dcf-and-growth-models.html",
+   "sha": "e5ee279c7677fa32f9d55de7f940bb596974d707",
+   "size": 7011
+  },
+  {
+   "path": "cfa-l1/05-equities/07-relative-valuation.html",
+   "sha": "b2efea510a0ed990775fbe907c8e79e0063b3fce",
+   "size": 6611
+  },
+  {
+   "path": "cfa-l1/05-equities/08-forecasting-in-valuation.html",
+   "sha": "e88f245afeffb1edda38f8da9cec841e9fea66ea",
+   "size": 6711
+  },
+  {
+   "path": "cfa-l1/05-equities/09-industry-analysis.html",
+   "sha": "722722c5b2d0b314fbe7dcee949c3996904e208e",
+   "size": 6965
+  },
+  {
+   "path": "cfa-l1/05-equities/10-company-analysis.html",
+   "sha": "1b8a1f6e067335f1cc483a23eeae3e992caa1cd9",
+   "size": 6588
+  },
+  {
+   "path": "cfa-l1/05-equities/11-equity-research-reports.html",
+   "sha": "49fcee9cc593c8daf7b53af3201beb2a62d5c1a1",
+   "size": 6509
+  },
+  {
+   "path": "cfa-l1/05-equities/12-capm-and-factor-models.html",
+   "sha": "e035547fbb69ba602b76f778e6312d2265880f87",
+   "size": 7331
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/01-instrument-features.html",
+   "sha": "5003842c14b4c4d0da16f467b69d92c7242f9744",
+   "size": 7002
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/02-cash-flows-and-types.html",
+   "sha": "26c83b590d8dfb5732b6602cc5b1d0834a76eef3",
+   "size": 7198
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/03-issuance-and-trading.html",
+   "sha": "aba2d0eb335f940ae7f41310c2036c8fffdf6e0c",
+   "size": 6856
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/04-corporate-issuers.html",
+   "sha": "47825138aea5af3b6ea0df4a29471b1bfc3c941a",
+   "size": 7150
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/05-government-issuers.html",
+   "sha": "f55ec01518e347c700e7747883e535d4c201c5eb",
+   "size": 6822
+  },
+  {
+   "path": "cfa-l1/06-fixed-income/06-prices-and-yields.html",
+   "sha": "ce01298aa2d0efda16334d723a8ea71bcaeb6b5b",
+   "size": 6345
   }
  ]
 }

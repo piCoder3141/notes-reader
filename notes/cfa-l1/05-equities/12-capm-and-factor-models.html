@@ -1,0 +1,104 @@
+<article data-topic="Equities" data-level="1" data-module="12">
+<h1>EQ 12 · CAPM and factor models</h1>
+<p><em>2027 Level I, Equities, module 12 of 12: The Capital Asset Pricing Model, Market Model, and Other Factor-Based Equity Models.</em></p>
+
+<h2>Overview</h2>
+<p>Every valuation needs a required return on equity. The CAPM supplies one from a single number, beta. Factor models add more sources of risk. This note covers how each is estimated and where each falls short.</p>
+
+<h2>Key concepts</h2>
+<h3>The CAPM</h3>
+<p>Investors are paid only for risk they cannot diversify away. Beta measures how much of that risk a share carries. A beta of 1 moves with the market; above 1 it swings more.</p>
+<h3>Choosing inputs</h3>
+<dl>
+<dt>Risk-free rate</dt><dd>A government bond yield. For long-lived equity, many use a long maturity. Match the currency of the cash flows.</dd>
+<dt>Equity risk premium</dt><dd>The extra return expected from the market over the risk-free rate. <em>Historical</em> estimates average past data and depend on the period. <em>Forward-looking</em> estimates use current prices, surveys or models.</dd>
+<dt>Beta</dt><dd>From a regression, adjusted if needed.</dd>
+</dl>
+<h3>The market model</h3>
+<p>The market model regresses share returns on market returns. It is a statistical description, while CAPM is a theory about expected returns. The slope is beta. Results change with the index, the length of data and the return interval (weekly or monthly).</p>
+<p>Estimated betas tend to drift towards 1 over time, so practitioners often adjust them. For unlisted companies, use betas of listed peers: remove the effect of their debt, average, then add back the debt of your company.</p>
+<h3>Limits of CAPM</h3>
+<p>It assumes one period, no taxes or trading costs, shared expectations and free borrowing at the risk-free rate. The true market portfolio cannot be observed, and tests show that beta alone does not explain average returns well.</p>
+<h3>Arbitrage pricing theory</h3>
+<p>APT says expected return is a straight-line function of several factors. It needs fewer assumptions: returns follow a factor model, investors can diversify, and no arbitrage remains. It does not say <em>which</em> factors matter or how many. CAPM looks like a special case with one factor.</p>
+<h3>Factor models</h3>
+<dl>
+<dt>Macroeconomic</dt><dd>Surprises in growth, inflation or interest rates.</dd>
+<dt>Fundamental</dt><dd>Company traits such as size, value, profitability, investment and momentum.</dd>
+<dt>Statistical</dt><dd>Patterns drawn from return data, with no ready meaning.</dd>
+</dl>
+<p>Managers use them to set required returns, explain performance, control unwanted exposures, and build portfolios with a chosen tilt.</p>
+
+<h2>Formulas</h2>
+<h3>CAPM</h3>
+\[ E(R_i) = R_f + \beta_i\,[E(R_M) - R_f] \]
+<p>Where \(R_f\) is the risk-free rate, \(\beta_i\) is the share's beta, and \(E(R_M)\) is the expected market return.</p>
+<h3>Market model</h3>
+\[ R_i = \alpha_i + \beta_i R_M + \varepsilon_i \]
+<p>Where \(\alpha_i\) is the intercept and \(\varepsilon_i\) is the company-specific part.</p>
+<h3>Adjusted beta</h3>
+\[ \beta_{\text{adj}} = \tfrac{2}{3}\beta + \tfrac{1}{3}(1) \]
+<p>Where \(\beta\) is the raw estimate. The weights are a market convention.</p>
+<h3>Removing and adding debt</h3>
+\[ \beta_U = \frac{\beta_L}{1 + (1 - t)D/E} \]
+<p>Where \(\beta_U\) is beta without debt, \(\beta_L\) is the observed beta, \(t\) is the tax rate, and \(D/E\) is debt to equity at market value. Rearrange to add debt back.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> several versions of the debt adjustment exist, and some leave out tax. Use the one in the question.</p></blockquote>
+<h3>Arbitrage pricing theory</h3>
+\[ E(R_i) = R_f + \sum_{k=1}^{K}\beta_{i,k}\,\lambda_k \]
+<p>Where \(\beta_{i,k}\) is the sensitivity of asset \(i\) to factor \(k,\) \(\lambda_k\) is the premium for one unit of that factor, and \(K\) is the number of factors.</p>
+
+<h2>Worked example</h2>
+<p>You need a cost of equity for a private company with debt to equity of 1.0. A listed peer has a beta of 1.35 and debt to equity of 0.5. Tax is 25%, the risk-free rate is 4% and the equity risk premium is 5%.</p>
+<ol>
+<li>Remove the peer's debt: \(1.35/(1 + 0.75 \times 0.5) = 0.982.\)</li>
+<li>Add the company's debt: \(0.982 \times (1 + 0.75 \times 1.0) = 1.72.\)</li>
+<li>CAPM: \(4 + 1.72 \times 5 = 12.6\%.\)</li>
+</ol>
+<p>A three-factor model for a listed share uses a market beta of 1.1 (premium 5%), a size beta of 0.6 (premium 2%) and a value beta of −0.3 (premium 3%):</p>
+\[ 4 + 1.1(5) + 0.6(2) - 0.3(3) = 9.8\% \]
+<p>The CAPM alone would give \(4 + 5.5 = 9.5\%.\) The share gains from its small size and loses from behaving like a growth share.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Multiplying beta by the market <em>return</em> instead of the market <em>premium</em>.</li>
+<li>Using a short-term bill rate with a premium measured against long bonds.</li>
+<li>Comparing raw betas of companies with very different debt.</li>
+<li>Claiming APT tells you the factors. It does not.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>The risk-free rate is 3%, the expected market return is 8% and beta is 0.8. What is the required return?</summary>
+<p>\(3 + 0.8 \times 5 = 7.0\%.\)</p>
+</details>
+<details>
+<summary>A raw beta is 1.6. What is the adjusted beta?</summary>
+<p>\(1.6 \times 2/3 + 1/3 = 1.40.\)</p>
+</details>
+<details>
+<summary>How does the market model differ from the CAPM?</summary>
+<p>The market model is a regression that describes how a share moves with an index. The CAPM is a theory of what return a share should earn.</p>
+</details>
+<details>
+<summary>What three assumptions does APT make?</summary>
+<p>A factor model describes returns, investors can build well-diversified portfolios, and no arbitrage opportunities remain.</p>
+</details>
+<details>
+<summary>Regression beta changes from 0.9 to 1.2 when weekly data replace monthly data. What should an analyst do?</summary>
+<p>Check liquidity and outliers, compare with industry betas, and show how the valuation changes across the range.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00095, m00090 (CAPM, beta). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/tidy-finance/website">Tidy Finance</a>: CAPM and beta estimation chapters. CC BY-NC-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Modern_portfolio_theory">Modern portfolio theory</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li>Not confirmed in a source above: factor model families and beta adjustment. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

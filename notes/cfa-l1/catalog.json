@@ -378,6 +378,168 @@
    "words": 841,
    "verify_flags": 0,
    "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Equities",
+   "module": 1,
+   "title": "EQ 01 · Equity features",
+   "path": "cfa-l1/05-equities/01-equity-instrument-features.html",
+   "words": 748,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Equities",
+   "module": 2,
+   "title": "EQ 02 · Voting rights",
+   "path": "cfa-l1/05-equities/02-share-classes-and-voting.html",
+   "words": 799,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Equities",
+   "module": 3,
+   "title": "EQ 03 · Issuing and trading",
+   "path": "cfa-l1/05-equities/03-equity-issuance-and-trading.html",
+   "words": 736,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Equities",
+   "module": 4,
+   "title": "EQ 04 · Dividends and buybacks",
+   "path": "cfa-l1/05-equities/04-sources-of-equity-returns.html",
+   "words": 762,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Equities",
+   "module": 5,
+   "title": "EQ 05 · Valuation basics",
+   "path": "cfa-l1/05-equities/05-introduction-to-valuation.html",
+   "words": 732,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Equities",
+   "module": 6,
+   "title": "EQ 06 · DCF and growth models",
+   "path": "cfa-l1/05-equities/06-dcf-and-growth-models.html",
+   "words": 755,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Equities",
+   "module": 7,
+   "title": "EQ 07 · Multiples",
+   "path": "cfa-l1/05-equities/07-relative-valuation.html",
+   "words": 744,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Equities",
+   "module": 8,
+   "title": "EQ 08 · Forecasts to value",
+   "path": "cfa-l1/05-equities/08-forecasting-in-valuation.html",
+   "words": 734,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Equities",
+   "module": 9,
+   "title": "EQ 09 · Industry analysis",
+   "path": "cfa-l1/05-equities/09-industry-analysis.html",
+   "words": 704,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Equities",
+   "module": 10,
+   "title": "EQ 10 · Company analysis",
+   "path": "cfa-l1/05-equities/10-company-analysis.html",
+   "words": 698,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Equities",
+   "module": 11,
+   "title": "EQ 11 · Research reports",
+   "path": "cfa-l1/05-equities/11-equity-research-reports.html",
+   "words": 747,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Equities",
+   "module": 12,
+   "title": "EQ 12 · CAPM and factor models",
+   "path": "cfa-l1/05-equities/12-capm-and-factor-models.html",
+   "words": 806,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 1,
+   "title": "FI 01 · Bond features",
+   "path": "cfa-l1/06-fixed-income/01-instrument-features.html",
+   "words": 795,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 2,
+   "title": "FI 02 · Cash flow types",
+   "path": "cfa-l1/06-fixed-income/02-cash-flows-and-types.html",
+   "words": 763,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 3,
+   "title": "FI 03 · Bond markets",
+   "path": "cfa-l1/06-fixed-income/03-issuance-and-trading.html",
+   "words": 720,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 4,
+   "title": "FI 04 · Corporate funding",
+   "path": "cfa-l1/06-fixed-income/04-corporate-issuers.html",
+   "words": 756,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 5,
+   "title": "FI 05 · Government debt",
+   "path": "cfa-l1/06-fixed-income/05-government-issuers.html",
+   "words": 715,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Fixed Income",
+   "module": 6,
+   "title": "FI 06 · Bond pricing",
+   "path": "cfa-l1/06-fixed-income/06-prices-and-yields.html",
+   "words": 691,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
   }
  ]
 }

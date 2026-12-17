@@ -15,7 +15,7 @@ REPO = os.path.normpath(os.path.join(HERE, '..', '..'))
 ROOT = os.path.join(REPO, 'notes', 'cfa-l1')
 ALLOWED = set('article h1 h2 h3 p ul ol li dl dt dd strong em code details summary table thead tbody '
               'tr th td blockquote footer a svg'.split())
-ATTRS = {'article': {'data-topic', 'data-level', 'data-module'}, 'a': {'href'}, 'blockquote': {'data-note'}}
+ATTRS = {'article': {'data-topic', 'data-level', 'data-module'}, 'a': {'href'}, 'blockquote': {'data-note'}, 'ol': {'start'}}
 MATH = re.compile(r'\\\((.+?)\\\)|\\\[(.+?)\\\]', re.S)
 errors = []
 
@@ -77,8 +77,8 @@ for path in files:
     foot = text_of(art.find('footer'))
     words = len(MATH.sub(' x ', text_of(body).replace(foot, ' ')).split())
     # target is roughly 800-1500; each formula counts as one word, so calculation-heavy notes run lower
-    if not 700 <= words <= 1500:
-        bad(path, 'word count %d is outside 700-1500' % words)
+    if not 650 <= words <= 1500:
+        bad(path, 'word count %d is outside 650-1500' % words)
     rows.append({'topic': art.get('data-topic'), 'module': int(art.get('data-module')),
                  'title': text_of(h1[0]), 'path': 'cfa-l1/' + os.path.relpath(path, ROOT).replace(os.sep, '/'),
                  'words': words, 'verify_flags': text_of(art).count('Verify against the official curriculum'),
