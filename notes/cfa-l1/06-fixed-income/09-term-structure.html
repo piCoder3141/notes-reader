@@ -1,0 +1,95 @@
+<article data-topic="Fixed Income" data-level="1" data-module="9">
+<h1>FI 09 · Spot, par, forward</h1>
+<p><em>2027 Level I, Fixed Income, module 9 of 19: The Term Structure of Interest Rates: Spot, Par, and Forward Curves.</em></p>
+
+<h2>Overview</h2>
+<p>A single yield treats every payment alike. The market does not: money due in one year and money due in ten are priced at different rates. Spot, par and forward curves are three views of the same information.</p>
+
+<h2>Key concepts</h2>
+<h3>Spot rates</h3>
+<p>A <strong>spot rate</strong> is the yield on a single payment at one future date, like a zero-coupon bond. Discounting each cash flow at its own spot rate gives a <strong>no-arbitrage price</strong>. If a bond trades elsewhere, a dealer could take it apart, or build it, for a profit.</p>
+<h3>Par rates</h3>
+<p>A <strong>par rate</strong> is the coupon that would make a bond of that maturity trade exactly at par, given the spot curve. Par curves let you compare maturities without the effects of premium and discount.</p>
+<h3>Forward rates</h3>
+<p>A <strong>forward rate</strong> is a rate agreed now for a loan that starts later. The notation <strong>2y1y</strong> means a one-year rate starting in two years. Forward rates come from spot rates by no-arbitrage. They are <em>breakeven</em> rates: if future rates turn out equal to today's forwards, every maturity strategy earns the same.</p>
+<h3>How the curves sit together</h3>
+<dl>
+<dt>Upward-sloping spot curve</dt><dd>Forward above spot, spot above par.</dd>
+<dt>Downward-sloping</dt><dd>Forward below spot, spot below par.</dd>
+<dt>Flat</dt><dd>All three are equal.</dd>
+</dl>
+<p>Think of spot rates as averages and forward rates as the marginal addition. If the average is rising, each new addition must be above it.</p>
+<h3>Getting spot rates from par rates</h3>
+<p><strong>Bootstrapping</strong> works from short to long. The one-year par rate is the one-year spot rate. Use it to strip the first coupon from a two-year par bond, solve for the two-year spot rate, and carry on.</p>
+
+<h2>Formulas</h2>
+<h3>Price from spot rates</h3>
+\[ \text{PV} = \sum_{t=1}^{N} \frac{\text{CF}_t}{(1 + z_t)^t} \]
+<p>Where \(\text{CF}_t\) is the cash flow at time \(t\) and \(z_t\) is the spot rate for that maturity.</p>
+<h3>Par rate</h3>
+\[ c = \frac{1 - \text{DF}_N}{\sum_{t=1}^{N} \text{DF}_t} \]
+<p>Where \(c\) is the par rate per period and \(\text{DF}_t = 1/(1 + z_t)^t\) is the discount factor.</p>
+<h3>Forward from spot</h3>
+\[ (1 + f_{A,B-A})^{B-A} = \frac{(1 + z_B)^B}{(1 + z_A)^A} \]
+<p>Where \(f_{A,B-A}\) is the forward rate starting at time \(A\) and lasting \(B - A\) periods.</p>
+<h3>Spot from forwards</h3>
+\[ (1 + z_N)^N = \prod_{t=1}^{N}(1 + f_{t-1,1}) \]
+<p>Where \(f_{0,1}\) is today's one-period spot rate and the others are one-period forwards.</p>
+
+<h2>Worked example</h2>
+<p>Spot rates are 3.0%, 3.6% and 4.1% for one, two and three years.</p>
+<ol>
+<li>Discount factors: 0.9709, 0.9317 and 0.8864.</li>
+<li>Price of a three-year 5% annual bond: \(5 \times (0.9709 + 0.9317 + 0.8864) + 100 \times 0.8864 = 102.59.\)</li>
+<li>Three-year par rate: \((1 - 0.8864)/2.7890 = 4.07\%.\)</li>
+<li>One-year rate, one year forward (1y1y): \(1.036^2/1.03 - 1 = 4.20\%.\)</li>
+<li>One-year rate, two years forward (2y1y): \(1.041^3/1.036^2 - 1 = 5.11\%.\)</li>
+<li>Check using forwards: \(5/1.03 + 5/(1.03 \times 1.0420) + 105/(1.03 \times 1.0420 \times 1.0511) = 102.59.\)</li>
+</ol>
+<p>At three years, the order is par (4.07%), spot (4.10%), forward (5.11%), as expected for a curve that slopes up.</p>
+<p><strong>What a forward tells an investor.</strong> You can buy a three-year zero at 4.1%, or a two-year zero at 3.6% and reinvest. The second wins only if the one-year rate in two years is above 5.11%. The forward is the line between the two choices.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Discounting all cash flows at the longest spot rate.</li>
+<li>Reading 2y1y as a two-year rate in one year. The first number is <em>when it starts</em>.</li>
+<li>Treating forwards as forecasts. They may include a premium for risk.</li>
+<li>Averaging rates simply instead of compounding.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>The one-year spot rate is 2% and the 1y1y forward is 4%. What is the two-year spot rate?</summary>
+<p>\(\sqrt{1.02 \times 1.04} - 1 = 3.00\%.\)</p>
+</details>
+<details>
+<summary>The spot curve slopes down. Is the five-year forward rate above or below the five-year spot rate?</summary>
+<p>Below.</p>
+</details>
+<details>
+<summary>Discount factors for one and two years are 0.96 and 0.91. What is the two-year par rate?</summary>
+<p>\((1 - 0.91)/(0.96 + 0.91) = 4.81\%.\)</p>
+</details>
+<details>
+<summary>A bond trades below its no-arbitrage price. What would a dealer do?</summary>
+<p>Buy the bond, separate its payments, and sell each as a zero-coupon bond for more in total.</p>
+</details>
+<details>
+<summary>Why is the one-year par rate equal to the one-year spot rate, with yearly coupons?</summary>
+<p>A one-year bond has only one payment, so there is nothing to average.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Forward_rate">Forward rate</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/lballabio/QuantLib">QuantLib</a>. Used to recompute results. BSD-style licence.</li>
+<li><a href="https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/">MIT OpenCourseWare 15.401 Finance Theory I, options and fixed-income lectures</a>. CC BY-NC-SA. Search extracts only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00063 (yield curve). CC BY-NC-SA 4.0.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

@@ -1,0 +1,109 @@
+<article data-topic="Fixed Income" data-level="1" data-module="7">
+<h1>FI 07 · Yields and spreads</h1>
+<p><em>2027 Level I, Fixed Income, module 7 of 19: Yield and Yield Spread Measures for Fixed-Rate Bonds.</em></p>
+
+<h2>Overview</h2>
+<p>One bond can have half a dozen yields, each answering a different question. Spreads then compare the bond with a benchmark to show what you are paid for risk. This note sorts them out.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> part of this note was not matched to a published source: the G-spread and option-adjusted yield definitions.</p></blockquote>
+
+<h2>Key concepts</h2>
+<h3>Periodicity</h3>
+<p>A yield's <strong>periodicity</strong> is the number of compounding periods in a year. A 6% yield compounded twice a year is not the same as 6% compounded once. Convert before comparing. For the same effective return, more frequent compounding means a <em>lower</em> quoted rate. A yield with a periodicity of two is a <strong>semiannual bond basis yield</strong>.</p>
+<h3>The yields</h3>
+<dl>
+<dt>Street convention</dt><dd>Assumes payments arrive on schedule, ignoring weekends and holidays.</dd>
+<dt>True yield</dt><dd>Uses actual payment dates. Never higher than street convention.</dd>
+<dt>Government equivalent yield</dt><dd>Restates a 30/360 yield on an actual/actual basis.</dd>
+<dt>Current yield</dt><dd>Yearly coupon over flat price. Ignores reinvestment, price change and timing.</dd>
+<dt>Simple yield</dt><dd>Current yield plus straight-line gain or loss to par.</dd>
+<dt>Yield to call</dt><dd>Assumes the bond is called on a given date at the call price.</dd>
+<dt>Yield to worst</dt><dd>The lowest of yield to maturity and all yields to call.</dd>
+<dt>Option-adjusted yield</dt><dd>Yield after removing the value of the embedded option.</dd>
+</dl>
+<h3>The spreads</h3>
+<p>A yield splits into a <strong>benchmark</strong> rate, which reflects the economy, and a <strong>spread</strong>, which reflects credit, liquidity and tax for this issue.</p>
+<dl>
+<dt>G-spread</dt><dd>Yield minus the yield on a government bond of the same (often interpolated) maturity.</dd>
+<dt>I-spread</dt><dd>Yield minus the swap rate of the same maturity.</dd>
+<dt>Z-spread</dt><dd>The constant amount added to every <em>spot</em> rate so that the discounted cash flows equal the price. It uses the whole curve, not one point.</dd>
+<dt>Option-adjusted spread (OAS)</dt><dd>Z-spread with the option's cost removed. Use it to compare bonds with and without options.</dd>
+</dl>
+<p>If the benchmark moves and the spread does not, the cause is general (macro). If the spread moves, the cause is specific (micro).</p>
+
+<h2>Formulas</h2>
+<h3>Changing periodicity</h3>
+\[ \left(1 + \frac{\text{APR}_m}{m}\right)^m = \left(1 + \frac{\text{APR}_n}{n}\right)^n \]
+<p>Where \(\text{APR}_m\) and \(\text{APR}_n\) are yearly rates compounded \(m\) and \(n\) times a year.</p>
+<h3>Simple yield</h3>
+\[ \text{SY} = \frac{\text{Coupon} + (\text{Par} - \text{Price})/\text{Years}}{\text{Price}} \]
+<p>Where all amounts are per bond and \(\text{Price}\) is the flat price.</p>
+<h3>Yield to call</h3>
+\[ P = \sum_{t=1}^{N_c}\frac{\text{PMT}}{(1 + y)^t} + \frac{\text{Call}}{(1 + y)^{N_c}} \]
+<p>Where \(N_c\) is the number of periods to the call date, \(\text{Call}\) is the call price, and \(y\) is the yield to call per period.</p>
+<h3>G-spread</h3>
+\[ G = \text{YTM}_{\text{bond}} - \text{YTM}_{\text{gov}} \]
+<p>Where both yields have the same maturity and periodicity.</p>
+<h3>Z-spread</h3>
+\[ P = \sum_{t=1}^{N}\frac{\text{CF}_t}{(1 + z_t + Z)^t} \]
+<p>Where \(z_t\) is the benchmark spot rate for period \(t\) and \(Z\) is the Z-spread.</p>
+<h3>OAS for a callable bond</h3>
+\[ \text{OAS} = Z - \text{Option cost} \]
+<p>Where option cost is in yield terms. For a putable bond, the option value is added.</p>
+
+<h2>Worked example</h2>
+<p>A five-year bond pays a 6% yearly coupon and trades at 104. It can be called in two years at 102.</p>
+<ol>
+<li>Yield to maturity: 5.07%.</li>
+<li>Yield to call: solve \(104 = 6/(1+y) + 108/(1+y)^2,\) which gives 4.83%.</li>
+<li>Yield to worst is the lower of the two: 4.83%.</li>
+<li>Current yield: \(6/104 = 5.77\%.\)</li>
+<li>A five-year government bond yields 3.40%, so the G-spread is \(5.07 - 3.40 = 1.67\) points, or 167 basis points.</li>
+</ol>
+<p><strong>Z-spread.</strong> A three-year 5% annual bond trades at 99. Government spot rates are 3.0%, 3.5% and 3.8%. Trial and error finds the constant that prices it: 159 basis points.</p>
+<p><strong>Periodicity.</strong> A yield of 6% compounded twice a year equals \((1.03)^2 - 1 = 6.09\%\) a year.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Comparing a half-yearly yield with a yearly one without converting.</li>
+<li>Using yield to maturity for a callable bond trading well above par. Yield to worst is safer.</li>
+<li>Comparing the Z-spread of a callable bond with that of a plain bond. Use OAS.</li>
+<li>Adding a Z-spread to par yields or YTMs. It is added to spot rates.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A bond yields 5.00% with quarterly compounding. What is the equivalent half-yearly rate?</summary>
+<p>\(2 \times [(1 + 0.05/4)^2 - 1] = 5.031\%.\)</p>
+</details>
+<details>
+<summary>A callable bond has a Z-spread of 180 basis points, and the call option costs 45. What is the OAS?</summary>
+<p>\(180 - 45 = 135\) basis points.</p>
+</details>
+<details>
+<summary>A corporate yield rises from 5.2% to 5.6%, while the matching government yield rises from 3.0% to 3.4%. Was the cause macro or micro?</summary>
+<p>Macro. The benchmark moved by 0.4 and the spread stayed at 2.2 points.</p>
+</details>
+<details>
+<summary>What is the simple yield on a 4% annual bond at 95 with five years left?</summary>
+<p>\((4 + 5/5)/95 = 5.26\%.\)</p>
+</details>
+<details>
+<summary>Why is a Z-spread more accurate than a G-spread when the curve is steep?</summary>
+<p>It discounts each cash flow at its own spot rate, instead of comparing with a single point on the curve.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Yield_spread">Yield spread</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Z-spread">Z-spread</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00055, m00062 (effective rates, yields). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/lballabio/QuantLib">QuantLib</a>. Used to recompute results. BSD-style licence.</li>
+<li>Not confirmed in a source above: the G-spread and option-adjusted yield definitions. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

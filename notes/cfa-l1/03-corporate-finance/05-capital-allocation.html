@@ -1,0 +1,126 @@
+<article data-topic="Corporate Finance" data-level="1" data-module="5">
+<h1>CF 05 · Capital allocation</h1>
+<p><em>2027 Level I, Corporate Finance, module 5 of 7: Capital Investments and Capital Allocation.</em></p>
+
+<h2>Overview</h2>
+<p>Choosing long-term projects is the most important thing a company does with its money. The tools are familiar from time value of money. The skill is in choosing the right cash flows and knowing when the tools disagree.</p>
+
+<h2>Key concepts</h2>
+<h3>Types of investment</h3>
+<dl>
+<dt>Going concern</dt><dd>Keeps the business running: replacing machines and cutting costs. Low risk.</dd>
+<dt>Regulatory</dt><dd>Needed by law. It may earn nothing but allows the company to keep operating.</dd>
+<dt>Expansion</dt><dd>Grows the existing business. More uncertain.</dd>
+<dt>New lines</dt><dd>New products or markets. The riskiest.</dd>
+</dl>
+<h3>The process</h3>
+<ol>
+<li>Generate ideas.</li>
+<li>Analyse each one: forecast cash flows and risk.</li>
+<li>Plan the overall budget: timing, funding and fit with strategy.</li>
+<li>Monitor results after the event, and learn from the gaps.</li>
+</ol>
+<h3>Principles</h3>
+<ul>
+<li>Use <strong>after-tax cash flows</strong>, not accounting profit.</li>
+<li>Count only <strong>incremental</strong> cash flows, those that happen <em>because</em> of the project.</li>
+<li>Ignore <strong>sunk costs</strong>, which are already spent.</li>
+<li>Include <strong>opportunity costs</strong> and side effects on other products (<strong>cannibalisation</strong>).</li>
+<li>Leave financing costs out of the cash flows. They are in the discount rate already.</li>
+<li>Timing matters.</li>
+</ul>
+<h3>NPV and IRR</h3>
+<p><strong>Net present value</strong> is the value added in today's money. Accept if it is positive. <strong>Internal rate of return</strong> is the discount rate that makes NPV zero. Accept if it is above the required return.</p>
+<p>For a single ordinary project they agree. For projects where you can choose only one, they can disagree because of size or timing. Follow NPV. IRR also fails when cash flows change sign more than once, because there can be several answers or none.</p>
+<h3>ROIC</h3>
+<p><strong>Return on invested capital</strong> looks at the whole company, not one project. If it stays above the cost of capital, the company is creating value. It uses accounting data, so it can be worked out from outside, but it looks backwards and depends on accounting choices.</p>
+<h3>Common mistakes by companies</h3>
+<ul>
+<li>Inertia: giving each unit the same budget as last year</li>
+<li>Choosing by earnings per share or accounting return</li>
+<li>Pet projects that escape scrutiny</li>
+<li>Ignoring how competitors will respond</li>
+<li>Failing to consider doing nothing</li>
+</ul>
+<h3>Real options</h3>
+<dl>
+<dt>Timing</dt><dd>Wait and learn before investing.</dd>
+<dt>Sizing</dt><dd>Expand if it goes well, or abandon if it does not.</dd>
+<dt>Flexibility</dt><dd>Change prices, or switch inputs or products.</dd>
+<dt>Fundamental</dt><dd>The payoff itself depends on something like an oil price.</dd>
+</dl>
+<p>Options never have negative value, so a project with options is worth at least its basic NPV.</p>
+
+<h2>Formulas</h2>
+<h3>Net present value</h3>
+\[ \text{NPV} = \sum_{t=0}^{T} \frac{\text{CF}_t}{(1 + r)^t} \]
+<p>Where \(\text{CF}_t\) is the after-tax cash flow at time \(t\) (outlays negative), \(r\) is the required return, and \(T\) is the life of the project.</p>
+<h3>Internal rate of return</h3>
+\[ \sum_{t=0}^{T} \frac{\text{CF}_t}{(1 + \text{IRR})^t} = 0 \]
+<p>Same symbols.</p>
+<h3>Return on invested capital</h3>
+\[ \text{ROIC} = \frac{\text{EBIT} \times (1 - t)}{\text{Average invested capital}} \]
+<p>Where \(\text{EBIT}\) is operating profit, \(t\) is the tax rate, and invested capital is debt plus equity (long-term funding).</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> definitions of invested capital vary. Some subtract cash, and some include all operating liabilities.</p></blockquote>
+<h3>Project with options</h3>
+\[ \begin{aligned} \text{NPV}_{\text{total}} &amp;= \text{NPV} - \text{Cost}_{\text{options}} \\ &amp;\quad + \text{Value}_{\text{options}} \end{aligned} \]
+<p>Where the last two terms are the cost of getting the options and what they are worth.</p>
+
+<h2>Worked example</h2>
+<p>Two projects each cost 100. You can choose only one. The required return is 8%.</p>
+<ul>
+<li>Project A pays 60, 50 and 20</li>
+<li>Project B pays 10, 40 and 95</li>
+</ul>
+<ol>
+<li>NPV of A: 14.30. IRR of A: 17.2%.</li>
+<li>NPV of B: 18.97. IRR of B: 15.6%.</li>
+<li>A has the higher IRR, but B has the higher NPV.</li>
+<li>Choose B. It adds more value at the actual cost of capital.</li>
+</ol>
+<p>The disagreement comes from timing: B's money arrives later, so it suffers more when rates are high. The two NPVs are equal at a discount rate of 12.9%, called the crossover rate. Above that rate, A would win.</p>
+<p>A separate check: a company with EBIT of 240, a 25% tax rate and average invested capital of 1,500 has an ROIC of \(240 \times 0.75/1{,}500 = 12.0\%.\) If its cost of capital is 9%, it is creating value.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Including sunk costs such as past research.</li>
+<li>Deducting interest from project cash flows as well as discounting at a rate that includes it.</li>
+<li>Choosing the highest IRR among competing projects.</li>
+<li>Comparing ROIC with the cost of equity. Compare it with the weighted average cost of capital.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A project costs 500 and returns 180 a year for four years. The required return is 12%. What is its NPV?</summary>
+<p>\(-500 + 180 \times 3.0373 = 46.72.\) Accept it.</p>
+</details>
+<details>
+<summary>A firm has spent 2 million on a study. Should that cost enter the decision on whether to build?</summary>
+<p>No. It is sunk: it cannot be recovered whatever the firm decides.</p>
+</details>
+<details>
+<summary>A new model will take 20% of sales from an older one. How should this be handled?</summary>
+<p>Subtract the lost cash flows from the older model. They are an incremental effect of the project.</p>
+</details>
+<details>
+<summary>Cash flows are −100, +250 and −155. Why might IRR mislead?</summary>
+<p>The sign changes twice, so there can be more than one IRR. Use NPV.</p>
+</details>
+<details>
+<summary>A mine has an NPV of −2, but it can be closed early if prices fall. That right is worth 5 and costs nothing. Should it go ahead?</summary>
+<p>Yes. The total is \(-2 + 5 = 3.\)</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00100 to m00103 (NPV, IRR, choosing projects). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/numpy/numpy-financial">numpy-financial</a>. Used to recompute results. BSD licence.</li>
+<li>Not confirmed in a source above: ROIC definition details and real options. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

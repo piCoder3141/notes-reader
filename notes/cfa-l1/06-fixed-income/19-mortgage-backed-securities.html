@@ -1,0 +1,110 @@
+<article data-topic="Fixed Income" data-level="1" data-module="19">
+<h1>FI 19 · Mortgage securities</h1>
+<p><em>2027 Level I, Fixed Income, module 19 of 19: Mortgage-Backed Security (MBS) Instrument and Market Features.</em></p>
+
+<h2>Overview</h2>
+<p>A mortgage borrower can usually repay early. For an investor in mortgages, that means cash arrives at the worst times. This note covers that risk, how deals reshape it, and how commercial property loans differ.</p>
+
+<h2>Key concepts</h2>
+<h3>Prepayment risk</h3>
+<dl>
+<dt>Contraction risk</dt><dd>Rates fall, borrowers refinance, and principal comes back early, to be reinvested at lower rates.</dd>
+<dt>Extension risk</dt><dd>Rates rise, prepayments slow, and investors are stuck longer in a low-rate asset.</dd>
+</dl>
+<p>So mortgage securities have <strong>negative convexity</strong>: they gain less when rates fall and lose more when rates rise.</p>
+<h3>The loans</h3>
+<dl>
+<dt>Loan-to-value (LTV)</dt><dd>Loan over property value. Lower is safer.</dd>
+<dt>Debt-to-income (DTI)</dt><dd>Monthly debt payments over gross income.</dd>
+<dt>Prime or subprime</dt><dd>Borrower credit quality.</dd>
+<dt>Recourse</dt><dd>Whether the lender can claim beyond the property. In a <strong>non-recourse</strong> loan, an owner whose home is worth less than the loan may simply walk away.</dd>
+<dt>Agency or non-agency</dt><dd>Agency MBS are backed by the government or a government-sponsored enterprise, and loans must meet set standards. Non-agency deals need credit enhancement.</dd>
+</dl>
+<h3>Pass-throughs</h3>
+<p>A <strong>pass-through</strong> gives each investor a proportional share of the pool's cash flows, after fees. Its coupon is therefore below the mortgages' average rate. Pools are described by <strong>weighted average coupon</strong> (WAC) and <strong>weighted average maturity</strong> (WAM).</p>
+<h3>Collateralised mortgage obligations</h3>
+<p>A <strong>CMO</strong> redirects cash flows from pass-throughs into classes with different timing. It spreads prepayment risk but does not remove it.</p>
+<dl>
+<dt>Sequential pay</dt><dd>Class A receives all principal first, then B, and so on. A has more contraction risk, and the last has more extension risk.</dd>
+<dt>Planned amortisation class (PAC)</dt><dd>Follows a steady schedule while prepayments stay within a band. The <strong>support</strong> class absorbs the variation, so it has the most risk and the highest yield.</dd>
+<dt>Floaters and inverse floaters</dt><dd>Split a fixed rate into two parts that move in opposite directions.</dd>
+<dt>Interest-only and principal-only</dt><dd>When rates fall, interest-only classes usually <em>lose</em>, because the loans disappear. Principal-only classes gain.</dd>
+</dl>
+<h3>Commercial MBS</h3>
+<p>CMBS are backed by loans on offices, shops, flats and hotels. The loans are mostly non-recourse, so analysis looks at the <em>property</em>, not the borrower.</p>
+<dl>
+<dt>Call protection</dt><dd>Lockouts, penalties (yield maintenance or points) or defeasance make early repayment rare.</dd>
+<dt>Balloon risk</dt><dd>Most principal is due at maturity. If the borrower cannot refinance, the loan is extended. This is a form of extension risk.</dd>
+<dt>Few loans</dt><dd>One large default matters more than in a residential pool.</dd>
+</dl>
+
+<h2>Formulas</h2>
+<h3>Loan measures</h3>
+\[ \text{LTV} = \frac{\text{Loan}}{\text{Property value}} \]
+\[ \text{DTI} = \frac{\text{Monthly debt payments}}{\text{Gross monthly income}} \]
+\[ \text{DSCR} = \frac{\text{NOI}}{\text{Debt service}} \]
+<p>Where \(\text{NOI}\) is a commercial property's yearly income after operating costs but before interest, tax and depreciation, and \(\text{DSCR}\) is the debt service coverage ratio.</p>
+<h3>Prepayment speed</h3>
+\[ \text{SMM} = \frac{\text{Prepaid}_m}{\text{Balance}_0 - \text{Scheduled}_m} \]
+\[ \text{CPR} = 1 - (1 - \text{SMM})^{12} \]
+<p>Where \(\text{SMM}\) is the monthly prepayment rate, \(\text{Prepaid}_m\) is early principal in the month, \(\text{Balance}_0\) is the opening balance, \(\text{Scheduled}_m\) is scheduled principal, and \(\text{CPR}\) is the yearly rate.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> the outline asks mainly for description. Check whether you need SMM and CPR calculations.</p></blockquote>
+
+<h2>Worked example</h2>
+<p>A pool of new 30-year mortgages has a balance of 500 million and an average rate of 6%. The pass-through rate is 5.5%.</p>
+<ol>
+<li>Scheduled payment: 2.998 million a month. Interest is \(500 \times 0.005 = 2.500,\) so scheduled principal is 0.498.</li>
+<li>If 1% of the remaining balance is prepaid: \(0.01 \times (500 - 0.498) = 4.995\) million.</li>
+<li>Investors receive \(0.498 + 4.995\) of principal, plus interest of \(500 \times 0.055/12 = 2.292.\)</li>
+<li>Yearly prepayment rate: \(1 - 0.99^{12} = 11.4\%.\)</li>
+</ol>
+<p><strong>Commercial loan.</strong> A building worth 150 million has net operating income of 12 million. The loan is 100 million with yearly debt service of 8.5 million.</p>
+<ol>
+<li>Loan-to-value: \(100/150 = 67\%.\) Coverage: \(12/8.5 = 1.41.\)</li>
+<li>Rents fall and income drops 25% to 9: coverage is \(9/8.5 = 1.06.\) The loan still pays.</li>
+<li>But suppose buyers now want a 9% yield on the property. Its value is \(9/0.09 = 100\) million, and loan-to-value reaches 100%. When the balloon is due, no bank will refinance it in full. The problem is the maturity, not the monthly payment.</li>
+</ol>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Saying a CMO removes prepayment risk. It moves it.</li>
+<li>Mixing up contraction (rates fall) and extension (rates rise).</li>
+<li>Expecting an interest-only class to gain when rates fall, as ordinary bonds do.</li>
+<li>Analysing commercial mortgages by the borrower's income.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Rates rise by two points. Which prepayment risk do MBS holders face?</summary>
+<p>Extension risk. Borrowers keep their cheap loans, so principal returns slowly.</p>
+</details>
+<details>
+<summary>In a CMO with PAC and support classes, prepayments jump above the band's upper limit for a long time. What happens?</summary>
+<p>The support class is repaid quickly. Once it is gone, the PAC loses its protection and starts to be repaid faster too.</p>
+</details>
+<details>
+<summary>A buyer borrows 240,000 for a 300,000 home. What is the loan-to-value ratio?</summary>
+<p>\(240/300 = 80\%.\)</p>
+</details>
+<details>
+<summary>Why is the pass-through rate lower than the average mortgage rate?</summary>
+<p>Servicing and guarantee fees are taken out first.</p>
+</details>
+<details>
+<summary>Why do CMBS carry less prepayment risk than residential MBS?</summary>
+<p>Commercial loans include lockouts, penalties or defeasance that discourage early repayment.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Mortgage-backed_security">Mortgage-backed security</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Securitization">Securitization</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li>Not confirmed in a source above: prepayment measures, PAC and support tranches, contraction and extension terms. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

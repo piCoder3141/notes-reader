@@ -1,0 +1,101 @@
+<article data-topic="Derivatives and Risk Management" data-level="1" data-module="7">
+<h1>DR 07 · Swap valuation</h1>
+<p><em>2027 Level I, Derivatives and Risk Management, module 7 of 10: Pricing and Valuation of Interest Rate and Other Swaps.</em></p>
+
+<h2>Overview</h2>
+<p>A swap is a bundle of forwards with one price for all of them. That single price, the swap rate, makes the bundle fair at the start, even though no single piece is. This note shows how the rate is set and how value moves afterwards.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> part of this note was not matched to a published source: par swap rate derivation.</p></blockquote>
+
+<h2>Key concepts</h2>
+<h3>Swaps and forwards</h3>
+<dl>
+<dt>Alike</dt><dd>Both are forward commitments with zero value at the start, set by no-arbitrage, with counterparty risk and little money up front.</dd>
+<dt>Different</dt><dd>A forward has one settlement; a swap has many. Each forward in a series would have its own rate. A swap uses <strong>one fixed rate</strong> throughout.</dd>
+</dl>
+<p>Because the curve usually slopes up, the fixed rate is above the early forward rates and below the later ones. The fixed-rate payer tends to pay net at first and receive net later. The individual pieces have value that is not zero, but they sum to zero.</p>
+<h3>Swaps and bonds</h3>
+<p>Paying fixed and receiving floating is like issuing a fixed-rate bond and buying a floating-rate note. Principal amounts cancel, so they are not exchanged. This is why the swap rate is the same as a <strong>par rate</strong>.</p>
+<h3>Price and value</h3>
+<p>The swap's <em>price</em> is the fixed rate, which never changes. Its <em>value</em> starts at zero, then moves.</p>
+<dl>
+<dt>Rates rise</dt><dd>The fixed-rate payer gains, because it receives more than expected.</dd>
+<dt>Rates fall</dt><dd>The fixed-rate receiver gains.</dd>
+</dl>
+<p>Receiving fixed adds duration to a portfolio. Paying fixed reduces it.</p>
+<h3>Other swaps</h3>
+<p>Currency swaps exchange payments in two currencies and usually exchange principal. Equity swaps exchange an equity return for a fixed, floating or other equity return.</p>
+
+<h2>Formulas</h2>
+<h3>Par swap rate</h3>
+\[ s_N = \frac{1 - \text{DF}_N}{\sum_{i=1}^{N} \text{DF}_i} \]
+<p>Where \(s_N\) is the fixed rate per period and \(\text{DF}_i\) is the discount factor for period \(i.\)</p>
+<h3>The same rate from forwards</h3>
+\[ s_N = \frac{\sum_{i=1}^{N} \text{IFR}_i \times \text{DF}_i}{\sum_{i=1}^{N} \text{DF}_i} \]
+<p>Where \(\text{IFR}_i\) is the implied forward rate for period \(i.\) The swap rate is a weighted average of forward rates.</p>
+<h3>Periodic settlement to the fixed-rate payer</h3>
+\[ \text{Pay} = (\text{MRR} - s_N) \times N \times \tau \]
+<p>Where \(\text{MRR}\) is the floating rate for the period, \(N\) here is notional, and \(\tau\) is the period in years.</p>
+<h3>Value to the fixed-rate payer on a settlement date</h3>
+\[ V = (s_{\text{new}} - s_{\text{old}}) \times N \times \sum \text{DF} \]
+<p>Where \(s_{\text{new}}\) is today's swap rate for the remaining life, \(s_{\text{old}}\) is the contract rate, and the sum uses today's discount factors, with rates per period.</p>
+
+<h2>Worked example</h2>
+<p>Spot rates are 3.0%, 3.6% and 4.1%. Price a three-year swap with yearly payments.</p>
+<ol>
+<li>Discount factors: 0.9709, 0.9317 and 0.8864. They add up to 2.7890.</li>
+<li>Swap rate: \((1 - 0.8864)/2.7890 = 4.07\%.\)</li>
+<li>Forward rates: 3.00%, 4.20% and 5.11%.</li>
+<li>Expected net receipts for the fixed-rate payer: −1.07%, 0.13% and 1.04%.</li>
+</ol>
+<p>The payer expects to pay first and receive later. The present values of the three add up to zero.</p>
+<p><strong>One year later</strong>, rates have risen. Spot rates are now 4.2% and 4.6%, and the swap has two years left. Notional is 50 million.</p>
+<ol>
+<li>Discount factors: 0.9597 and 0.9140, which add up to 1.8737.</li>
+<li>New swap rate: \((1 - 0.9140)/1.8737 = 4.59\%.\)</li>
+<li>Value to the payer: \((0.0459 - 0.0407) \times 50{,}000{,}000 \times 1.8737,\) or about 488 thousand using unrounded rates.</li>
+</ol>
+<p>The receiver has lost the same amount. A bank that received fixed here would have to recognise the loss, even though every payment is on time.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Treating the swap rate as a simple average of forward rates. It is weighted by discount factors.</li>
+<li>Exchanging principal in an interest rate swap.</li>
+<li>Saying a swap's fixed rate changes with the market. Its value does.</li>
+<li>Mixing up who gains when rates rise. The fixed-rate <em>payer</em> does.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Discount factors for two years are 0.97 and 0.93. What is the two-year swap rate?</summary>
+<p>\((1 - 0.93)/(0.97 + 0.93) = 3.68\%.\)</p>
+</details>
+<details>
+<summary>A company with floating-rate debt expects rates to rise. Which swap should it enter?</summary>
+<p>Pay fixed, receive floating. The floating receipts offset its loan interest.</p>
+</details>
+<details>
+<summary>In what sense is a swap like a set of forwards, and how does it differ?</summary>
+<p>Each settlement is like a forward on the rate. But the swap uses one fixed rate for all of them, so individual pieces are not worth zero at the start.</p>
+</details>
+<details>
+<summary>A pension fund wants more duration without buying bonds. What can it do?</summary>
+<p>Receive fixed in a long-dated swap.</p>
+</details>
+<details>
+<summary>At the start, what is the value of a swap set at the market rate?</summary>
+<p>Zero to both sides, ignoring dealing costs.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00130 (interest rate swaps). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/lballabio/QuantLib">QuantLib</a>. Used to recompute results. BSD-style licence.</li>
+<li>Not confirmed in a source above: par swap rate derivation. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

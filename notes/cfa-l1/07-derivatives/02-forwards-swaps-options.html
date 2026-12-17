@@ -1,0 +1,112 @@
+<article data-topic="Derivatives and Risk Management" data-level="1" data-module="2">
+<h1>DR 02 · Instruments, payoffs</h1>
+<p><em>2027 Level I, Derivatives and Risk Management, module 2 of 10: Forward Commitment and Contingent Claim Features and Instruments.</em></p>
+
+<h2>Overview</h2>
+<p>Each instrument is defined by one thing: what each side must or may do, and when. This note goes through the main ones and works out who gains and loses at expiry.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> part of this note was not matched to a published source: futures margining mechanics and credit default swap terms.</p></blockquote>
+
+<h2>Key concepts</h2>
+<h3>Forward commitments</h3>
+<dl>
+<dt>Forward</dt><dd>A private agreement to trade at a fixed price on a future date. Nothing is paid until then.</dd>
+<dt>Futures</dt><dd>A standard forward traded on an exchange, with gains and losses settled daily (<strong>marking to market</strong>).</dd>
+<dt>Swap</dt><dd>A series of exchanges. In an <strong>interest rate swap</strong>, one side pays a fixed rate and the other a floating rate on the same notional. Only the net amount is paid.</dd>
+</dl>
+<h3>How futures margin works</h3>
+<p>Both sides deposit <strong>initial margin</strong>. Each day's gain or loss is added or taken away. If the account falls below the <strong>maintenance margin</strong>, the trader must top it back up to the <em>initial</em> level. Exchanges may also set daily price limits.</p>
+<h3>Contingent claims</h3>
+<dl>
+<dt>Call</dt><dd>The right to <em>buy</em> at the strike price.</dd>
+<dt>Put</dt><dd>The right to <em>sell</em> at the strike price.</dd>
+</dl>
+<p>The buyer pays a <strong>premium</strong> and can walk away. The seller (writer) keeps the premium and must perform if asked. <strong>European</strong> options can be exercised only at expiry, <strong>American</strong> ones at any time.</p>
+<dl>
+<dt>Credit default swap (CDS)</dt><dd>The buyer pays a regular fee. If a named borrower has a <strong>credit event</strong>, the seller pays the loss. Like insurance on a bond, except that the buyer need not own the bond.</dd>
+</dl>
+<h3>Shapes to remember</h3>
+<dl>
+<dt>Long call</dt><dd>Loss limited to the premium, gain unlimited.</dd>
+<dt>Short call</dt><dd>Gain limited to the premium, loss unlimited.</dd>
+<dt>Long put</dt><dd>Loss limited to the premium, gain limited to the strike less premium.</dd>
+<dt>Short put</dt><dd>Gain limited to the premium, loss limited to the strike less premium.</dd>
+</dl>
+<h3>Commitments and claims compared</h3>
+<p>A forward gives a straight-line payoff and costs nothing to enter. An option gives a bent payoff, and the buyer pays for that bend.</p>
+
+<h2>Formulas</h2>
+<h3>Option payoffs at expiry</h3>
+\[ c_T = \max(0,\; S_T - X) \]
+\[ p_T = \max(0,\; X - S_T) \]
+<p>Where \(c_T\) and \(p_T\) are call and put values at expiry, \(S_T\) is the price of the underlying, and \(X\) is the strike.</p>
+<h3>Profit to the buyer</h3>
+\[ \Pi_{\text{call}} = \max(0,\; S_T - X) - c_0 \]
+\[ \Pi_{\text{put}} = \max(0,\; X - S_T) - p_0 \]
+<p>Where \(c_0\) and \(p_0\) are the premiums paid. The writer's profit is the exact opposite. Interest on the premium is ignored.</p>
+<h3>Breakeven</h3>
+\[ S_{\text{BE},\text{call}} = X + c_0 \]
+\[ S_{\text{BE},\text{put}} = X - p_0 \]
+<p>Where \(S_{\text{BE}}\) is the price at expiry that gives zero profit.</p>
+<h3>CDS payment after a credit event</h3>
+\[ \text{Payment} \approx \text{LGD} \times \text{Notional} \]
+<p>Where \(\text{LGD}\) is loss given default as a share of par.</p>
+
+<h2>Worked example</h2>
+<p><strong>Options.</strong> A call with a strike of 50 costs 4, and a put with the same strike costs 3.</p>
+<ol>
+<li>Price ends at 58: the call earns \(8 - 4 = 4\) and the put loses 3.</li>
+<li>Price ends at 52: the call loses \(4 - 2 = 2,\) even though it is exercised. The put loses 3.</li>
+<li>Price ends at 41: the call loses 4 and the put earns \(9 - 3 = 6.\)</li>
+<li>Breakevens: \(50 + 4 = 54\) for the call and \(50 - 3 = 47\) for the put.</li>
+</ol>
+<p><strong>Futures margin.</strong> A trader buys one contract on 1,000 units. Initial margin is 6,000 and maintenance margin is 4,500.</p>
+<ol>
+<li>Day 1: the price falls 0.80. The balance is \(6{,}000 - 800 = 5{,}200.\)</li>
+<li>Day 2: it falls 1.10. The balance is \(5{,}200 - 1{,}100 = 4{,}100,\) below 4,500.</li>
+<li>The trader must add \(6{,}000 - 4{,}100 = 1{,}900\) to return to 6,000.</li>
+<li>Day 3: it rises 0.50, and the balance is 6,500.</li>
+</ol>
+<p>The total loss is \(1{,}000 \times (0.80 + 1.10 - 0.50) = 1{,}400,\) the same as on a forward. Only the timing of the cash is different.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Topping up only to the maintenance level.</li>
+<li>Mixing up payoff and profit. Profit takes off the premium.</li>
+<li>Thinking an option should be exercised only when it makes a profit. Exercise if the payoff is positive, to recover part of the premium.</li>
+<li>Saying the buyer of a CDS is long credit risk. The <em>seller</em> is.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>You write a put with a strike of 30 for 2. What is your largest possible loss?</summary>
+<p>\(30 - 2 = 28,\) if the price falls to zero.</p>
+</details>
+<details>
+<summary>A call with strike 100 costs 6. The price at expiry is 104. Exercise? What is the profit?</summary>
+<p>Exercise, because the payoff is 4. Profit is \(4 - 6 = -2,\) better than losing 6.</p>
+</details>
+<details>
+<summary>In a swap you pay 4% fixed and receive floating on 10 million, settled yearly. Floating is set at 4.6%. What is the net payment?</summary>
+<p>You receive \(0.006 \times 10{,}000{,}000 = 60{,}000.\)</p>
+</details>
+<details>
+<summary>A bondholder wants protection against default without selling the bond. What should she buy?</summary>
+<p>Protection through a credit default swap.</p>
+</details>
+<details>
+<summary>Which position has unlimited risk: long call, short call, long put or short put?</summary>
+<p>Short call.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00129, m00130 (options, swaps). CC BY-NC-SA 4.0.</li>
+<li>Not confirmed in a source above: futures margining mechanics and credit default swap terms. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

@@ -1,0 +1,100 @@
+<article data-topic="Economics" data-level="1" data-module="8">
+<h1>EC 08 · Exchange rate maths</h1>
+<p><em>2027 Level I, Economics, module 8 of 8: Exchange Rate Calculations.</em></p>
+
+<h2>Overview</h2>
+<p>Two calculations cover this module: finding a rate between two currencies from a third, and finding a forward rate from interest rates. Both follow from one idea: two routes to the same result must cost the same.</p>
+
+<h2>Key concepts</h2>
+<h3>Cross-rates</h3>
+<p>If you know how two currencies trade against a third, you can work out their rate against each other. Treat the quotes as fractions and cancel the currency you do not want. If it does not cancel, flip one quote.</p>
+<h3>Forward rates</h3>
+<p>A forward rate is agreed today for exchange later. It is not a forecast. It is fixed by <strong>covered interest parity</strong>: lending at home must earn the same as converting, lending abroad and converting back at the forward rate.</p>
+<h3>Premium and discount</h3>
+<p>If the forward rate for the base currency is above spot, the base trades at a <strong>forward premium</strong>. If it is below, it trades at a <strong>forward discount</strong>. The currency with the <em>higher</em> interest rate trades at a discount.</p>
+<h3>Points</h3>
+<p>Dealers quote forwards as <strong>points</strong> added to or subtracted from spot. For most pairs one point is 0.0001. For yen pairs it is 0.01.</p>
+<p>Points grow with the length of the contract and with the gap between the two interest rates. If the rate gap changes sign, so do the points.</p>
+<h3>A reliable routine</h3>
+<ol>
+<li>Write each quote as a fraction, with the price currency on top.</li>
+<li>Decide which currencies you want on the top and bottom of the answer.</li>
+<li>Flip any quote that puts a currency on the wrong side, then multiply.</li>
+<li>For a forward, put the top currency's interest factor on top.</li>
+<li>Check the direction: the higher-rate currency must be worth less in the forward market.</li>
+</ol>
+
+<h2>Formulas</h2>
+<h3>Cross-rate</h3>
+\[ \frac{A}{C} = \frac{A}{B} \times \frac{B}{C} \]
+<p>Where \(A/B\) is the price of one unit of currency \(B\) in units of \(A,\) and so on.</p>
+<h3>Forward rate</h3>
+\[ F_{f/d} = S_{f/d} \times \frac{1 + r_f\,\tau}{1 + r_d\,\tau} \]
+<p>Where \(S_{f/d}\) is the spot rate in foreign currency per unit of domestic (base) currency, \(F_{f/d}\) is the forward in the same quote, \(r_f\) and \(r_d\) are the annual simple interest rates, and \(\tau\) is the fraction of a year. The rate on top belongs to the price currency.</p>
+<p>With continuous compounding over \(T\) years:</p>
+\[ F_{f/d} = S_{f/d}\;e^{(r_f - r_d)T} \]
+<h3>Forward points and premium</h3>
+\[ \text{Points} = (F - S) \times 10{,}000 \]
+\[ \text{Premium} = \frac{F}{S} - 1 \]
+<p>Where \(F\) and \(S\) are the forward and spot rates. Use 100 in place of 10,000 for yen pairs.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> day counts differ by currency (360 or 365 days), and sources label "domestic" and "foreign" differently. The safe rule is to match the interest rate on top to the currency on top of the quote.</p></blockquote>
+
+<h2>Worked example</h2>
+<p><strong>Cross-rate.</strong> You see 1.25 USD/EUR and 150.00 JPY/USD. Find JPY/EUR.</p>
+\[ \frac{\text{JPY}}{\text{EUR}} = \frac{\text{JPY}}{\text{USD}} \times \frac{\text{USD}}{\text{EUR}} \]
+\[ = 150.00 \times 1.25 = 187.50 \]
+<p>Now you also want CHF/EUR, and the quotes are 1.25 USD/EUR and 1.10 USD/CHF. The dollar does not cancel, so flip the second quote: \(1.25 \times (1/1.10) = 1.1364\) CHF/EUR.</p>
+<p><strong>Forward.</strong> Spot is 1.2500 USD/EUR. The 90-day rates are 5% for the dollar and 3% for the euro, on a 360-day year.</p>
+<ol>
+<li>Dollar growth: \(1 + 0.05 \times 90/360 = 1.0125.\) Euro growth: \(1 + 0.03 \times 90/360 = 1.0075.\)</li>
+<li>Forward: \(1.2500 \times 1.0125/1.0075 = 1.2562\) USD/EUR.</li>
+<li>Points: \((1.2562 - 1.2500) \times 10{,}000 = 62.\)</li>
+<li>The euro is at a forward premium of 0.50% for 90 days, because its interest rate is lower.</li>
+</ol>
+<p><strong>Check.</strong> 1 EUR lent for 90 days and sold forward gives \(1.0075 \times 1.2562 = 1.2656\) USD. Converting first and lending dollars gives \(1.2500 \times 1.0125 = 1.2656\) USD. They match.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Multiplying two quotes without checking that the middle currency cancels.</li>
+<li>Putting the base currency's interest rate on top.</li>
+<li>Using a full year's rate for a 90-day forward.</li>
+<li>Reading a forward premium as a prediction that the currency will rise.</li>
+<li>Using 10,000 for yen points.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>GBP trades at 1.30 USD/GBP and the Canadian dollar at 1.35 CAD/USD. What is CAD/GBP?</summary>
+<p>\(1.35 \times 1.30 = 1.755.\)</p>
+</details>
+<details>
+<summary>Spot is 0.9000 CHF/USD, and the forward points are −45. What is the forward rate?</summary>
+<p>\(0.9000 - 0.0045 = 0.8955.\) The dollar is at a forward discount.</p>
+</details>
+<details>
+<summary>Spot is 83.00 INR/USD. One-year rates are 7% in rupees and 5% in dollars. What is the one-year forward?</summary>
+<p>\(83.00 \times 1.07/1.05 = 84.58.\)</p>
+</details>
+<details>
+<summary>A bank quotes a forward above the parity value. With the rate quoted as price per base currency, what is the arbitrage?</summary>
+<p>Borrow the price currency, buy the base currency spot, lend it, and sell the proceeds forward at the high rate.</p>
+</details>
+<details>
+<summary>If interest rates are the same in both currencies, where is the forward rate?</summary>
+<p>Equal to spot. There are no forward points.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Interest_rate_parity">Interest rate parity</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Forward_rate">Forward rate</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/lballabio/QuantLib">QuantLib</a>. Used to recompute results. BSD-style licence.</li>
+<li>Not confirmed in a source above: points quoting convention. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

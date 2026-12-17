@@ -1,0 +1,101 @@
+<article data-topic="Derivatives and Risk Management" data-level="1" data-module="10">
+<h1>DR 10 · Binomial model</h1>
+<p><em>2027 Level I, Derivatives and Risk Management, module 10 of 10: Valuing a Derivative Using a One-Period Binomial Model.</em></p>
+
+<h2>Overview</h2>
+<p>Suppose a share can move to only two prices. Then you can combine the share and an option so that the result is the same in both cases. A certain result earns the risk-free rate, and that fixes the option's price. No forecast is needed.</p>
+
+<h2>Key concepts</h2>
+<h3>The setup</h3>
+<p>Today the price is \(S_0.\) After one period it is either \(S_0 R^u\) (up) or \(S_0 R^d\) (down). You must know the size of the two moves. You do <strong>not</strong> need the chance of each.</p>
+<h3>Hedging</h3>
+<ol>
+<li>Work out the option's value in each state.</li>
+<li>Find the <strong>hedge ratio</strong>: units of the asset for each option, so that the combined value does not depend on the outcome.</li>
+<li>For a call: buy \(h\) units and sell one call. For a put: buy \(h\) units <em>and</em> buy one put, with \(h\) taken as a positive number.</li>
+<li>Discount the certain value at the risk-free rate, and solve for the option price.</li>
+</ol>
+<h3>Risk-neutral pricing</h3>
+<p>There is a shortcut. Pretend the asset's expected return is the risk-free rate, and find the probability that makes this true. Use it to average the option's payoffs, then discount at the risk-free rate.</p>
+<p>These <strong>risk-neutral probabilities</strong> are not forecasts. They work because the hedge has removed the risk, so investors' attitudes to it do not matter. The <em>real</em> probability of an up move already shows in the share price.</p>
+<h3>What raises the price</h3>
+<p>A wider gap between the up and down prices raises the value of both calls and puts. That is volatility in its simplest form. A higher risk-free rate raises calls and lowers puts.</p>
+<h3>More periods</h3>
+<p>Chain many small steps and the tree approaches a continuous model. American options can be handled by checking at each node whether early exercise pays more.</p>
+
+<h2>Formulas</h2>
+<h3>Hedge ratio</h3>
+\[ h = \frac{c_u - c_d}{S_u - S_d} \]
+<p>Where \(c_u\) and \(c_d\) are option values after an up and a down move, and \(S_u\) and \(S_d\) are the asset prices. For a put, the result is negative.</p>
+<h3>Call value by hedging</h3>
+\[ c_0 = h S_0 - \frac{h S_u - c_u}{1 + r} \]
+<p>Where \(r\) is the risk-free rate for the period. Using the down state gives the same answer.</p>
+<h3>Risk-neutral probability</h3>
+\[ q = \frac{1 + r - R^d}{R^u - R^d} \]
+<p>Where \(R^u = S_u/S_0\) and \(R^d = S_d/S_0\) are the gross returns. It needs \(R^d &lt; 1 + r &lt; R^u.\)</p>
+<h3>Option value</h3>
+\[ c_0 = \frac{q\,c_u + (1 - q)\,c_d}{1 + r} \]
+<p>Where \(q\) is the risk-neutral probability of an up move. The same form works for puts and other derivatives.</p>
+
+<h2>Worked example</h2>
+<p>A share is at 80. In one year it will be 100 or 68. The risk-free rate is 4%. Value a call with a strike of 82.</p>
+<p><strong>By hedging</strong></p>
+<ol>
+<li>Payoffs: 18 if up, 0 if down.</li>
+<li>Hedge ratio: \(18/32 = 0.5625.\)</li>
+<li>Own 0.5625 shares and sell one call. Up: \(56.25 - 18 = 38.25.\) Down: \(0.5625 \times 68 = 38.25.\) They are the same.</li>
+<li>Present value: \(38.25/1.04 = 36.78.\)</li>
+<li>Call: \(0.5625 \times 80 - 36.78 = 8.22.\)</li>
+</ol>
+<p><strong>By risk-neutral pricing</strong></p>
+<ol>
+<li>Gross returns: \(100/80 = 1.25\) and \(68/80 = 0.85.\)</li>
+<li>\(q = (1.04 - 0.85)/(1.25 - 0.85) = 0.475.\)</li>
+<li>Call: \(0.475 \times 18/1.04 = 8.22.\)</li>
+</ol>
+<p><strong>The put</strong> with the same strike pays 14 if down: \(0.525 \times 14/1.04 = 7.07.\) Check with parity: \(8.22 + 82/1.04 - 80 = 7.07.\)</p>
+<p><strong>More volatility.</strong> If the two prices were 110 and 60, the call would be worth 12.49. The average of the two prices is close to what it was, but the option gains because its holder keeps the upside and loses nothing extra on the downside.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Using real-world probabilities.</li>
+<li>Discounting at a risk-adjusted rate. Use the risk-free rate.</li>
+<li>Getting the hedge the wrong way round: <em>sell</em> a call against shares you own.</li>
+<li>Forgetting that \(q\) uses gross returns such as 1.25, not 0.25.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Up and down gross returns are 1.15 and 0.90, and the rate is 3%. What is the risk-neutral probability of an up move?</summary>
+<p>\((1.03 - 0.90)/(1.15 - 0.90) = 0.52.\)</p>
+</details>
+<details>
+<summary>With that probability, a derivative pays 10 if up and 2 if down. What is it worth?</summary>
+<p>\((0.52 \times 10 + 0.48 \times 2)/1.03 = 5.98.\)</p>
+</details>
+<details>
+<summary>An analyst becomes more optimistic and raises the chance of an up move. The two possible prices and today's price stay the same. What happens to the option value?</summary>
+<p>Nothing.</p>
+</details>
+<details>
+<summary>A call pays 12 if the share rises to 62 and 0 if it falls to 47. What is the hedge ratio?</summary>
+<p>\(12/15 = 0.8\) shares for each call sold.</p>
+</details>
+<details>
+<summary>What would be wrong if both possible returns were above the risk-free rate?</summary>
+<p>There would be an arbitrage: borrow at the risk-free rate and buy the share for a certain gain.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/">MIT OpenCourseWare 15.401 Finance Theory I, options and fixed-income lectures</a>. CC BY-NC-SA. Search extracts only.</li>
+<li><a href="https://github.com/lballabio/QuantLib">QuantLib</a>. Used to recompute results. BSD-style licence.</li>
+<li><a href="https://github.com/QuantEcon/lecture-python-intro">QuantEcon, A First Course in Quantitative Economics</a>: monte_carlo (risk-neutral pricing). licence not stated in the repository.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

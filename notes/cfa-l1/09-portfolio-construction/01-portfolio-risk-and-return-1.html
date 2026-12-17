@@ -1,0 +1,115 @@
+<article data-topic="Portfolio Construction" data-level="1" data-module="1">
+<h1>PC 01 · Portfolio risk</h1>
+<p><em>2027 Level I, Portfolio Construction, module 1 of 6: Portfolio Risk and Return: Part I.</em></p>
+
+<h2>Overview</h2>
+<p>Every portfolio choice trades return against risk. This note measures both, shows why mixing assets helps, and uses an investor's attitude to risk to pick a point. It overlaps with QM 11, which goes further into the maths.</p>
+
+<h2>Key concepts</h2>
+<h3>Major asset classes</h3>
+<p>Over long periods, small-company shares have earned the most and varied the most. Large-company shares come next, then long-term corporate bonds, government bonds, and bills. After inflation, bills have earned very little. Past returns also show negative skew and fat tails, so standard deviation does not capture all the risk. Liquidity matters too, above all in emerging markets.</p>
+<h3>Attitudes to risk</h3>
+<dl>
+<dt>Risk-seeking</dt><dd>Likes risk for its own sake, as gamblers do.</dd>
+<dt>Risk-neutral</dt><dd>Cares only about expected return.</dd>
+<dt>Risk-averse</dt><dd>Wants extra return for extra risk. Portfolio theory assumes this.</dd>
+</dl>
+<p><strong>Risk tolerance</strong> is the opposite of risk aversion.</p>
+<h3>Utility and indifference curves</h3>
+<p>Utility gives a score to each mix of risk and return. All points on an <strong>indifference curve</strong> have the same score. For a risk-averse investor, curves slope up and get steeper. A more risk-averse investor has steeper curves. Curves for one investor never cross.</p>
+<h3>Choosing with a risk-free asset</h3>
+<p>Combining a risk-free asset with one risky portfolio gives the <strong>capital allocation line</strong>. The best point is where the line just touches the investor's highest indifference curve. A cautious investor ends up nearer the risk-free end.</p>
+<h3>Why mixing helps</h3>
+<p>Portfolio risk depends on correlation.</p>
+<ul>
+<li>Correlation of +1: no benefit. Risk is the weighted average.</li>
+<li>Below +1: risk is less than the average.</li>
+<li>−1: risk can be removed entirely with the right weights.</li>
+</ul>
+<p>With many assets, the average covariance matters far more than any single variance.</p>
+<h3>The frontier</h3>
+<p>The <strong>minimum-variance frontier</strong> has the least risk for each level of return. Its left-most point is the <strong>global minimum-variance portfolio</strong>. The part above that point is the <strong>efficient frontier</strong>. Investors should hold only efficient portfolios.</p>
+
+<h2>Formulas</h2>
+<h3>Sample statistics</h3>
+\[ \bar{R} = \frac{1}{T}\sum_{t=1}^{T} R_t \]
+\[ s^2 = \frac{1}{T - 1}\sum_{t=1}^{T}(R_t - \bar{R})^2 \]
+<p>Where \(R_t\) is the return in period \(t,\) \(\bar{R}\) is the mean, \(T\) is the number of periods, and \(s^2\) is the sample variance.</p>
+<h3>Two-asset portfolio risk</h3>
+\[ \sigma_p = \sqrt{w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2w_1w_2\rho\sigma_1\sigma_2} \]
+<p>Where \(w\) is weight, \(\sigma\) is standard deviation and \(\rho\) is correlation.</p>
+<h3>Equal weights, many assets</h3>
+\[ \sigma_p^2 = \frac{\bar{\sigma}^2}{N} + \frac{N - 1}{N}\,\overline{\text{Cov}} \]
+<p>Where \(\bar{\sigma}^2\) is average variance, \(\overline{\text{Cov}}\) is average covariance, and \(N\) is the number of assets.</p>
+<h3>Utility</h3>
+\[ U = E(R) - \tfrac{1}{2}A\sigma^2 \]
+<p>Where \(A\) is risk aversion: positive for risk-averse, zero for risk-neutral, negative for risk-seeking. Use decimals.</p>
+
+<h2>Worked example</h2>
+<p>An adviser compares three portfolios.</p>
+<ul>
+<li>X: expected return 6%, standard deviation 8%</li>
+<li>Y: 10% and 18%</li>
+<li>Z: 13% and 28%</li>
+</ul>
+<p>For an investor with risk aversion of 2:</p>
+<ol>
+<li>X: \(0.06 - 0.5 \times 2 \times 0.08^2 = 0.0536\)</li>
+<li>Y: \(0.10 - 0.5 \times 2 \times 0.18^2 = 0.0676\)</li>
+<li>Z: \(0.13 - 0.5 \times 2 \times 0.28^2 = 0.0516\)</li>
+</ol>
+<p>Y is best. With risk aversion of 6, the scores are 0.0408, 0.0028 and −0.1052, and X is best. With risk aversion of zero, only return counts, so Z wins.</p>
+<p><strong>Diversification with many assets.</strong> The average share has a standard deviation of 30%, and the average correlation is 0.25, so average covariance is \(0.25 \times 0.30^2 = 0.0225.\)</p>
+<ol>
+<li>1 share: 30.0%.</li>
+<li>10 shares: 17.1%.</li>
+<li>50 shares: 15.4%.</li>
+<li>An unlimited number: \(\sqrt{0.0225} = 15.0\%.\)</li>
+</ol>
+<p>Ten shares remove most of the risk that can be removed. After that, only lower correlation helps.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Using percentages in the utility formula.</li>
+<li>Saying a low-volatility asset always lowers portfolio risk more. Correlation may matter more.</li>
+<li>Choosing between investors by utility scores. They rank choices for <em>one</em> person only.</li>
+<li>Treating every portfolio on the minimum-variance frontier as efficient.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>An investor has risk aversion of 4. A fund offers 9% with a standard deviation of 15%. Is it better than a risk-free 4%?</summary>
+<p>\(0.09 - 0.5 \times 4 \times 0.15^2 = 0.045,\) or 4.5%. Yes, slightly.</p>
+</details>
+<details>
+<summary>Two assets each have a standard deviation of 20%, and the correlation is zero. What is the risk of an equal mix?</summary>
+<p>\(\sqrt{0.5 \times 0.20^2} = 14.1\%.\)</p>
+</details>
+<details>
+<summary>Whose indifference curves are steeper, a cautious or a bold investor's?</summary>
+<p>The cautious investor's. She needs more return for each extra unit of risk.</p>
+</details>
+<details>
+<summary>What sits at the left-most point of the minimum-variance frontier?</summary>
+<p>The global minimum-variance portfolio.</p>
+</details>
+<details>
+<summary>Why does adding the 100th share to a portfolio reduce risk so little?</summary>
+<p>What remains is mostly average covariance, which more shares cannot remove.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Modern_portfolio_theory">Modern portfolio theory</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/tidy-finance/website">Tidy Finance</a>: modern portfolio theory chapter. CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/PyPortfolio/PyPortfolioOpt">PyPortfolioOpt documentation in code</a>. MIT licence.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00076, m00079 (historical returns, spread). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/OpenIntroStat/openintro-statistics">OpenIntro Statistics</a>: ch. 3. CC BY-SA 3.0.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

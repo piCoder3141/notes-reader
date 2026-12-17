@@ -1,0 +1,111 @@
+<article data-topic="Portfolio Construction" data-level="1" data-module="6">
+<h1>PC 06 · Risk management</h1>
+<p><em>2027 Level I, Portfolio Construction, module 6 of 6: Introduction to Risk Management.</em></p>
+
+<h2>Overview</h2>
+<p>Risk management is not about avoiding risk. It is about taking the right amount of the right risks on purpose. This note covers the framework, who is responsible, the types of risk, and how they are measured and changed.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> part of this note was not matched to a published source: framework components, risk governance, and value at risk definitions.</p></blockquote>
+
+<h2>Key concepts</h2>
+<h3>The framework</h3>
+<ol>
+<li><strong>Risk governance:</strong> direction from the top.</li>
+<li><strong>Identify and measure</strong> risks.</li>
+<li><strong>Infrastructure:</strong> people, data and systems.</li>
+<li><strong>Policies and processes:</strong> limits and procedures.</li>
+<li><strong>Monitor, reduce and manage.</strong></li>
+<li><strong>Communicate</strong> across the organisation.</li>
+<li><strong>Strategic analysis:</strong> put risk where the reward is best.</li>
+</ol>
+<p>The benefits are fewer surprises, better decisions, discipline and trust. It will not prevent all losses.</p>
+<h3>Risk governance</h3>
+<p>The <strong>board</strong> sets goals and the <strong>risk tolerance</strong>: how much loss is acceptable and which risks are worth taking. An effective system looks across the <em>whole</em> enterprise, not at each unit alone. A <strong>chief risk officer</strong> and a risk committee support it.</p>
+<p>Tolerance should be set <em>before</em> a crisis. It depends on goals, competitive position, ability to absorb losses, and regulation. Managers' personal preferences should not drive it.</p>
+<h3>Risk budgeting</h3>
+<p>A <strong>risk budget</strong> turns tolerance into amounts for each unit or strategy. Measures can be standard deviation, beta, duration, value at risk, or allocation by type of risk. The main benefit is that it forces trade-offs to be discussed.</p>
+<h3>Types of risk</h3>
+<dl>
+<dt>Financial</dt><dd><strong>Market</strong> risk (prices, rates, currencies), <strong>credit</strong> risk (others do not pay), <strong>liquidity</strong> risk (selling costs too much).</dd>
+<dt>Non-financial</dt><dd>Settlement, legal, compliance, tax, accounting, model, <strong>operational</strong> (people, systems, fraud, cyber attacks), <strong>solvency</strong> (running out of cash). For individuals, also health and living longer than planned.</dd>
+</dl>
+<p>Risks interact. A market fall can cause a counterparty to fail, which hits liquidity. Losses in stress are worse than the sum of the parts.</p>
+<h3>Measuring risk</h3>
+<dl>
+<dt>Standard deviation, beta, duration</dt><dd>Simple sensitivities.</dd>
+<dt>Delta, gamma, vega, rho</dt><dd>For options: price, change in delta, volatility and interest rates.</dd>
+<dt>Value at risk (VaR)</dt><dd>A loss that should be exceeded only a given share of the time.</dd>
+<dt>Conditional VaR</dt><dd>The average loss <em>beyond</em> VaR.</dd>
+<dt>Stress tests and scenarios</dt><dd>What happens if several things go wrong?</dd>
+</dl>
+<h3>Changing risk</h3>
+<dl>
+<dt>Avoid</dt><dd>Do not take it.</dd>
+<dt>Accept</dt><dd>Self-insure or diversify.</dd>
+<dt>Transfer</dt><dd>Pay an insurer to take it.</dd>
+<dt>Shift</dt><dd>Change the distribution with derivatives.</dd>
+</dl>
+<p>Choose by comparing cost with benefit, given the tolerance.</p>
+
+<h2>Formulas</h2>
+<h3>Parametric VaR</h3>
+\[ \text{VaR} = -(\mu - z\,\sigma) \times V \]
+<p>Where \(\mu\) and \(\sigma\) are the mean and standard deviation of return for the period, \(z\) is 1.645 for 5% and 2.326 for 1%, and \(V\) is portfolio value. It assumes normal returns.</p>
+<h3>Scaling over time</h3>
+\[ \sigma_T = \sigma_1\sqrt{T} \]
+<p>Where \(\sigma_1\) is the one-period figure and \(T\) is the number of periods. It assumes independent returns.</p>
+
+<h2>Worked example</h2>
+<p>A portfolio of 50 million has a daily mean return of 0.04% and a standard deviation of 1.10%.</p>
+<ol>
+<li>5% daily VaR: \(-(0.0004 - 1.645 \times 0.011) \times 50 = 0.88\) million.</li>
+<li>1% daily VaR: \(-(0.0004 - 2.326 \times 0.011) \times 50 = 1.26\) million.</li>
+<li>In words: on about 1 trading day in 20, expect to lose <em>at least</em> 0.88 million.</li>
+<li>In 250 trading days, about \(250 \times 0.05 = 12.5\) such days are normal.</li>
+<li>Ten-day standard deviation: \(1.10\% \times \sqrt{10} = 3.48\%.\)</li>
+</ol>
+<p>VaR says nothing about how bad those days get. If the average loss on them is 1.6 million, that is the conditional VaR, and it tells the board more about survival.</p>
+<p><strong>Choosing a response.</strong> A factory faces a 1% yearly chance of a 20 million fire loss, so the expected loss is 200,000. Insurance costs 260,000. The company's whole equity is 30 million. Paying 60,000 above the expected loss is sensible, because the event would threaten its survival. The same company should not insure against broken windows.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Reading VaR as the <em>most</em> that can be lost. It is the least you lose on the bad days.</li>
+<li>Setting risk tolerance after a loss.</li>
+<li>Managing each risk alone and ignoring how they combine.</li>
+<li>Calling risk management successful only if there are no losses.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A 5% one-month VaR is 3 million. What does it mean?</summary>
+<p>There is a 5% chance of losing 3 million or more in a month.</p>
+</details>
+<details>
+<summary>Who is responsible for setting risk tolerance?</summary>
+<p>The governing body, such as the board of directors.</p>
+</details>
+<details>
+<summary>A firm buys put options on its share holdings. Is this risk transfer or risk shifting?</summary>
+<p>Risk shifting. Derivatives change the distribution of outcomes. Insurance is risk transfer.</p>
+</details>
+<details>
+<summary>A trading error is caused by a failed computer system. What type of risk is this?</summary>
+<p>Operational risk, which is non-financial.</p>
+</details>
+<details>
+<summary>Why can enterprise-wide risk be more than the sum of separate estimates?</summary>
+<p>Risks interact in stress: market losses can cause credit losses and dry up liquidity at the same time.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00127 (why risk management matters). CC BY-NC-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Forward_price">Forward price</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li>Not confirmed in a source above: framework components, risk governance, and value at risk definitions. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

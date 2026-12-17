@@ -1,0 +1,112 @@
+<article data-topic="Equities" data-level="1" data-module="6">
+<h1>EQ 06 · DCF and growth models</h1>
+<p><em>2027 Level I, Equities, module 6 of 12: Discounted Cash Flow (DCF) and Growth Models.</em></p>
+
+<h2>Overview</h2>
+<p>All present value models share one idea: value is future cash, discounted at a rate that fits its risk. They differ in <em>which</em> cash. This note matches each cash flow with its rate and works through growth models.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> part of this note was not matched to a published source: residual income.</p></blockquote>
+
+<h2>Key concepts</h2>
+<h3>Four versions</h3>
+<dl>
+<dt>Dividend discount model (DDM)</dt><dd>Dividends, at the cost of equity. Best for stable payers.</dd>
+<dt>Free cash flow to equity (FCFE)</dt><dd>Cash the company <em>could</em> pay to shareholders, at the cost of equity.</dd>
+<dt>Free cash flow to the firm (FCFF)</dt><dd>Cash for all capital providers, at the weighted average cost of capital. Subtract the value of debt to get equity.</dd>
+<dt>Residual income</dt><dd>Book value plus the present value of profit above the cost of equity.</dd>
+</dl>
+<p>The match matters: equity cash flows with the cost of equity, firm cash flows with the WACC.</p>
+<h3>Constant growth</h3>
+<p>The Gordon model assumes dividends grow at one rate forever. It suits large, mature companies whose growth is at or below that of the economy. It fails when growth is near or above the required return, and small changes in either input move the answer a lot.</p>
+<h3>Sustainable growth</h3>
+<p>A company that funds itself from retained profit can grow at its return on equity times the share of profit it keeps. This is a quick check on any long-term growth assumption.</p>
+<h3>Multistage growth</h3>
+<dl>
+<dt>Two-stage</dt><dd>Fast growth, then a drop to stable growth.</dd>
+<dt>Three-stage</dt><dd>Growth, a fading transition, then maturity.</dd>
+</dl>
+<p>The sudden drop in a two-stage model is often unrealistic. In most multistage valuations, the terminal value is the largest part, so errors in the long-term assumptions dominate.</p>
+<h3>Preferred shares</h3>
+<p>Plain preferred shares with no end date are a perpetuity. If they have a maturity date, value them like a bond. A <strong>call</strong> option for the issuer lowers the value to investors. A <strong>put</strong> or <strong>conversion</strong> option for the holder raises it.</p>
+
+<h2>Formulas</h2>
+<h3>Constant growth</h3>
+\[ V_0 = \frac{D_1}{r - g} \]
+<p>Where \(V_0\) is value today, \(D_1\) is next year's dividend, \(r\) is the required return on equity, and \(g\) is constant growth, with \(r &gt; g.\)</p>
+<h3>Sustainable growth</h3>
+\[ g = b \times \text{ROE} \]
+<p>Where \(b\) is the retention rate (1 minus the payout ratio) and \(\text{ROE}\) is return on equity.</p>
+<h3>Multistage</h3>
+\[ V_0 = \sum_{t=1}^{n} \frac{D_t}{(1 + r)^t} + \frac{V_n}{(1 + r)^n} \]
+\[ V_n = \frac{D_{n+1}}{r - g_L} \]
+<p>Where \(n\) is the length of the first stage, \(D_t\) is the dividend in year \(t,\) \(V_n\) is the terminal value, and \(g_L\) is long-term growth.</p>
+<h3>Free cash flow to the firm</h3>
+\[ \begin{aligned} \text{Equity} &amp;= \sum_{t} \frac{\text{FCFF}_t}{(1 + \text{WACC})^t} \\ &amp;\quad - \text{Debt} \end{aligned} \]
+<p>Where \(\text{WACC}\) is the weighted average cost of capital and \(\text{Debt}\) is the market value of debt net of cash.</p>
+<h3>Residual income</h3>
+\[ \text{RI}_t = \text{NI}_t - r \times \text{BV}_{t-1} \]
+<p>Where \(\text{NI}_t\) is net income and \(\text{BV}_{t-1}\) is opening book value of equity.</p>
+<h3>Preferred share</h3>
+\[ V_0 = \frac{D_p}{r_p} \]
+<p>Where \(D_p\) is the fixed dividend and \(r_p\) is the required return on the preferred share.</p>
+
+<h2>Worked example</h2>
+<p>A company just paid a dividend of 1.50. Dividends should grow 12% a year for two years, then 4% forever. The required return is 10%.</p>
+<ol>
+<li>Dividends: \(1.50 \times 1.12 = 1.680\) and \(1.680 \times 1.12 = 1.882.\)</li>
+<li>Terminal value at year 2: \(1.882 \times 1.04/(0.10 - 0.04) = 32.61.\)</li>
+<li>Value: \(1.680/1.10 + (1.882 + 32.61)/1.10^2 = 30.04.\)</li>
+<li>The terminal value makes up \((32.61/1.21)/30.04 = 90\%\) of the total.</li>
+</ol>
+<p><strong>How sensitive is it?</strong></p>
+<ul>
+<li>Long-term growth of 3%: 25.96</li>
+<li>Long-term growth of 5%: 35.74</li>
+<li>Required return of 9%: 36.07</li>
+</ul>
+<p>One percentage point changes the answer by 13% to 20%. Present a range, not a single number.</p>
+<p><strong>Sanity check.</strong> If return on equity is 13% and the company pays out 65%, sustainable growth is \(0.35 \times 13\% = 4.55\%.\) A long-term rate of 4% is believable; 8% would not be.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Discounting FCFF at the cost of equity.</li>
+<li>Forgetting to subtract debt after valuing the firm.</li>
+<li>Using a terminal growth rate above long-run GDP growth.</li>
+<li>Applying the first-stage growth rate to the dividend used in the terminal value.</li>
+<li>Adding \(V_n\) undiscounted.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A share is expected to pay 2.40 next year. Growth is 5% and the required return is 11%. What is it worth?</summary>
+<p>\(2.40/(0.11 - 0.05) = 40.00.\)</p>
+</details>
+<details>
+<summary>Return on equity is 15% and the payout ratio is 40%. What is sustainable growth?</summary>
+<p>\(0.60 \times 15\% = 9\%.\)</p>
+</details>
+<details>
+<summary>A preferred share pays 4.50 a year and investors require 7.5%. What is it worth? Would a call feature raise or lower this?</summary>
+<p>\(4.50/0.075 = 60.00.\) A call feature lowers the value to investors.</p>
+</details>
+<details>
+<summary>The present value of FCFF is 5,000, debt is 1,400 and cash is 200. There are 100 shares. What is the value per share?</summary>
+<p>\((5{,}000 - 1{,}400 + 200)/100 = 38.00.\)</p>
+</details>
+<details>
+<summary>Opening book value is 50 a share, earnings are 6 and the cost of equity is 10%. What is residual income?</summary>
+<p>\(6 - 0.10 \times 50 = 1.00\) a share. The company earns more than its shareholders require.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00068 to m00070 (dividend models, DCF, preferred stock). CC BY-NC-SA 4.0.</li>
+<li><a href="https://github.com/QuantEcon/lecture-python-intro">QuantEcon, A First Course in Quantitative Economics</a>: geom_series (Gordon formula). licence not stated in the repository.</li>
+<li>Not confirmed in a source above: residual income. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

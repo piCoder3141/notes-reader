@@ -1,0 +1,108 @@
+<article data-topic="Derivatives and Risk Management" data-level="1" data-module="3">
+<h1>DR 03 · Uses and risks</h1>
+<p><em>2027 Level I, Derivatives and Risk Management, module 3 of 10: Derivative Benefits, Risks, and Issuer and Investor Uses.</em></p>
+
+<h2>Overview</h2>
+<p>Derivatives let you separate a risk from the asset that carries it. That is useful to a company protecting its budget and to a fund changing its mind quickly. It also makes large mistakes easy. This note covers both sides.</p>
+
+<h2>Key concepts</h2>
+<h3>Benefits</h3>
+<dl>
+<dt>Risk transfer</dt><dd>Move a risk to someone more willing to hold it, without selling the asset.</dd>
+<dt>Information</dt><dd>Prices show what the market expects: forward prices, interest rate paths, and <strong>implied volatility</strong> from options.</dd>
+<dt>Operational advantages</dt><dd>Lower trading costs, more liquidity, little cash up front, and easy short positions.</dd>
+<dt>Market efficiency</dt><dd>Arbitrage between derivatives and their underlying keeps prices in line.</dd>
+</dl>
+<h3>Risks</h3>
+<dl>
+<dt>Leverage</dt><dd>Small price moves become large gains or losses on the cash invested.</dd>
+<dt>Lack of transparency</dt><dd>Complex positions can hide risk from managers and investors.</dd>
+<dt>Basis risk</dt><dd>The hedge and the item hedged do not move exactly together.</dd>
+<dt>Liquidity risk</dt><dd>Cash for margin may be needed at the worst moment.</dd>
+<dt>Counterparty credit risk</dt><dd>The other side may fail to pay.</dd>
+<dt>Systemic risk</dt><dd>Losses at one large firm can spread.</dd>
+</dl>
+<h3>How issuers use them</h3>
+<p>Companies mostly <strong>hedge</strong>. They can ask for <strong>hedge accounting</strong>, which matches gains and losses on the derivative with the item hedged, so profit does not jump around.</p>
+<dl>
+<dt>Cash flow hedge</dt><dd>Protects against variable cash flows, such as floating interest or a future purchase in foreign currency.</dd>
+<dt>Fair value hedge</dt><dd>Protects the value of something on the balance sheet, such as fixed-rate debt or inventory.</dd>
+<dt>Net investment hedge</dt><dd>Protects the value of a foreign subsidiary against currency moves.</dd>
+</dl>
+<p>Issuers often prefer OTC contracts, so that dates and amounts match exactly.</p>
+<h3>How investors use them</h3>
+<dl>
+<dt>Replicate</dt><dd>Buy equity index futures in place of hundreds of shares.</dd>
+<dt>Hedge</dt><dd>Sell futures or buy puts to protect a portfolio.</dd>
+<dt>Change exposure</dt><dd>Use swaps or bond futures to shorten or lengthen duration.</dd>
+<dt>Add return</dt><dd>Write covered calls, or take a view on volatility.</dd>
+</dl>
+<p>Investors tend to prefer exchange-traded contracts, for liquidity and price transparency.</p>
+
+<h2>Formulas</h2>
+<h3>Futures contracts needed to hedge a share portfolio</h3>
+\[ N = \frac{\beta_T - \beta_P}{\beta_F} \times \frac{V_P}{F \times m} \]
+<p>Where \(\beta_T\) is the target beta, \(\beta_P\) is the portfolio's beta, \(\beta_F\) is the futures beta (usually 1), \(V_P\) is portfolio value, \(F\) is the futures price, and \(m\) is the contract multiplier. A negative result means sell.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> this formula is beyond what the outline asks for at Level I. It is included to make the example concrete.</p></blockquote>
+<h3>Basis</h3>
+\[ \text{Basis} = S - F \]
+<p>Where \(S\) is the price of the item being hedged and \(F\) is the price of the hedging contract. Some markets define it as \(F - S.\)</p>
+
+<h2>Worked example</h2>
+<p>A fund holds 24 million of shares with a beta of 1.2. The manager fears a fall over the next month but does not want to sell. Index futures trade at 4,800 with a multiplier of 50.</p>
+<ol>
+<li>One contract covers \(4{,}800 \times 50 = 240{,}000.\)</li>
+<li>To bring beta to zero: \(-1.2 \times 24{,}000{,}000/240{,}000 = -120.\) Sell 120 contracts.</li>
+<li>The index falls 10%. The portfolio loses about \(24 \times 1.2 \times 10\% = 2.88\) million.</li>
+<li>The futures gain \(120 \times 50 \times 480 = 2{,}880{,}000.\)</li>
+</ol>
+<p>The two cancel. If the fund's shares fall more than beta predicts, part of the loss remains. That is basis risk.</p>
+<p>Compare the choices:</p>
+<ul>
+<li>Selling the shares: high trading costs and possible tax.</li>
+<li>Futures: cheap and quick, but the fund also gives up any gain, and must fund margin if the market rises.</li>
+<li>Buying puts: keeps the gain and costs a premium.</li>
+</ul>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Calling a hedge that loses money a mistake. If the hedge lost, the hedged item gained.</li>
+<li>Ignoring the cash needed for margin on a long-dated hedge.</li>
+<li>Hedging one thing with something only loosely related.</li>
+<li>Assuming derivatives are always for speculation.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>An exporter will receive dollars in six months. Which type of hedge is a forward sale of those dollars?</summary>
+<p>A cash flow hedge.</p>
+</details>
+<details>
+<summary>A jet fuel buyer hedges with crude oil futures. What risk remains?</summary>
+<p>Basis risk. Jet fuel and crude prices do not move exactly together.</p>
+</details>
+<details>
+<summary>Why might an investor choose index futures over buying every share in an index?</summary>
+<p>Lower cost, faster trading and less cash up front.</p>
+</details>
+<details>
+<summary>What does implied volatility tell you?</summary>
+<p>How much price movement option prices assume over the option's life.</p>
+</details>
+<details>
+<summary>A company swaps fixed-rate debt into floating. Which hedge category is this?</summary>
+<p>A fair value hedge, because it offsets changes in the value of the fixed-rate debt.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00127 to m00130 (risk management uses). CC BY-NC-SA 4.0.</li>
+<li>Not confirmed in a source above: hedge accounting categories and the list of market risks. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

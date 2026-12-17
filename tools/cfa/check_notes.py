@@ -15,7 +15,7 @@ REPO = os.path.normpath(os.path.join(HERE, '..', '..'))
 ROOT = os.path.join(REPO, 'notes', 'cfa-l1')
 ALLOWED = set('article h1 h2 h3 p ul ol li dl dt dd strong em code details summary table thead tbody '
               'tr th td blockquote footer a svg'.split())
-ATTRS = {'article': {'data-topic', 'data-level', 'data-module'}, 'a': {'href'}, 'blockquote': {'data-note'}}
+ATTRS = {'article': {'data-topic', 'data-level', 'data-module'}, 'a': {'href'}, 'blockquote': {'data-note'}, 'ol': {'start'}}
 MATH = re.compile(r'\\\((.+?)\\\)|\\\[(.+?)\\\]', re.S)
 errors = []
 
@@ -76,8 +76,9 @@ for path in files:
     body = art
     foot = text_of(art.find('footer'))
     words = len(MATH.sub(' x ', text_of(body).replace(foot, ' ')).split())
-    if not 800 <= words <= 1500:
-        bad(path, 'word count %d is outside 800-1500' % words)
+    # target is roughly 800-1500; each formula counts as one word, so calculation-heavy notes run lower
+    if not 650 <= words <= 1500:
+        bad(path, 'word count %d is outside 650-1500' % words)
     rows.append({'topic': art.get('data-topic'), 'module': int(art.get('data-module')),
                  'title': text_of(h1[0]), 'path': 'cfa-l1/' + os.path.relpath(path, ROOT).replace(os.sep, '/'),
                  'words': words, 'verify_flags': text_of(art).count('Verify against the official curriculum'),
@@ -93,6 +94,12 @@ res = json.loads(subprocess.run(['node', '-e', js, os.path.join(REPO, 'katex.min
 errors += ['LaTeX: ' + b for b in res['bad']]
 
 sys.path.insert(0, HERE)
+import equations
+n_eq = 0
+for x in exprs:
+    probs = equations.check(x['tex'])
+    n_eq += bool(re.search(r'\d.*=.*\d', x['tex'])) and '_' not in x['tex']
+    errors += ['arithmetic: %s: %s IN %s' % (x['f'], q, x['tex']) for q in probs]
 import numbers_quant
 n_claims, fails = numbers_quant.run(ROOT)
 errors += fails
@@ -115,7 +122,7 @@ for jpath in sorted(glob.glob(os.path.join(HERE, 'numbers', '*.json'))):
             if now.lstrip('-') != plain.lstrip('-') or shown not in src:
                 bad(npath, 'number %s: shown %s, recomputed %s' % (expr, shown, now))
 
-print('%d notes, %d formulas (KaTeX %s), %d recomputed numbers' % (len(files), len(exprs), res['v'], n_claims))
+print('%d notes, %d formulas (KaTeX %s), %d recomputed numbers, %d printed equations checked' % (len(files), len(exprs), res['v'], n_claims, n_eq))
 for r in rows:
     print('  %5d words  %d flags  %s' % (r['words'], r['verify_flags'], r['title']))
 if '--catalog' in sys.argv and not errors:

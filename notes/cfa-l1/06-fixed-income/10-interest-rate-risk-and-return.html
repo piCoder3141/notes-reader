@@ -1,0 +1,117 @@
+<article data-topic="Fixed Income" data-level="1" data-module="10">
+<h1>FI 10 · Return and Macaulay</h1>
+<p><em>2027 Level I, Fixed Income, module 10 of 19: Interest Rate Risk and Return.</em></p>
+
+<h2>Overview</h2>
+<p>A bond investor earns coupons, interest on those coupons, and a gain or loss if the bond is sold early. Rate changes push the last two in opposite directions. Macaulay duration is the point where they cancel.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> part of this note was not matched to a published source: the duration gap interpretation.</p></blockquote>
+
+<h2>Key concepts</h2>
+<h3>Three sources of return</h3>
+<ol>
+<li>Coupons and principal, as promised.</li>
+<li>Interest earned by reinvesting coupons.</li>
+<li>A capital gain or loss, if the bond is sold before maturity.</li>
+</ol>
+<p>A gain or loss is measured against the <strong>constant-yield price path</strong>, not against the purchase price. Selling on that path means no capital gain or loss, even if the price differs from what was paid.</p>
+<h3>What happens when rates change once, just after purchase</h3>
+<dl>
+<dt>Hold to maturity</dt><dd>Higher rates raise the return, because coupons are reinvested at better rates. Lower rates reduce it. Price changes along the way do not matter.</dd>
+<dt>Sell early</dt><dd>Higher rates cut the sale price. Over a short holding period, this outweighs better reinvestment.</dd>
+</dl>
+<h3>Two risks that offset</h3>
+<dl>
+<dt>Reinvestment risk</dt><dd>Matters most for long horizons and high coupons. Hurts when rates <em>fall</em>.</dd>
+<dt>Price risk</dt><dd>Matters most for short horizons and long bonds. Hurts when rates <em>rise</em>.</dd>
+</dl>
+<h3>Macaulay duration</h3>
+<p><strong>Macaulay duration</strong> is the average time to receive a bond's cash flows, weighted by present value. It is also the horizon at which the two risks balance, for a single parallel change in yield.</p>
+<p><strong>Duration gap</strong> = Macaulay duration − investment horizon.</p>
+<ul>
+<li>Positive gap: price risk dominates, so rising rates hurt.</li>
+<li>Zero: the investor is hedged.</li>
+<li>Negative gap: reinvestment risk dominates, so falling rates hurt.</li>
+</ul>
+<p>A zero-coupon bond's Macaulay duration equals its maturity. For coupon bonds it is shorter.</p>
+
+<h2>Formulas</h2>
+<h3>Horizon yield</h3>
+\[ r_H = \left(\frac{\text{FV}_{\text{coupons}} + \text{Sale}}{P_0}\right)^{1/H} - 1 \]
+<p>Where \(\text{FV}_{\text{coupons}}\) is the value of reinvested coupons at the horizon, \(\text{Sale}\) is the sale or redemption price, \(P_0\) is the price paid, and \(H\) is the holding period in years.</p>
+<h3>Macaulay duration</h3>
+\[ \text{MacD} = \sum_{t=1}^{N} t \times \frac{\text{PV}(\text{CF}_t)}{P} \]
+<p>Where \(\text{PV}(\text{CF}_t)\) is the present value of the cash flow at period \(t\) and \(P\) is the full price. With \(m\) periods a year, divide by \(m\) to get years.</p>
+<h3>Duration gap</h3>
+\[ \text{Gap} = \text{MacD} - H \]
+<p>Where both are in years.</p>
+
+<h2>Worked example</h2>
+<p>An investor buys a 10-year bond with an 8% yearly coupon at par. Straight after, yields move to 9% or 7% and stay there.</p>
+<ol>
+<li>Macaulay duration at 8%: 7.25 years.</li>
+<li>Sell after 4 years:</li>
+</ol>
+<ul>
+<li>yield of 9%: return of 7.21%</li>
+<li>yield of 7%: return of 8.83%</li>
+</ul>
+<p>Price risk dominates, because the gap is positive (\(7.25 - 4\)).</p>
+<ol start="3">
+<li>Hold all 10 years:</li>
+</ol>
+<ul>
+<li>yield of 9%: return of 8.28%</li>
+<li>yield of 7%: return of 7.73%</li>
+</ul>
+<p>Reinvestment risk dominates, because the gap is negative.</p>
+<ol start="4">
+<li>At a horizon close to 7.25 years, both cases give about 8%. After 7 years the returns are 7.97% and 8.04%.</li>
+</ol>
+<p>This is how a pension fund uses duration: match it to the date the money is needed, and one change in rates does little harm either way.</p>
+<h3>Duration by hand</h3>
+<p>A three-year 5% annual bond at a yield of 5% trades at par. The present values are 4.762, 4.535 and 90.703.</p>
+\[ \frac{1(4.762) + 2(4.535) + 3(90.703)}{100} = 2.859 \]
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Measuring a capital gain against the purchase price instead of the constant-yield path.</li>
+<li>Saying rising rates always hurt bondholders. Long-horizon investors gain.</li>
+<li>Believing the match lasts. Duration and horizon shrink at different speeds, so it must be reset.</li>
+<li>Forgetting that the result assumes one parallel change.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>An investor has a 5-year horizon and a bond with Macaulay duration of 8 years. Which change in rates hurts?</summary>
+<p>A rise. The duration gap is +3, so price risk dominates.</p>
+</details>
+<details>
+<summary>What is the Macaulay duration of a 12-year zero-coupon bond?</summary>
+<p>12 years.</p>
+</details>
+<details>
+<summary>You buy a discount bond and sell it two years later at the same yield. Do you have a capital gain?</summary>
+<p>No. The rise in price follows the constant-yield path, so it counts as interest, not a capital gain.</p>
+</details>
+<details>
+<summary>Which has more reinvestment risk over 15 years, a 15-year 9% bond or a 15-year zero?</summary>
+<p>The 9% bond. A zero has no coupons to reinvest.</p>
+</details>
+<details>
+<summary>A two-year 6% annual bond yields 6%. What is its Macaulay duration?</summary>
+<p>\((1 \times 5.660 + 2 \times 94.340)/100 = 1.94\) years.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Bond_duration">Bond duration</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/lballabio/QuantLib">QuantLib</a>. Used to recompute results. BSD-style licence.</li>
+<li>Not confirmed in a source above: the duration gap interpretation. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

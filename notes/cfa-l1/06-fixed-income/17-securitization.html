@@ -1,0 +1,100 @@
+<article data-topic="Fixed Income" data-level="1" data-module="17">
+<h1>FI 17 · Securitisation</h1>
+<p><em>2027 Level I, Fixed Income, module 17 of 19: Fixed-Income Securitization.</em></p>
+
+<h2>Overview</h2>
+<p>Securitisation turns a pile of loans that cannot be sold easily into bonds that can. This note covers why anyone does it, who is involved, and the legal step that makes it work.</p>
+
+<h2>Key concepts</h2>
+<h3>The basic idea</h3>
+<p>A lender sells a pool of loans to a separate legal entity. That entity pays for them by issuing bonds. Payments on the loans then flow through to the bondholders. These bonds are <strong>asset-backed securities</strong> (ABS), or <strong>mortgage-backed securities</strong> (MBS) when the loans are mortgages.</p>
+<h3>Who gains</h3>
+<dl>
+<dt>Issuers (lenders)</dt><dd>Cash now to make new loans, less capital tied up, fees for continued servicing, and often cheaper funding.</dd>
+<dt>Investors</dt><dd>Access to loans they could not make themselves, choice of risk and maturity through tranches, and more liquidity than loans.</dd>
+<dt>Economies and markets</dt><dd>More credit at lower cost, better spread of risk, and prices that reveal information about loan risk.</dd>
+</dl>
+<h3>The risks</h3>
+<ul>
+<li>Timing of cash flows depends on borrowers.</li>
+<li>Loan quality may be lower than expected. Lenders who sell everything have less reason to be careful.</li>
+<li>Structures can be hard to understand, and liquidity can vanish in stress.</li>
+</ul>
+<h3>The parties</h3>
+<dl>
+<dt>Originator (seller, depositor)</dt><dd>Makes the loans and sells them.</dd>
+<dt>Special purpose entity (SPE), the issuer</dt><dd>Buys the loans and issues the securities.</dd>
+<dt>Servicer</dt><dd>Collects payments, chases late payers, sends reports. Often the originator.</dd>
+<dt>Trustee</dt><dd>Holds the assets and protects investors.</dd>
+<dt>Underwriter</dt><dd>Structures and sells the securities.</dd>
+<dt>Rating agencies and guarantors</dt><dd>Assess or support the credit.</dd>
+</dl>
+<h3>Why the SPE matters</h3>
+<p>The sale must be a <strong>true sale</strong>. Then the loans no longer belong to the originator. If the originator goes bankrupt, its creditors cannot claim them. The SPE is <strong>bankruptcy-remote</strong>. So the securities can be rated higher than the originator itself, and funding becomes cheaper than ordinary company bonds.</p>
+<h3>Tranches</h3>
+<p>Securities are often divided into classes. <strong>Credit tranching</strong> sets the order of losses: junior classes absorb them first. <strong>Time tranching</strong> sets who receives principal first. A <strong>waterfall</strong> lists the order of payment.</p>
+
+<h2>Formulas</h2>
+<h3>Cash available to investors</h3>
+\[ \begin{aligned} \text{Net rate} &amp;= \text{Loan rate} \\ &amp;\quad - \text{Servicing} - \text{Other fees} \end{aligned} \]
+<p>Where \(\text{Loan rate}\) is the average rate paid by borrowers in the pool.</p>
+<h3>Loss for a tranche</h3>
+\[ \text{Loss}_k = \min(\max(L - A_k, 0),\,S_k) \]
+<p>Where \(L\) is the total loss on the pool, \(A_k\) is the total size of the tranches below tranche \(k,\) and \(S_k\) is the size of tranche \(k.\)</p>
+
+<h2>Worked example</h2>
+<p>A car lender sells 200 million of loans to an SPE, which issues three classes:</p>
+<ul>
+<li>Senior: 165 million</li>
+<li>Mezzanine: 25 million</li>
+<li>Equity (first loss): 10 million</li>
+</ul>
+<p>Borrowers pay 8.0% on average. Servicing and other fees take 1.0%, which leaves 7.0%.</p>
+<p><strong>Case 1: losses of 6 million.</strong> Equity loses 6 million. The other classes lose nothing.</p>
+<p><strong>Case 2: losses of 18 million.</strong> Equity loses all 10 million and mezzanine loses 8 million, or 32% of its value.</p>
+<p><strong>Case 3: losses of 45 million.</strong> Equity and mezzanine lose everything (35 million). Senior loses 10 million, or 6.1%.</p>
+<p>Pool losses must pass 35 million, or \(35/200 = 17.5\%,\) before senior holders lose anything. That cushion is why the senior class can earn a top rating even though car loans are risky.</p>
+<p><strong>Cost of funding.</strong> If senior pays 4.5% and mezzanine pays 7.0%, interest on 190 million is \(7.425 + 1.750 = 9.175\) million, an average of 4.83%. If the lender's own bonds would cost 6.5%, securitising saves money.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Saying the originator issues the securities. The SPE does.</li>
+<li>Thinking tranching removes risk. It moves risk between classes.</li>
+<li>Assuming the servicer bears loan losses. It only collects and passes on.</li>
+<li>Forgetting that legal separation must be a true sale to protect investors.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>The originator goes bankrupt. What happens to investors in its asset-backed securities?</summary>
+<p>Payments should continue, because the SPE owns the loans. A new servicer may be needed.</p>
+</details>
+<details>
+<summary>A structure has senior 80, mezzanine 12 and equity 8. Losses are 15. Who loses what?</summary>
+<p>Equity loses 8 and mezzanine loses 7. Senior loses nothing.</p>
+</details>
+<details>
+<summary>Give two reasons a bank would securitise loans.</summary>
+<p>To raise cash for new lending, and to reduce the capital it must hold.</p>
+</details>
+<details>
+<summary>Which party collects monthly payments from borrowers?</summary>
+<p>The servicer.</p>
+</details>
+<details>
+<summary>How can an ABS have a better rating than the company that made the loans?</summary>
+<p>It depends on a separate pool of assets and on protection from junior classes, not on the company's own credit.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Securitization">Securitization</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Mortgage-backed_security">Mortgage-backed security</a>. Wikipedia, CC BY-SA 4.0.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

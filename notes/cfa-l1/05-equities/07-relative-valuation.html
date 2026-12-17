@@ -1,0 +1,105 @@
+<article data-topic="Equities" data-level="1" data-module="7">
+<h1>EQ 07 · Multiples</h1>
+<p><em>2027 Level I, Equities, module 7 of 12: Relative Value Equity Valuation Approaches.</em></p>
+
+<h2>Overview</h2>
+<p>A multiple is a price tag divided by something the company produces. It is quick and widely used, and easy to misuse. This note covers the main multiples, where a "fair" multiple comes from, and how to choose companies to compare.</p>
+
+<h2>Key concepts</h2>
+<h3>Two ways to use multiples</h3>
+<dl>
+<dt>Method of comparables</dt><dd>Compare the company's multiple with similar companies, its industry or its own past. Rests on the idea that similar assets should have similar prices.</dd>
+<dt>Method of forecasted fundamentals</dt><dd>Work out the multiple the company <em>should</em> have, given its growth, risk and payout. This is the <strong>justified</strong> multiple.</dd>
+</dl>
+<h3>Price multiples</h3>
+<dl>
+<dt>P/E</dt><dd>Price to earnings. Most common. Fails when earnings are negative or distorted by one-off items.</dd>
+<dt>P/B</dt><dd>Price to book value. Useful for banks, insurers and companies with liquid assets. Weak where key assets are off the balance sheet.</dd>
+<dt>P/S</dt><dd>Price to sales. Sales are always positive and harder to manipulate, but it ignores costs.</dd>
+<dt>P/CF</dt><dd>Price to cash flow. Harder to manage than earnings. Definitions of cash flow vary.</dd>
+<dt>Dividend yield</dt><dd>Dividend over price. Relevant for stable payers.</dd>
+</dl>
+<h3>Enterprise value multiples</h3>
+<p><strong>EV/EBITDA</strong> compares the whole business with profit before interest, tax, depreciation and amortisation. Use it when companies have different debt or depreciation policies. Its weakness is that EBITDA ignores capital spending and working capital needs. <strong>EV/Sales</strong> works when EBITDA is negative.</p>
+<p>Match top and bottom: equity price with measures <em>after</em> interest, enterprise value with measures <em>before</em> interest.</p>
+<h3>Timing</h3>
+<dl>
+<dt>Trailing</dt><dd>Last four quarters. Factual but may be out of date.</dd>
+<dt>Current</dt><dd>This financial year, part reported and part forecast.</dd>
+<dt>Forward</dt><dd>Next year's expected figure. Fits valuation better but relies on forecasts.</dd>
+</dl>
+<p>For cyclical companies, use <strong>normalised</strong> earnings, an average across the cycle. At the bottom of a cycle, P/E can look very high because earnings are temporarily low.</p>
+<h3>Choosing peers</h3>
+<p>Start from an industry classification, then check what drives returns: similar products, growth, margins, size, debt and risk. A company with several businesses may need separate peers for each part.</p>
+
+<h2>Formulas</h2>
+<h3>Justified forward P/E</h3>
+\[ \frac{P_0}{E_1} = \frac{p}{r - g} \]
+<p>Where \(E_1\) is next year's earnings per share, \(p\) is the payout ratio, \(r\) is the required return on equity, and \(g\) is constant growth. It comes from dividing the Gordon model by \(E_1.\)</p>
+<h3>Justified P/B</h3>
+\[ \frac{P_0}{B_0} = \frac{\text{ROE} - g}{r - g} \]
+<p>Where \(B_0\) is book value per share and \(\text{ROE}\) is return on equity. If \(\text{ROE} = r,\) the ratio is 1.</p>
+<h3>Enterprise value multiple</h3>
+\[ \frac{\text{EV}}{\text{EBITDA}} = \frac{\text{MC} + D - \text{Cash}}{\text{EBITDA}} \]
+<p>Where \(\text{MC}\) is market value of equity and \(D\) is debt.</p>
+<h3>Value from peers</h3>
+\[ V_0 = M_{\text{peer}} \times X \]
+<p>Where \(M_{\text{peer}}\) is the peer group's average or median multiple and \(X\) is the company's own figure per share.</p>
+
+<h2>Worked example</h2>
+<p>A company is expected to earn 3.00 a share next year, pay out 40%, and grow 6% a year. Investors require 10%. The share price is 33.</p>
+<ol>
+<li>Justified P/E: \(0.40/(0.10 - 0.06) = 10.0.\)</li>
+<li>Value: \(10.0 \times 3.00 = 30.00.\)</li>
+<li>Actual forward P/E: \(33/3.00 = 11.0.\) By fundamentals, the share looks about 10% too dear.</li>
+</ol>
+<p>Four peers trade at forward P/Es of 11, 13, 14 and 30.</p>
+<ol>
+<li>Mean: 17.0. Median: 13.5.</li>
+<li>The peer at 30 is recovering from a loss, so its earnings are unusually low. Use the median, or leave it out.</li>
+<li>Value from peers: \(13.5 \times 3.00 = 40.50.\)</li>
+</ol>
+<p>The two methods disagree: 30.00 against 40.50. Either the peers grow faster or carry less risk, or the market is paying a high price for the whole group. The analyst must find out which before recommending anything.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Calling a low P/E cheap without asking about growth and risk.</li>
+<li>Comparing EV with net income, or share price with EBITDA.</li>
+<li>Using the mean when one outlier distorts it.</li>
+<li>Mixing trailing multiples for one company with forward multiples for another.</li>
+<li>Trusting P/E at the peak or trough of a cycle.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Two companies are alike except that one has much more debt. Which is the better multiple for comparing them, P/E or EV/EBITDA?</summary>
+<p>EV/EBITDA, because it does not depend on how the business is funded.</p>
+</details>
+<details>
+<summary>Return on equity is 14%, growth is 4% and the required return is 9%. What is the justified P/B?</summary>
+<p>\((14 - 4)/(9 - 4) = 2.0.\)</p>
+</details>
+<details>
+<summary>A company has negative earnings and negative EBITDA. Which multiple can still be used?</summary>
+<p>A sales multiple, such as EV/Sales or P/S.</p>
+</details>
+<details>
+<summary>The required return rises and nothing else changes. What happens to the justified P/E?</summary>
+<p>It falls.</p>
+</details>
+<details>
+<summary>A steel company's P/E is 45 in a recession. Is it overpriced?</summary>
+<p>Not necessarily. Earnings are probably far below normal. Use an average over the cycle.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00067, m00044 (P/E, P/B, EV multiples, comparables). CC BY-NC-SA 4.0.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

@@ -1,0 +1,108 @@
+<article data-topic="Derivatives and Risk Management" data-level="1" data-module="8">
+<h1>DR 08 · Option value</h1>
+<p><em>2027 Level I, Derivatives and Risk Management, module 8 of 10: Pricing and Valuation of Options.</em></p>
+
+<h2>Overview</h2>
+<p>Before expiry, an option is worth more than you would get by exercising it. The extra pays for what might still happen. This note splits option value into its parts and lists what moves it.</p>
+
+<h2>Key concepts</h2>
+<h3>Moneyness</h3>
+<dl>
+<dt>In the money</dt><dd>Exercise would pay. A call with \(S &gt; X,\) or a put with \(S &lt; X.\)</dd>
+<dt>At the money</dt><dd>\(S = X.\)</dd>
+<dt>Out of the money</dt><dd>Exercise would not pay.</dd>
+</dl>
+<h3>Exercise value and time value</h3>
+<p><strong>Exercise (intrinsic) value</strong> is what the option would pay if exercised now. For a European option, use the <em>present value</em> of the strike, because it can only be exercised later. <strong>Time value</strong> is the rest of the price. It shrinks to zero at expiry, and is largest when the option is near the money.</p>
+<h3>Arbitrage and replication</h3>
+<p>A forward can be copied with a fixed amount of borrowing and the asset. The trade never needs adjusting. An option can also be copied, but the amounts must change as the price moves:</p>
+<ul>
+<li>Call: own <em>part</em> of the asset, funded by borrowing. Own more as the price rises.</li>
+<li>Put: short <em>part</em> of the asset and lend. The short grows as the price falls.</li>
+</ul>
+<p>A forward is worth zero at the start and can end negative. An option always costs a premium, because it can never be worth less than zero.</p>
+<h3>What drives value</h3>
+<dl>
+<dt>Price of the underlying rises</dt><dd>Call up, put down.</dd>
+<dt>Higher strike</dt><dd>Call down, put up.</dd>
+<dt>Longer time to expiry</dt><dd>Call up. Put usually up, though a deep in-the-money European put can fall.</dd>
+<dt>Higher risk-free rate</dt><dd>Call up, put down.</dd>
+<dt>Higher volatility</dt><dd>Both up. Bigger moves help the holder, whose loss is limited.</dd>
+<dt>Income on the underlying (dividends)</dt><dd>Call down, put up.</dd>
+<dt>Cost of holding the underlying</dt><dd>Call up, put down.</dd>
+</dl>
+
+<h2>Formulas</h2>
+<h3>Exercise value, European options</h3>
+\[ \text{Call}:\; \max(0,\; S_t - X(1 + r)^{-(T - t)}) \]
+\[ \text{Put}:\; \max(0,\; X(1 + r)^{-(T - t)} - S_t) \]
+<p>Where \(S_t\) is the current price, \(X\) is the strike, \(r\) is the risk-free rate, and \(T - t\) is the time left.</p>
+<h3>Time value</h3>
+\[ \begin{aligned} \text{Time value} &amp;= \text{Option price} \\ &amp;\quad - \text{Exercise value} \end{aligned} \]
+<p>Where both are on the same date.</p>
+<h3>Lower and upper limits</h3>
+\[ \max(0,\; S_t - X(1 + r)^{-(T - t)}) \le c_t \le S_t \]
+\[ \max(0,\; X(1 + r)^{-(T - t)} - S_t) \le p_t \]
+\[ p_t \le X(1 + r)^{-(T - t)} \]
+<p>Where \(c_t\) and \(p_t\) are European call and put prices, for an asset with no income.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> some texts define exercise value with the plain strike, \(S - X.\) This note uses the present value of the strike, which suits European options. Check the curriculum's definition.</p></blockquote>
+
+<h2>Worked example</h2>
+<p>A share trades at 62 and pays no dividend. A six-month European call with a strike of 60 costs 5.10, and the put with the same terms costs 1.65. The risk-free rate is 5%.</p>
+<ol>
+<li>Present value of the strike: \(60/1.05^{0.5} = 58.55.\)</li>
+<li>Call exercise value: \(62 - 58.55 = 3.45.\) Time value: \(5.10 - 3.45 = 1.65.\)</li>
+<li>Put exercise value: zero, because \(58.55 &lt; 62.\) Time value: all of 1.65.</li>
+</ol>
+<p><strong>Is there an arbitrage?</strong> Suppose the call traded at only 3.00, below its lower limit of 3.45.</p>
+<ol>
+<li>Buy the call for 3.00, sell the share short for 62 and lend 59.00.</li>
+<li>In six months you have \(59.00 \times 1.05^{0.5} = 60.46.\)</li>
+<li>If the share is above 60, exercise: pay 60, return the share, and keep 0.46.</li>
+<li>If it is below 60, say 55, buy it in the market: you keep \(60.46 - 55 = 5.46.\)</li>
+</ol>
+<p>You win either way, so the price could not last.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Saying higher volatility hurts options because risk is bad. Holders like it.</li>
+<li>Thinking an out-of-the-money option is worthless. It still has time value.</li>
+<li>Assuming a higher risk-free rate helps puts. It lowers the present value of the strike they receive.</li>
+<li>Letting option value fall below zero.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A European put has a strike of 45, the share is at 40, the rate is 4% and one year remains. What is its exercise value?</summary>
+<p>\(45/1.04 - 40 = 3.27.\)</p>
+</details>
+<details>
+<summary>A company announces a large special dividend before the option expires. Which option gains, the call or the put?</summary>
+<p>The put. The share price will drop by about the dividend.</p>
+</details>
+<details>
+<summary>Two calls are identical except for strikes of 50 and 55. Which costs more?</summary>
+<p>The one with the strike of 50.</p>
+</details>
+<details>
+<summary>What happens to time value as expiry gets closer, all else equal?</summary>
+<p>It falls, reaching zero at expiry.</p>
+</details>
+<details>
+<summary>Volatility doubles and nothing else changes. What happens to call and put prices?</summary>
+<p>Both rise.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Put%E2%80%93call_parity">Put-call parity</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00129 (options). CC BY-NC-SA 4.0.</li>
+<li>Not confirmed in a source above: option bounds and the direction table for value drivers. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

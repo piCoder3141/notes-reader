@@ -1,0 +1,110 @@
+<article data-topic="Equities" data-level="1" data-module="8">
+<h1>EQ 08 · Forecasts to value</h1>
+<p><em>2027 Level I, Equities, module 8 of 12: Financial Statement Forecasting in Equity Valuation.</em></p>
+
+<h2>Overview</h2>
+<p>A forecast model is a chain: revenue drives costs, costs and investment drive cash flow, and cash flow drives value. This note walks along the chain and shows how to fit the model to the company.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> part of this note was not matched to a published source: model selection by company type and scenario weighting practice.</p></blockquote>
+
+<h2>Key concepts</h2>
+<h3>Why build one</h3>
+<ul>
+<li>It makes your assumptions visible, so others can challenge them.</li>
+<li>It shows which inputs matter most.</li>
+<li>It keeps the three statements consistent.</li>
+<li>It can be updated when results arrive.</li>
+</ul>
+<h3>Building it</h3>
+<ol>
+<li>Understand the business and its past ratios.</li>
+<li>Choose the main drivers: volumes, prices, stores, users.</li>
+<li>Forecast revenue, then costs and margins.</li>
+<li>Forecast investment in fixed assets and working capital.</li>
+<li>Add funding, interest and tax.</li>
+<li>Calculate free cash flow.</li>
+<li>Discount, add a terminal value, and subtract debt.</li>
+<li>Test with sensitivities and scenarios.</li>
+</ol>
+<p>A <strong>disaggregated</strong> model forecasts parts separately, such as each region or product. Split only where the parts behave differently. More detail does not always mean more accuracy.</p>
+<h3>Fitting the model to the company</h3>
+<dl>
+<dt>Stable, dividend-paying</dt><dd>Dividend discount model.</dd>
+<dt>Mature with steady investment</dt><dd>One- or two-stage free cash flow.</dd>
+<dt>Fast-growing</dt><dd>Multistage model with margins that move to a mature level.</dd>
+<dt>Cyclical</dt><dd>Use mid-cycle margins and a horizon that covers a whole cycle.</dd>
+<dt>Banks and insurers</dt><dd>Dividends or residual income. Debt is part of operations, so free cash flow to the firm is not meaningful.</dd>
+<dt>Early stage</dt><dd>Scenarios with probabilities, including failure.</dd>
+<dt>Several divisions</dt><dd>Value each and add them up.</dd>
+</dl>
+<h3>Reading the output</h3>
+<p>A model gives one number for one set of beliefs. Use it in three ways:</p>
+<dl>
+<dt>Compare</dt><dd>Set value against the price, allowing for uncertainty.</dd>
+<dt>Reverse</dt><dd>Ask what growth or margin the current price implies, and whether that is believable.</dd>
+<dt>Weigh</dt><dd>Give scenarios probabilities and look at both the average and the spread.</dd>
+</dl>
+
+<h2>Formulas</h2>
+<h3>Free cash flow to the firm from operating profit</h3>
+\[ \begin{aligned} \text{FCFF} &amp;= \text{EBIT}(1 - t) + \text{Dep} \\ &amp;\quad - \text{Capex} - \Delta \text{WC} \end{aligned} \]
+<p>Where \(\text{EBIT}\) is operating profit, \(t\) is the tax rate, \(\text{Dep}\) is depreciation and amortisation, \(\text{Capex}\) is capital spending, and \(\Delta \text{WC}\) is the increase in working capital.</p>
+<h3>Value per share</h3>
+\[ V_0 = \frac{\text{EV} - \text{Net debt}}{N} \]
+<p>Where \(\text{EV}\) is the present value, at the WACC, of all forecast free cash flows plus the terminal value, and \(N\) is diluted shares.</p>
+<h3>Scenario value</h3>
+\[ V = \sum_{i} p_i V_i \]
+<p>Where \(p_i\) and \(V_i\) are the probability and value of scenario \(i.\)</p>
+
+<h2>Worked example</h2>
+<p>A company has revenue of 1,000 million. You expect growth of 8%, then 6%, then 3% a year forever. The operating margin is 18%, tax is 25%, depreciation is 4% of sales, capital spending is 6% of sales, and working capital takes 10% of each sales increase. WACC is 9%, net debt is 500 million, and there are 100 million shares.</p>
+<ol>
+<li>Year 1 revenue is 1,080. After-tax operating profit is \(1{,}080 \times 0.18 \times 0.75 = 145.8.\)</li>
+<li>Year 1 FCFF: \(145.8 + 43.2 - 64.8 - 8.0 = 116.2.\)</li>
+<li>Year 2 FCFF, by the same steps: 125.2. Year 3: 132.2.</li>
+<li>Terminal value at year 2: \(132.2/(0.09 - 0.03) = 2{,}203.\)</li>
+<li>Enterprise value: 2,066. Equity per share: \((2{,}066 - 500)/100 = 15.66.\)</li>
+</ol>
+<p><strong>Scenarios.</strong> With a 14% margin the value is 10.11; with 20% it is 18.43. If the chances of 14%, 18% and 20% are 25%, 50% and 25%, the weighted value is 14.97. A four-point fall in margin removes about 35% of the value, so the margin deserves more research than anything else in the model.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Growing sales without adding the capital spending and working capital to support them.</li>
+<li>Letting depreciation exceed capital spending forever in a growing company.</li>
+<li>Using free cash flow to the firm for a bank.</li>
+<li>Reporting value to the cent and not showing a range.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Why should capital spending be higher than depreciation in the terminal year of a growing company?</summary>
+<p>Assets must grow with sales. Depreciation only covers replacing what wears out, at old prices.</p>
+</details>
+<details>
+<summary>EBIT is 400, tax 25%, depreciation 90, capital spending 140 and working capital rises by 20. What is FCFF?</summary>
+<p>\(300 + 90 - 140 - 20 = 230.\)</p>
+</details>
+<details>
+<summary>A price of 60 implies 12% growth for ten years. The industry grows 4%. What does this reverse test suggest?</summary>
+<p>The price already assumes great success. The analyst needs strong evidence, or the share is overpriced.</p>
+</details>
+<details>
+<summary>Which model suits an insurance company?</summary>
+<p>Dividend discount or residual income, because debt-like liabilities are part of its operations.</p>
+</details>
+<details>
+<summary>A drug company's value is 100 if a trial succeeds (30% chance) and 10 if it fails. What is the weighted value, and why might it mislead?</summary>
+<p>\(0.3 \times 100 + 0.7 \times 10 = 37.\) The share will never be worth 37 after the result. It will be near 100 or near 10.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00069, m00113 to m00118 (DCF, forecasting). CC BY-NC-SA 4.0.</li>
+<li>Not confirmed in a source above: model selection by company type and scenario weighting practice. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

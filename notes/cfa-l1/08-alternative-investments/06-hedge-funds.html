@@ -1,0 +1,105 @@
+<article data-topic="Alternative Investments" data-level="1" data-module="6">
+<h1>AL 06 · Hedge funds</h1>
+<p><em>2027 Level I, Alternative Investments, module 6 of 7: Hedge Funds.</em></p>
+
+<h2>Overview</h2>
+<p>A hedge fund is defined less by what it buys than by what it is allowed to do: borrow, sell short, use derivatives and limit withdrawals. This note covers the strategies, the structures, and how to judge their results.</p>
+<blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> part of this note was not matched to a published source: strategy grouping into four families and fund vehicle types.</p></blockquote>
+
+<h2>Key concepts</h2>
+<h3>What sets them apart</h3>
+<ul>
+<li>Lightly regulated and open mainly to qualified investors</li>
+<li>Freedom to use leverage, short selling and derivatives</li>
+<li>Aim for absolute return, not just to beat an index</li>
+<li>Performance fees</li>
+<li>Limits on withdrawals: <strong>lockup</strong> periods, <strong>notice</strong> periods and <strong>gates</strong></li>
+</ul>
+<p>Compared with private equity funds, they hold more liquid assets and have no fixed end date.</p>
+<h3>Strategies</h3>
+<dl>
+<dt>Equity</dt><dd><strong>Long/short</strong> holds shares both ways, usually with a net long position. <strong>Market neutral</strong> aims for no market exposure. <strong>Short-biased</strong> leans towards falling prices.</dd>
+<dt>Event-driven</dt><dd><strong>Merger arbitrage</strong> buys a takeover target and shorts the buyer. It earns a small spread, with a large loss if the deal fails. <strong>Distressed</strong> buys debt of troubled companies. <strong>Activist</strong> buys stakes to push for change.</dd>
+<dt>Relative value</dt><dd>Trades price gaps between related securities: convertible bonds and shares, or two similar bonds. Gaps are small, so leverage is high.</dd>
+<dt>Opportunistic</dt><dd><strong>Global macro</strong> takes views on economies, rates and currencies. <strong>Managed futures</strong> follow trends in futures markets.</dd>
+</dl>
+<h3>Ways in</h3>
+<dl>
+<dt>Commingled fund</dt><dd>Investors pool money on the same terms.</dd>
+<dt>Master-feeder</dt><dd>An onshore and an offshore fund feed one master fund, which suits investors with different tax positions.</dd>
+<dt>Separately managed account</dt><dd>One investor's own portfolio. Custom terms and clear holdings, but large minimums, and the manager may care less.</dd>
+<dt>Fund of funds</dt><dd>Holds many hedge funds. Gives diversification, access and due diligence, at the cost of a <strong>second layer of fees</strong>.</dd>
+</dl>
+<h3>Risk and return</h3>
+<p>Returns combine market exposure (<strong>beta</strong>), exposure to other systematic factors, and skill (<strong>alpha</strong>). Much of what is sold as alpha turns out to be beta. Measured returns have been less volatile than shares. But published figures suffer from survivorship, selection and backfill bias, and normal statistics miss the rare large losses.</p>
+<p>Diversification helps most in ordinary times. In a crisis, correlations tend to rise.</p>
+
+<h2>Formulas</h2>
+<h3>Exposure of a long/short fund</h3>
+\[ \text{Gross} = \frac{\text{Long} + \text{Short}}{\text{Capital}} \]
+\[ \text{Net} = \frac{\text{Long} - \text{Short}}{\text{Capital}} \]
+<p>Where \(\text{Long}\) and \(\text{Short}\) are the values of positions, both taken as positive, and \(\text{Capital}\) is investors' money.</p>
+<h3>Expected return of a merger trade</h3>
+\[ E(R) = p \times G - (1 - p) \times L \]
+<p>Where \(p\) is the chance that the deal completes, \(G\) is the gain if it does, and \(L\) is the loss if it fails.</p>
+<h3>Fund of funds net return</h3>
+\[ r_{\text{net}} = r - f_m - f_p \times \max(0,\; r - f_m) \]
+<p>Where \(r\) is the return received from the underlying funds, after their own fees, \(f_m\) is the management fee and \(f_p\) is the performance fee of the fund of funds. Here the performance fee is taken after the management fee.</p>
+
+<h2>Worked example</h2>
+<p><strong>Long/short.</strong> A fund has 100 million of capital, 130 million of long positions and 70 million of shorts.</p>
+<ol>
+<li>Gross exposure: \((130 + 70)/100 = 200\%.\) Net: \((130 - 70)/100 = 60\%.\)</li>
+<li>The market falls 5%. The longs fall only 4% and the shorts fall 9%.</li>
+<li>Result: \(-130 \times 0.04 + 70 \times 0.09 = +1.1\) million, or 1.1%.</li>
+</ol>
+<p>The fund made money in a falling market. A simple portfolio with 60% exposure would have lost 3%, so about 4 points came from choosing shares.</p>
+<p><strong>Merger arbitrage.</strong> A target trades at 38.20 after a cash offer of 40.00. If the deal fails, the price should drop to 31.00. The fund thinks there is a 90% chance of completion.</p>
+<ol>
+<li>Gain if it completes: \(40.00 - 38.20 = 1.80.\) Loss if not: \(38.20 - 31.00 = 7.20.\)</li>
+<li>Expected gain: \(0.9 \times 1.80 - 0.1 \times 7.20 = 0.90\) a share, or 2.4%.</li>
+<li>The trade breaks even at a probability of \(7.20/(7.20 + 1.80) = 80\%.\)</li>
+</ol>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Thinking all hedge funds hedge. Some take large directional risks.</li>
+<li>Treating steady small gains as low risk. Merger arbitrage looks smooth until a deal fails.</li>
+<li>Forgetting the second layer of fees in a fund of funds.</li>
+<li>Comparing a hedge fund index with a share index without allowing for biases.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A fund is long 150 and short 110 on capital of 100. What are gross and net exposure?</summary>
+<p>Gross \(260/100 = 260\%.\) Net \(40/100 = 40\%.\)</p>
+</details>
+<details>
+<summary>Which strategy buys the target and shorts the acquirer in a share-for-share takeover?</summary>
+<p>Merger arbitrage, which is an event-driven strategy.</p>
+</details>
+<details>
+<summary>The underlying funds return 10%. A fund of funds charges 1% plus 10% of gains after that fee. What does the investor earn?</summary>
+<p>\(10 - 1 - 0.10 \times 9 = 8.1\%.\)</p>
+</details>
+<details>
+<summary>Why does relative value trading often use high leverage?</summary>
+<p>The price gaps are small, so borrowing is needed to reach an attractive return.</p>
+</details>
+<details>
+<summary>What is the main benefit of a separately managed account over a commingled fund?</summary>
+<p>Control: custom terms, clear view of holdings, and no effect from other investors' withdrawals.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Hedge_fund">Hedge fund</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li>Not confirmed in a source above: strategy grouping into four families and fund vehicle types. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>
