@@ -1,0 +1,106 @@
+<article data-topic="Corporate Finance" data-level="1" data-module="6">
+<h1>CF 06 · Capital structure</h1>
+<p><em>2027 Level I, Corporate Finance, module 6 of 7: Capital Structure.</em></p>
+
+<h2>Overview</h2>
+<p>Companies fund themselves with debt and equity. Debt looks cheaper, so why not use more of it? This note shows how the costs combine, what theory says should happen, and what stops companies from borrowing without limit.</p>
+
+<h2>Key concepts</h2>
+<h3>Weighted average cost of capital</h3>
+<p>The <strong>WACC</strong> is the average return investors require, weighted by each source's share of market value. Use <em>market</em> values, or the company's <em>target</em> mix if it is known. Debt is taken after tax because interest usually reduces taxable profit.</p>
+<h3>What drives the mix</h3>
+<dl>
+<dt>Company factors</dt><dd>Stable sales, low fixed costs and assets that lenders can seize all support more debt.</dd>
+<dt>Life cycle</dt><dd>Start-ups rely on equity. Growing firms add some debt. Mature firms with steady cash flow can carry the most.</dd>
+<dt>Market conditions</dt><dd>Low rates and narrow credit spreads make debt more attractive.</dd>
+</dl>
+<h3>Modigliani and Miller, no taxes</h3>
+<p>With no taxes, no bankruptcy costs and perfect markets:</p>
+<dl>
+<dt>Proposition I</dt><dd>The value of the company does not depend on its capital structure. Slicing the cash flows differently does not change their total.</dd>
+<dt>Proposition II</dt><dd>The cost of equity rises as debt increases, just enough to cancel the benefit of cheaper debt. WACC stays the same.</dd>
+</dl>
+<h3>Adding taxes</h3>
+<p>Interest is tax-deductible, so debt creates a <strong>tax shield</strong>. Value rises with debt and WACC falls. Taken literally, the best structure would be all debt.</p>
+<h3>Adding the costs of distress</h3>
+<p>More debt raises the chance of financial distress. Direct costs are legal and administrative. Indirect costs are lost customers, staff and opportunities. The <strong>static trade-off theory</strong> balances the tax gain against these costs. The <strong>optimal capital structure</strong> is where WACC is lowest and company value is highest.</p>
+<h3>Two other ideas</h3>
+<dl>
+<dt>Pecking order</dt><dd>Managers prefer internal cash, then debt, then new equity, because issuing shares can signal that they think the price is high.</dd>
+<dt>Agency costs</dt><dd>Debt commits managers to regular payments and can curb waste, but too much creates conflict with lenders.</dd>
+</dl>
+<p>In practice companies set a <strong>target</strong> range, often tied to a credit rating, and drift around it.</p>
+
+<h2>Formulas</h2>
+<h3>WACC</h3>
+\[ WACC = w_d\,r_d(1 - t) + w_p\,r_p + w_e\,r_e \]
+<p>Where \(w_d,\) \(w_p\) and \(w_e\) are the weights of debt, preferred shares and equity, \(r_d,\) \(r_p\) and \(r_e\) are their costs, and \(t\) is the marginal tax rate.</p>
+<h3>Modigliani-Miller without taxes</h3>
+\[ V_L = V_U \]
+\[ r_e = r_0 + (r_0 - r_d)\frac{D}{E} \]
+<p>Where \(V_L\) and \(V_U\) are the values with and without debt, \(r_0\) is the cost of equity with no debt, and \(D/E\) is debt to equity at market value.</p>
+<h3>Modigliani-Miller with taxes</h3>
+\[ V_L = V_U + tD \]
+\[ r_e = r_0 + (r_0 - r_d)(1 - t)\frac{D}{E} \]
+<p>Where \(tD\) is the value of the tax shield on permanent debt.</p>
+<h3>Static trade-off</h3>
+\[ V_L = V_U + tD - PV(distress) \]
+<p>Where \(PV(distress)\) is the present value of expected distress costs.</p>
+
+<h2>Worked example</h2>
+<p>A company with no debt is worth 1,000, and its cost of equity is 10%. It borrows 400 at 6% and uses the money to buy back shares. The tax rate is 25%.</p>
+<p><strong>Without taxes</strong></p>
+<ol>
+<li>Value stays at 1,000, so equity is 600.</li>
+<li>Cost of equity: \(10 + (10 - 6) \times 400/600 = 12.67\%.\)</li>
+<li>WACC: \(0.4 \times 6 + 0.6 \times 12.67 = 10.0\%.\) Nothing has changed.</li>
+</ol>
+<p><strong>With taxes</strong></p>
+<ol>
+<li>Value: \(1{,}000 + 0.25 \times 400 = 1{,}100.\) Equity is \(1{,}100 - 400 = 700.\)</li>
+<li>Cost of equity: \(10 + (10 - 6)(0.75)(400/700) = 11.71\%.\)</li>
+<li>WACC: \(\frac{400}{1{,}100}(6)(0.75) + \frac{700}{1{,}100}(11.71) = 9.09\%.\)</li>
+</ol>
+<p>The tax shield adds 100 of value and cuts the WACC from 10% to 9.09%. Check: \(1{,}000 \times 0.10/0.0909 = 1{,}100.\)</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Using book values for the weights when market values are available.</li>
+<li>Taking tax relief on equity or preferred dividends. They are normally not deductible.</li>
+<li>Saying debt lowers the cost of equity. It raises it.</li>
+<li>Using the coupon rate as the cost of debt. Use the current yield on new borrowing.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A firm is funded 30% by debt at 5% before tax and 70% by equity at 11%. The tax rate is 20%. What is the WACC?</summary>
+<p>\(0.3 \times 5 \times 0.8 + 0.7 \times 11 = 8.9\%.\)</p>
+</details>
+<details>
+<summary>Under MM without taxes, debt rises from 20% to 50% of capital. What happens to WACC?</summary>
+<p>Nothing. The cost of equity rises by just enough to offset the cheaper debt.</p>
+</details>
+<details>
+<summary>Why do software start-ups usually have little debt?</summary>
+<p>Their cash flows are uncertain, they have few assets to pledge, and a tax shield is worth little before they make a profit.</p>
+</details>
+<details>
+<summary>At the optimal capital structure, what is true of WACC and company value?</summary>
+<p>WACC is at its lowest and value is at its highest.</p>
+</details>
+<details>
+<summary>According to pecking order theory, why might a share issue lower the price?</summary>
+<p>Investors may infer that managers, who know more, think the shares are overpriced.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00106 to m00110 (capital structure, WACC, MM, trade-off theory). CC BY-NC-SA 4.0.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

@@ -125,6 +125,41 @@
    "path": "cfa-l1/02-economics/08-exchange-rate-calculations.html",
    "sha": "64ca510eb79755eae1dd7cba95506cac987d55e8",
    "size": 6688
+  },
+  {
+   "path": "cfa-l1/03-corporate-finance/01-organizational-forms.html",
+   "sha": "679d606b4de2a8afef43b69a5544bdd477203e72",
+   "size": 7042
+  },
+  {
+   "path": "cfa-l1/03-corporate-finance/02-investors-and-stakeholders.html",
+   "sha": "6c9e43db13d34d534e7d5e83fce68fa86589ce83",
+   "size": 6710
+  },
+  {
+   "path": "cfa-l1/03-corporate-finance/03-corporate-governance.html",
+   "sha": "b18663deb8c253481f5a57fd9ad6d1d6b8336c92",
+   "size": 7176
+  },
+  {
+   "path": "cfa-l1/03-corporate-finance/04-working-capital-and-liquidity.html",
+   "sha": "310aa8166d7290d87afd8ec64293cde83c76cb7f",
+   "size": 6970
+  },
+  {
+   "path": "cfa-l1/03-corporate-finance/05-capital-allocation.html",
+   "sha": "7485d041058bbfdbf33cf6e6fa9fb3e49b317e6d",
+   "size": 7464
+  },
+  {
+   "path": "cfa-l1/03-corporate-finance/06-capital-structure.html",
+   "sha": "34b2d147560dff76a721cf36bc4cbc90433eeba8",
+   "size": 6549
+  },
+  {
+   "path": "cfa-l1/03-corporate-finance/07-business-models.html",
+   "sha": "4864d0c245c2084e7eb6050c4b910a6cc0529b8c",
+   "size": 7252
   }
  ]
 }

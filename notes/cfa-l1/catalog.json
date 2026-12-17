@@ -207,6 +207,69 @@
    "words": 736,
    "verify_flags": 1,
    "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Corporate Finance",
+   "module": 1,
+   "title": "CF 01 · Corporate forms",
+   "path": "cfa-l1/03-corporate-finance/01-organizational-forms.html",
+   "words": 766,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Corporate Finance",
+   "module": 2,
+   "title": "CF 02 · Stakeholders",
+   "path": "cfa-l1/03-corporate-finance/02-investors-and-stakeholders.html",
+   "words": 745,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Corporate Finance",
+   "module": 3,
+   "title": "CF 03 · Corporate governance",
+   "path": "cfa-l1/03-corporate-finance/03-corporate-governance.html",
+   "words": 761,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Corporate Finance",
+   "module": 4,
+   "title": "CF 04 · Working capital",
+   "path": "cfa-l1/03-corporate-finance/04-working-capital-and-liquidity.html",
+   "words": 730,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Corporate Finance",
+   "module": 5,
+   "title": "CF 05 · Capital allocation",
+   "path": "cfa-l1/03-corporate-finance/05-capital-allocation.html",
+   "words": 855,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Corporate Finance",
+   "module": 6,
+   "title": "CF 06 · Capital structure",
+   "path": "cfa-l1/03-corporate-finance/06-capital-structure.html",
+   "words": 728,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Corporate Finance",
+   "module": 7,
+   "title": "CF 07 · Business models",
+   "path": "cfa-l1/03-corporate-finance/07-business-models.html",
+   "words": 801,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
   }
  ]
 }
