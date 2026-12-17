@@ -657,6 +657,96 @@
    "words": 802,
    "verify_flags": 1,
    "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Derivatives and Risk Management",
+   "module": 1,
+   "title": "DR 01 · Derivative markets",
+   "path": "cfa-l1/07-derivatives/01-derivative-markets.html",
+   "words": 685,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Derivatives and Risk Management",
+   "module": 2,
+   "title": "DR 02 · Instruments, payoffs",
+   "path": "cfa-l1/07-derivatives/02-forwards-swaps-options.html",
+   "words": 757,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Derivatives and Risk Management",
+   "module": 3,
+   "title": "DR 03 · Uses and risks",
+   "path": "cfa-l1/07-derivatives/03-uses-of-derivatives.html",
+   "words": 728,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Derivatives and Risk Management",
+   "module": 4,
+   "title": "DR 04 · Cost of carry",
+   "path": "cfa-l1/07-derivatives/04-arbitrage-and-cost-of-carry.html",
+   "words": 751,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Derivatives and Risk Management",
+   "module": 5,
+   "title": "DR 05 · Forward valuation",
+   "path": "cfa-l1/07-derivatives/05-forward-contracts.html",
+   "words": 715,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Derivatives and Risk Management",
+   "module": 6,
+   "title": "DR 06 · Futures pricing",
+   "path": "cfa-l1/07-derivatives/06-futures-contracts.html",
+   "words": 688,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Derivatives and Risk Management",
+   "module": 7,
+   "title": "DR 07 · Swap valuation",
+   "path": "cfa-l1/07-derivatives/07-swaps.html",
+   "words": 725,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Derivatives and Risk Management",
+   "module": 8,
+   "title": "DR 08 · Option value",
+   "path": "cfa-l1/07-derivatives/08-option-value.html",
+   "words": 703,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Derivatives and Risk Management",
+   "module": 9,
+   "title": "DR 09 · Put-call parity",
+   "path": "cfa-l1/07-derivatives/09-put-call-parity.html",
+   "words": 745,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Derivatives and Risk Management",
+   "module": 10,
+   "title": "DR 10 · Binomial model",
+   "path": "cfa-l1/07-derivatives/10-binomial-model.html",
+   "words": 719,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
   }
  ]
 }

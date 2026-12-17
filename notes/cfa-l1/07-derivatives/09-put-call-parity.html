@@ -1,0 +1,109 @@
+<article data-topic="Derivatives and Risk Management" data-level="1" data-module="9">
+<h1>DR 09 · Put-call parity</h1>
+<p><em>2027 Level I, Derivatives and Risk Management, module 9 of 10: Option Replication Using Put–Call Parity.</em></p>
+
+<h2>Overview</h2>
+<p>Own a share and a put, or own cash and a call. At expiry the two are worth exactly the same. That one fact links the prices of calls, puts, shares and bonds, and lets you build any one from the others.</p>
+
+<h2>Key concepts</h2>
+<h3>Two portfolios</h3>
+<dl>
+<dt>Protective put</dt><dd>Share + put with strike \(X.\)</dd>
+<dt>Fiduciary call</dt><dd>Call with strike \(X\) + cash worth \(X\) at expiry.</dd>
+</dl>
+<p>At expiry:</p>
+<ul>
+<li>If the share is above \(X\): both are worth the share price.</li>
+<li>If it is below \(X\): both are worth \(X.\)</li>
+</ul>
+<p>Equal payoffs mean equal prices today. This is <strong>put-call parity</strong>. It holds for <em>European</em> options with the same strike, expiry and underlying.</p>
+<h3>Building pieces from the rest</h3>
+<p>Move terms across the equation. A plus sign means buy, and a minus sign means sell or borrow.</p>
+<dl>
+<dt>Synthetic call</dt><dd>Buy the share, buy the put, borrow the present value of \(X.\)</dd>
+<dt>Synthetic put</dt><dd>Buy the call, lend the present value of \(X,\) short the share.</dd>
+<dt>Synthetic share</dt><dd>Buy the call, sell the put, lend the present value of \(X.\)</dd>
+<dt>Covered call</dt><dd>Share − call = lending − put. So writing a covered call carries the same risk as lending money and writing a put.</dd>
+</dl>
+<h3>Put-call forward parity</h3>
+<p>Replace the share with a forward and a risk-free bond. Since the share equals the present value of its forward price, the same link holds with forwards. This is useful when the forward is easier to trade than the asset.</p>
+<h3>A view of company value</h3>
+<p>Shareholders hold a call on the company's assets, with a strike equal to the debt due. Lenders hold risk-free debt and have <em>written a put</em> to shareholders. The value of that put is the credit risk. If the put becomes more valuable (higher asset risk, lower asset value), the credit spread widens.</p>
+
+<h2>Formulas</h2>
+<h3>Put-call parity</h3>
+\[ S_0 + p_0 = c_0 + \frac{X}{(1 + r)^T} \]
+<p>Where \(S_0\) is the share price, \(p_0\) and \(c_0\) are European put and call prices, \(X\) is the strike, \(r\) is the risk-free rate, and \(T\) is time to expiry.</p>
+<h3>With income on the underlying</h3>
+\[ S_0 - \text{PV}_0(D) + p_0 = c_0 + \frac{X}{(1 + r)^T} \]
+<p>Where \(\text{PV}_0(D)\) is the present value of dividends before expiry.</p>
+<h3>Put-call forward parity</h3>
+\[ \frac{F_0(T)}{(1 + r)^T} + p_0 = c_0 + \frac{X}{(1 + r)^T} \]
+\[ c_0 - p_0 = \frac{F_0(T) - X}{(1 + r)^T} \]
+<p>Where \(F_0(T)\) is the forward price for the same date.</p>
+<h3>Company value</h3>
+\[ V_0 = c_0 + \text{PV}(D) - p_0 \]
+<p>Where \(V_0\) is the value of the company's assets, \(c_0\) is the value of equity, \(\text{PV}(D)\) is the present value of risk-free debt with face value \(D\) (here debt, not dividends), and \(p_0\) is the put written by lenders.</p>
+
+<h2>Worked example</h2>
+<p>A share trades at 100. A six-month call with a strike of 105 costs 4.80, and the risk-free rate is 4%.</p>
+<ol>
+<li>Present value of the strike: \(105/1.04^{0.5} = 102.96.\)</li>
+<li>Fair put price: \(4.80 + 102.96 - 100 = 7.76.\)</li>
+</ol>
+<p>The put actually trades at 8.50. It is too dear, so sell it and buy a synthetic one.</p>
+<ol>
+<li>Sell the put: +8.50.</li>
+<li>Buy the call: −4.80. Short the share: +100. Lend 102.96.</li>
+<li>Net cash today: \(8.50 - 4.80 + 100 - 102.96 = 0.74.\)</li>
+</ol>
+<p><strong>At expiry</strong>, the loan returns 105.</p>
+<ul>
+<li>Share at 120: the call pays 15, the put expires, and you buy the share back for 120. Total: \(105 + 15 - 120 = 0.\)</li>
+<li>Share at 90: the call expires, you pay 15 on the put, and buy the share for 90. Total: \(105 - 15 - 90 = 0.\)</li>
+</ul>
+<p>You keep 0.74 today and owe nothing later.</p>
+<p><strong>With forwards.</strong> The six-month forward price is \(100 \times 1.04^{0.5} = 101.98.\) Then \((101.98 - 105)/1.04^{0.5} = -2.96,\) which equals \(4.80 - 7.76.\)</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Using parity with American options. Early exercise breaks the equality.</li>
+<li>Forgetting to discount the strike.</li>
+<li>Mixing options with different strikes or expiry dates.</li>
+<li>Getting a sign wrong when building a synthetic position. Write the equation first, then move terms.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A share is at 40, a one-year put with strike 42 costs 4.10 and the rate is 5%. What should the call cost?</summary>
+<p>\(40 + 4.10 - 42/1.05 = 4.10.\)</p>
+</details>
+<details>
+<summary>How can you create a risk-free loan from a share and two options?</summary>
+<p>Buy the share, buy the put and sell the call, all with the same strike and expiry. The total is worth the strike at expiry.</p>
+</details>
+<details>
+<summary>The call and put with strike 60 have the same price. What does that say about the forward price?</summary>
+<p>It equals 60.</p>
+</details>
+<details>
+<summary>Which side of a company's value has sold a put option?</summary>
+<p>The lenders. They bear the loss if assets end up worth less than the debt.</p>
+</details>
+<details>
+<summary>A share pays a dividend before expiry. How does parity change?</summary>
+<p>Subtract the present value of the dividend from the share price.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Put%E2%80%93call_parity">Put-call parity</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/lballabio/QuantLib">QuantLib</a>. Used to recompute results. BSD-style licence.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

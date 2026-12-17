@@ -1,0 +1,98 @@
+<article data-topic="Derivatives and Risk Management" data-level="1" data-module="6">
+<h1>DR 06 · Futures pricing</h1>
+<p><em>2027 Level I, Derivatives and Risk Management, module 6 of 10: Pricing and Valuation of Futures Contracts.</em></p>
+
+<h2>Overview</h2>
+<p>Futures and forwards promise the same trade on the same date. The difference is <em>when</em> the money moves. With futures, gains and losses are settled every day. That small change affects value, and sometimes price.</p>
+
+<h2>Key concepts</h2>
+<h3>Price</h3>
+<p>At the start, the futures price comes from the same cost of carry as a forward. If interest rates were constant, futures and forward prices would be equal.</p>
+<h3>Value</h3>
+<p>A forward's value builds up over its life. A futures contract's value returns to <strong>zero</strong> each day, after the day's gain or loss is paid into the margin account. The futures <em>price</em> changes daily; the forward price is fixed.</p>
+<h3>Why prices can differ</h3>
+<p>Daily gains can be reinvested, and daily losses must be funded. What matters is how interest rates move alongside the futures price.</p>
+<dl>
+<dt>Positive correlation</dt><dd>Gains arrive when rates are high, and losses when rates are low. Futures are more attractive, so the futures price is <em>higher</em> than the forward price.</dd>
+<dt>Negative correlation</dt><dd>The opposite. The futures price is <em>lower</em>.</dd>
+<dt>Zero correlation or constant rates</dt><dd>No difference.</dd>
+</dl>
+<p>For most contracts with short maturities the gap is tiny.</p>
+<h3>Interest rate futures</h3>
+<p>These are quoted as 100 minus the yearly rate. If rates rise, the price falls. So a <em>long</em> position gains when rates fall, which is the reverse of paying fixed in an FRA.</p>
+<p>An FRA is discounted when it settles and a futures contract is not. So the FRA's value is slightly curved in relation to rates, while the futures gain is a straight line. This gap is the <strong>convexity bias</strong>, and it grows with maturity.</p>
+<h3>Central clearing</h3>
+<p>Cleared OTC derivatives now need margin too, so the practical gap between futures and forwards has become smaller. Dealers must fund margin on both.</p>
+
+<h2>Formulas</h2>
+<h3>Futures price</h3>
+\[ f_0(T) = S_0(1 + r)^T \]
+<p>Where \(f_0(T)\) is the futures price, \(S_0\) is spot, and \(r\) is the risk-free rate, with no income or costs. Adjust for income and costs as with forwards.</p>
+<h3>Daily settlement to the long</h3>
+\[ \text{MTM}_t = (f_t - f_{t-1}) \times \text{Size} \]
+<p>Where \(f_t\) is today's settlement price and \(\text{Size}\) is the number of units.</p>
+<h3>Interest rate futures</h3>
+\[ f = 100 - 100 \times \text{MRR}_{\text{fwd}} \]
+<p>Where \(\text{MRR}_{\text{fwd}}\) is the forward market reference rate for the contract period.</p>
+<h3>Basis point value</h3>
+\[ \text{BPV} = N \times 0.0001 \times \tau \]
+<p>Where \(\text{BPV}\) is the gain or loss for a one basis point move, \(N\) is notional, and \(\tau\) is the period in years.</p>
+
+<h2>Worked example</h2>
+<p>Gold trades at 2,000 an ounce and the risk-free rate is 4.8%. Ignore storage.</p>
+<ol>
+<li>Three-month futures price: \(2{,}000 \times 1.048^{0.25} = 2{,}023.58.\)</li>
+<li>You buy one contract of 100 ounces. The next day, the settlement price is 2,041.60.</li>
+<li>You receive \((2{,}041.60 - 2{,}023.58) \times 100 = 1{,}802\) into your margin account. The contract's value goes back to zero.</li>
+<li>A forward bought on the same day at the same price would pay nothing until maturity. It would have a value of about the same amount, discounted.</li>
+</ol>
+<p><strong>Interest rate futures.</strong> A contract on a three-month rate has a notional of 1,000,000 and trades at 95.50.</p>
+<ol>
+<li>Implied rate: \(100 - 95.50 = 4.50\%.\)</li>
+<li>Basis point value: \(1{,}000{,}000 \times 0.0001 \times 0.25 = 25.\)</li>
+<li>The rate rises to 4.75%, so the price falls to 95.25. A long position loses \(25 \times 25 = 625\) a contract.</li>
+</ol>
+<p>A borrower who fears higher rates should therefore <em>sell</em> these contracts.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Carrying forward yesterday's value for a futures contract. It is settled each day.</li>
+<li>Going long interest rate futures to protect against rising rates.</li>
+<li>Assuming futures always cost more than forwards.</li>
+<li>Forgetting that the futures gain is not discounted, unlike an FRA settlement.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Interest rates tend to rise when a commodity's price rises. Is its futures price above or below the forward price?</summary>
+<p>Above. Gains can be reinvested at higher rates.</p>
+</details>
+<details>
+<summary>An interest rate futures contract is quoted at 96.20. What rate does it imply?</summary>
+<p>\(100 - 96.20 = 3.80\%.\)</p>
+</details>
+<details>
+<summary>After daily settlement, what is the value of a futures contract?</summary>
+<p>Zero.</p>
+</details>
+<details>
+<summary>Under what condition are futures and forward prices equal?</summary>
+<p>When interest rates are constant, or uncorrelated with the futures price.</p>
+</details>
+<details>
+<summary>A fund is long 40 contracts with a basis point value of 25 each. Rates fall 8 basis points. What is the gain?</summary>
+<p>\(40 \times 25 \times 8 = 8{,}000.\)</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Forward_price">Forward price</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li>Not confirmed in a source above: interest rate futures quoting, basis point value and convexity bias. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

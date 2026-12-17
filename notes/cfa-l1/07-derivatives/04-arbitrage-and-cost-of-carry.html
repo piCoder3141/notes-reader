@@ -1,0 +1,101 @@
+<article data-topic="Derivatives and Risk Management" data-level="1" data-module="4">
+<h1>DR 04 · Cost of carry</h1>
+<p><em>2027 Level I, Derivatives and Risk Management, module 4 of 10: Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives.</em></p>
+
+<h2>Overview</h2>
+<p>A forward price is not a guess about the future. It is today's price plus the cost of waiting. This note shows why, using two ideas: arbitrage and replication.</p>
+
+<h2>Key concepts</h2>
+<h3>Arbitrage</h3>
+<p>The <strong>law of one price</strong> says that two things with the same future cash flows must cost the same today. If not, buy the cheap one, sell the dear one, and keep the gap. This needs no capital and takes no risk. Traders who do it push prices back together.</p>
+<h3>Replication</h3>
+<p>You can copy a long forward by borrowing money and buying the asset now. At maturity you own the asset and owe the loan. That is the same as agreeing today to pay a fixed price later. So the forward price must equal the amount of the loan plus interest.</p>
+<p>Put the pieces together in different ways:</p>
+<ul>
+<li>asset − borrowing = long forward</li>
+<li>asset + short forward = risk-free lending</li>
+</ul>
+<h3>Why the expected future price does not appear</h3>
+<p>Two investors may disagree about where a share is heading. But both can buy it today at the same price and borrow at the same rate. Arbitrage ties the forward to the <em>spot</em> price. The forward will equal the expected future spot price only if investors want no reward for risk.</p>
+<h3>Cost of carry</h3>
+<p><strong>Cost of carry</strong> is the net cost of holding the asset until maturity.</p>
+<dl>
+<dt>Opportunity cost</dt><dd>Interest on the money tied up. Raises the forward price.</dd>
+<dt>Other costs</dt><dd>Storage, insurance. Raise the forward price.</dd>
+<dt>Income</dt><dd>Dividends, coupons, foreign interest. Lower the forward price.</dd>
+<dt>Convenience yield</dt><dd>The non-cash benefit of having the physical good at hand, for example to keep a factory running. Lowers the forward price.</dd>
+</dl>
+<p>If benefits are greater than costs, the forward price is <em>below</em> spot.</p>
+
+<h2>Formulas</h2>
+<h3>Forward price, no income or costs</h3>
+\[ F_0(T) = S_0(1 + r)^T \]
+<p>Where \(S_0\) is the spot price, \(r\) is the risk-free rate and \(T\) is time in years.</p>
+<h3>With costs and benefits</h3>
+\[ F_0(T) = [S_0 - \text{PV}_0(I) + \text{PV}_0(C)](1 + r)^T \]
+<p>Where \(\text{PV}_0(I)\) is the present value of income and other benefits, and \(\text{PV}_0(C)\) is the present value of storage and similar costs.</p>
+<h3>Continuous compounding</h3>
+\[ F_0(T) = S_0\,e^{(r + c - i)T} \]
+<p>Where \(c\) and \(i\) are yearly cost and income rates, as a share of the asset's price.</p>
+<h3>Foreign exchange</h3>
+\[ F_0(T) = S_0\,e^{(r_f - r_d)T} \]
+<p>Where the rate is quoted as foreign (price) currency per unit of domestic (base) currency, and \(r_f\) and \(r_d\) are the matching interest rates.</p>
+
+<h2>Worked example</h2>
+<p>A share trades at 80. It will pay a dividend of 2.00 in six months. The risk-free rate is 5%, and you want the one-year forward price.</p>
+<ol>
+<li>Present value of the dividend: \(2.00/1.05^{0.5} = 1.952.\)</li>
+<li>Forward price: \((80 - 1.952) \times 1.05 = 81.95.\)</li>
+</ol>
+<p>A dealer quotes 83.50. That is too high, so sell forward and buy the share.</p>
+<ol>
+<li>Today: borrow 80, buy the share, and agree to sell it at 83.50.</li>
+<li>In six months: receive 2.00 and use it to repay part of the loan.</li>
+<li>In one year: the remaining loan has grown to \(81.95.\) Deliver the share and receive 83.50.</li>
+<li>Profit: \(83.50 - 81.95 = 1.55\) a share, whatever the share price does.</li>
+</ol>
+<p><strong>Commodity.</strong> Wheat costs 600 a tonne. Storage for a year costs 12, paid now. The forward price is \((600 + 12) \times 1.05 = 642.60.\) If the market forward is only 610, the gap suggests that users place a high value on having wheat now. That is the convenience yield.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Raising the forward price for dividends. Income <em>lowers</em> it.</li>
+<li>Saying a high forward price means the market expects a rise.</li>
+<li>Forgetting to discount income to today before subtracting it.</li>
+<li>Treating arbitrage as any profitable trade. It must be riskless and need no net investment.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>Spot is 120, the risk-free rate is 4% and the asset has no income or costs. What is the 9-month forward price?</summary>
+<p>\(120 \times 1.04^{0.75} = 123.58.\)</p>
+</details>
+<details>
+<summary>A bond pays a coupon before the forward matures. Does this raise or lower the forward price?</summary>
+<p>It lowers it. The forward buyer does not receive the coupon.</p>
+</details>
+<details>
+<summary>The forward price of oil is below spot. Give a likely reason.</summary>
+<p>A high convenience yield: stocks are low and users value having oil now.</p>
+</details>
+<details>
+<summary>The quoted forward price is too <em>low</em>. What is the arbitrage?</summary>
+<p>Sell the asset short, lend the proceeds, and buy forward at the low price.</p>
+</details>
+<details>
+<summary>An asset's expected growth rate rises, but spot and interest rates stay the same. What happens to the forward price?</summary>
+<p>Nothing. It depends on spot and the cost of carry.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Forward_price">Forward price</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/">MIT OpenCourseWare 15.401 Finance Theory I, options and fixed-income lectures</a>. CC BY-NC-SA. Search extracts only.</li>
+<li>Not confirmed in a source above: cost of carry formula with income and costs. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

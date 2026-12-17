@@ -375,6 +375,56 @@
    "path": "cfa-l1/06-fixed-income/19-mortgage-backed-securities.html",
    "sha": "0c630fd0cecb30a9284831b5ed7f435d5648b35c",
    "size": 7835
+  },
+  {
+   "path": "cfa-l1/07-derivatives/01-derivative-markets.html",
+   "sha": "1d4a5cc157733fdace8c1db4ffa1fcda3a088baf",
+   "size": 6224
+  },
+  {
+   "path": "cfa-l1/07-derivatives/02-forwards-swaps-options.html",
+   "sha": "607db91ec1f005e3d37695350cd3f4236b21bf98",
+   "size": 6729
+  },
+  {
+   "path": "cfa-l1/07-derivatives/03-uses-of-derivatives.html",
+   "sha": "95c9bf14e7d97f3729759e1dca3821f648e6e5db",
+   "size": 6674
+  },
+  {
+   "path": "cfa-l1/07-derivatives/04-arbitrage-and-cost-of-carry.html",
+   "sha": "cb0bbfadf4434d18e2f5e617bcba486a5fd59770",
+   "size": 6429
+  },
+  {
+   "path": "cfa-l1/07-derivatives/05-forward-contracts.html",
+   "sha": "600064b943b47d20c7fe786fdbd6d29840b95668",
+   "size": 6399
+  },
+  {
+   "path": "cfa-l1/07-derivatives/06-futures-contracts.html",
+   "sha": "f14653e2c0df00825fd5fb088c037eca9f7af73f",
+   "size": 6181
+  },
+  {
+   "path": "cfa-l1/07-derivatives/07-swaps.html",
+   "sha": "ad1485221eedc422ce9a91ada495cd87b14c7d16",
+   "size": 6447
+  },
+  {
+   "path": "cfa-l1/07-derivatives/08-option-value.html",
+   "sha": "a6b7f66edd3b49820b25340fd6dbb37823ae01de",
+   "size": 6422
+  },
+  {
+   "path": "cfa-l1/07-derivatives/09-put-call-parity.html",
+   "sha": "0fcc708e0621206f234035adefa67d41bc8c2d53",
+   "size": 6362
+  },
+  {
+   "path": "cfa-l1/07-derivatives/10-binomial-model.html",
+   "sha": "6d8ee3c31b8b0767dd230138bb37a42f4ea08d3e",
+   "size": 6523
   }
  ]
 }

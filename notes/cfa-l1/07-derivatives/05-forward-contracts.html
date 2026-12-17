@@ -1,0 +1,94 @@
+<article data-topic="Derivatives and Risk Management" data-level="1" data-module="5">
+<h1>DR 05 · Forward valuation</h1>
+<p><em>2027 Level I, Derivatives and Risk Management, module 5 of 10: Pricing and Valuation of Forward Contracts and for an Underlying with Varying Maturities.</em></p>
+
+<h2>Overview</h2>
+<p>Price and value are different words here. The forward <em>price</em> is fixed in the contract on day one. The contract's <em>value</em> starts at zero and moves every day. This note follows that value, then applies it to interest rates.</p>
+
+<h2>Key concepts</h2>
+<h3>Three moments</h3>
+<dl>
+<dt>At the start</dt><dd>The forward price is set so that the contract is worth zero to both sides. No money changes hands.</dd>
+<dt>During its life</dt><dd>Value to the long is the current spot price (adjusted for carry) minus the present value of the fixed forward price. It can be positive or negative.</dd>
+<dt>At maturity</dt><dd>Value to the long is the spot price minus the forward price.</dd>
+</dl>
+<p>The short's value is always the exact opposite.</p>
+<p>If spot simply grows at the risk-free rate, the contract's value stays at zero. The long gains only if spot rises by <em>more</em> than that.</p>
+<h3>A second way to see it</h3>
+<p>Compare the old contract with a new one for the same maturity. The difference between the two forward prices, discounted to today, is the old contract's value.</p>
+<h3>Forwards on interest rates</h3>
+<p>For interest rates, the "underlying" depends on time: there is a different rate for each maturity. <strong>Implied forward rates</strong> come from spot rates, as in note FI 09.</p>
+<p>A <strong>forward rate agreement</strong> (FRA) fixes an interest rate for a future period. The fixed-rate <strong>payer</strong> (long) gains if rates end up higher. It pays a net cash amount at the <em>start</em> of the period, so the amount is discounted. Banks use FRAs to fix the gap between rates on loans and deposits.</p>
+
+<h2>Formulas</h2>
+<h3>Value during the life of a forward</h3>
+\[ V_t(T) = S_t - \frac{F_0(T)}{(1 + r)^{T - t}} \]
+<p>Where \(V_t(T)\) is the value to the long at time \(t,\) \(S_t\) is the spot price now, \(F_0(T)\) is the agreed forward price, and \(T - t\) is the time left.</p>
+<h3>With income and costs</h3>
+\[ V_t(T) = S_t - \text{PV}_t(I) + \text{PV}_t(C) - \frac{F_0(T)}{(1 + r)^{T - t}} \]
+<p>Where \(\text{PV}_t(I)\) and \(\text{PV}_t(C)\) are present values of remaining income and costs.</p>
+<h3>Value from a new forward price</h3>
+\[ V_t(T) = \frac{F_t(T) - F_0(T)}{(1 + r)^{T - t}} \]
+<p>Where \(F_t(T)\) is today's forward price for the same maturity.</p>
+<h3>FRA settlement to the fixed-rate payer</h3>
+\[ \text{Pay} = \frac{(\text{MRR} - \text{FRA}) \times N \times \tau}{1 + \text{MRR} \times \tau} \]
+<p>Where \(\text{MRR}\) is the market reference rate at the start of the period, \(\text{FRA}\) is the agreed fixed rate, \(N\) is notional, and \(\tau\) is the length of the period in years.</p>
+
+<h2>Worked example</h2>
+<p>You buy a one-year forward on a share at 50. It pays no dividend, and the risk-free rate is 4%.</p>
+<ol>
+<li>Forward price: \(50 \times 1.04 = 52.00.\) Value today is zero.</li>
+<li>After six months the share is at 54. Value: \(54 - 52/1.04^{0.5} = 3.01.\)</li>
+<li>Check with a new forward: \(54 \times 1.04^{0.5} = 55.07,\) and \((55.07 - 52.00)/1.04^{0.5} = 3.01.\)</li>
+<li>At maturity the share is at 51. Value: \(51 - 52 = -1.00.\)</li>
+</ol>
+<p>The share ended above its starting price, but the forward lost money. It needed to beat the 4% cost of carry.</p>
+<p><strong>Interest rates.</strong> One- and two-year spot rates are 3.0% and 3.5%. The one-year rate, one year forward, is \(1.035^2/1.03 - 1 = 4.00\%.\)</p>
+<p><strong>FRA.</strong> A company will borrow 20 million for three months and fixes the rate at 4.0% with an FRA. When the period starts, the reference rate is 4.8%.</p>
+\[ \frac{(0.048 - 0.040) \times 20{,}000{,}000 \times 0.25}{1 + 0.048 \times 0.25} = 39{,}526 \]
+<p>The company receives this now. It offsets the extra interest of 40,000 that it will pay in three months.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Using "price" and "value" as if they meant the same.</li>
+<li>Forgetting to discount the forward price for the <em>remaining</em> time.</li>
+<li>Thinking the long gains whenever the asset rises.</li>
+<li>Leaving out the discounting in an FRA settlement.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A forward price of 105 was agreed. Six months remain, spot is 100 and the rate is 6%. What is the value to the long?</summary>
+<p>\(100 - 105/1.06^{0.5} = -1.99.\)</p>
+</details>
+<details>
+<summary>What is the value of a forward to the short if its value to the long is 3.20?</summary>
+<p>−3.20.</p>
+</details>
+<details>
+<summary>You are long a forward at 80. New forwards for the same date trade at 84, one year from now, and the rate is 5%. What is yours worth?</summary>
+<p>\(4/1.05 = 3.81.\)</p>
+</details>
+<details>
+<summary>A bank is worried that rates will <em>fall</em> before it lends money in three months. Should it pay or receive fixed in an FRA?</summary>
+<p>Receive fixed. It gains if rates fall.</p>
+</details>
+<details>
+<summary>At the start of a forward contract, which is zero: the price, the value or both?</summary>
+<p>Only the value.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://en.wikipedia.org/wiki/Forward_price">Forward price</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Forward_rate">Forward rate</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/lballabio/QuantLib">QuantLib</a>. Used to recompute results. BSD-style licence.</li>
+<li>Not confirmed in a source above: forward rate agreement settlement convention. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

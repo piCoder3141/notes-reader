@@ -1,0 +1,93 @@
+<article data-topic="Derivatives and Risk Management" data-level="1" data-module="1">
+<h1>DR 01 · Derivative markets</h1>
+<p><em>2027 Level I, Derivatives and Risk Management, module 1 of 10: Derivative Instrument and Derivative Market Features.</em></p>
+
+<h2>Overview</h2>
+<p>A derivative is a contract whose value comes from something else: a share, a bond, a currency, a commodity, a credit event. This note covers the parts of such a contract and the two kinds of market where they trade.</p>
+
+<h2>Key concepts</h2>
+<h3>The parts of a contract</h3>
+<dl>
+<dt>Underlying</dt><dd>What the value depends on.</dd>
+<dt>Contract size (notional)</dt><dd>The amount of the underlying.</dd>
+<dt>Maturity</dt><dd>When it ends. Some can be ended early.</dd>
+<dt>Price</dt><dd>The forward price, swap rate or option strike written in the contract.</dd>
+<dt>Counterparties</dt><dd>The <strong>long</strong> gains when the underlying rises; the <strong>short</strong> gains when it falls.</dd>
+<dt>Settlement</dt><dd><strong>Physical</strong> (deliver the asset) or <strong>cash</strong> (pay the difference).</dd>
+</dl>
+<p>Derivatives are often cheaper and quicker to trade than the asset itself, and need little money at the start. That creates <strong>leverage</strong>.</p>
+<h3>Two broad types</h3>
+<dl>
+<dt>Forward commitments</dt><dd>Both sides <em>must</em> perform: forwards, futures, swaps.</dd>
+<dt>Contingent claims</dt><dd>One side has a <em>right</em>: options and credit derivatives.</dd>
+</dl>
+<h3>Over the counter (OTC)</h3>
+<p>Dealers and end users agree terms privately. Contracts can be shaped to fit exact needs. They are less transparent and less liquid, and each side depends on the other to pay: <strong>counterparty credit risk</strong>.</p>
+<h3>Exchange-traded</h3>
+<p>Standard terms, public prices and easy exit. A <strong>clearing house</strong> stands between every buyer and seller, collects margin and settles gains and losses daily. This is called <strong>novation</strong>: the original contract is replaced by two, each with the clearing house. Credit risk is much lower, but terms are fixed.</p>
+<h3>Central clearing of OTC contracts</h3>
+<p>Since the 2008 crisis, regulators have required many standard swaps to go through a <strong>central counterparty</strong> (CCP). Dealers still agree the trade, then the CCP takes over both sides. This reduces the chain of exposures between dealers, but concentrates risk in the CCP itself.</p>
+<h3>Who uses them</h3>
+<p>Issuers hedge borrowing costs, currency and input prices. Investors hedge, change exposure quickly, or add return. Dealers make markets and manage the leftover risk.</p>
+
+<h2>Formulas</h2>
+<h3>Gain on a long forward commitment</h3>
+\[ \text{Gain} = (S_T - F_0(T)) \times \text{Size} \]
+<p>Where \(S_T\) is the price of the underlying at maturity \(T,\) \(F_0(T)\) is the price agreed at the start, and \(\text{Size}\) is the number of units. The short's gain is the opposite.</p>
+<h3>Leverage from margin</h3>
+\[ \text{Leverage} = \frac{\text{Contract value}}{\text{Margin}} \]
+<p>Where \(\text{Margin}\) is the cash deposited.</p>
+
+<h2>Worked example</h2>
+<p>An airline agrees to buy 1,000 barrels of oil in three months at 72 a barrel. There are two ways to do it.</p>
+<p><strong>OTC forward.</strong> No money changes hands now. If oil ends at 69, the airline loses \((69 - 72) \times 1{,}000 = -3{,}000\) on the contract, but buys its oil for less in the market. Its total cost is 72 a barrel either way.</p>
+<p><strong>Futures.</strong> The airline deposits 4,500 as margin for a contract worth \(72 \times 1{,}000 = 72{,}000.\)</p>
+<ol>
+<li>Leverage: \(72{,}000/4{,}500 = 16\) times.</li>
+<li>A fall of 3 a barrel costs 3,000, or \(3{,}000/4{,}500 = 67\%\) of the deposit.</li>
+<li>That money is owed within days, long before the airline saves on fuel.</li>
+</ol>
+<p>The forward ties up no cash but depends on the dealer staying solvent. The futures contract removes most of that risk and adds a need for ready cash.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Saying derivatives create risk. They move it from one party to another.</li>
+<li>Confusing notional with money at risk. A swap on 100 million may be worth very little.</li>
+<li>Assuming OTC means uncleared. Many standard OTC swaps are cleared centrally.</li>
+<li>Forgetting that the long benefits from a <em>rise</em>.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A company needs a hedge for an unusual date and an odd amount. Which market suits it?</summary>
+<p>Over the counter, because the terms can be customised.</p>
+</details>
+<details>
+<summary>What does a clearing house do after a futures trade?</summary>
+<p>It becomes the buyer to every seller and the seller to every buyer, and collects margin from both.</p>
+</details>
+<details>
+<summary>Is a swap a forward commitment or a contingent claim?</summary>
+<p>A forward commitment. Both sides must perform.</p>
+</details>
+<details>
+<summary>A trader goes short 5,000 units at 40 and the price ends at 43. What is the result?</summary>
+<p>A loss of \((43 - 40) \times 5{,}000 = 15{,}000.\)</p>
+</details>
+<details>
+<summary>What new risk does central clearing create?</summary>
+<p>It concentrates risk in the central counterparty. Its failure would affect the whole market.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00128, m00129 (futures and forwards as hedges). CC BY-NC-SA 4.0.</li>
+<li>Not confirmed in a source above: clearing, market structure and contract features. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>
