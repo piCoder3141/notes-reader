@@ -810,6 +810,60 @@
    "words": 788,
    "verify_flags": 1,
    "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Portfolio Construction",
+   "module": 1,
+   "title": "PC 01 · Portfolio risk",
+   "path": "cfa-l1/09-portfolio-construction/01-portfolio-risk-and-return-1.html",
+   "words": 703,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Portfolio Construction",
+   "module": 2,
+   "title": "PC 02 · CAPM and performance",
+   "path": "cfa-l1/09-portfolio-construction/02-portfolio-risk-and-return-2.html",
+   "words": 723,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Portfolio Construction",
+   "module": 3,
+   "title": "PC 03 · Managing portfolios",
+   "path": "cfa-l1/09-portfolio-construction/03-portfolio-management-overview.html",
+   "words": 786,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Portfolio Construction",
+   "module": 4,
+   "title": "PC 04 · Planning and the IPS",
+   "path": "cfa-l1/09-portfolio-construction/04-portfolio-planning.html",
+   "words": 805,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Portfolio Construction",
+   "module": 5,
+   "title": "PC 05 · Behavioural biases",
+   "path": "cfa-l1/09-portfolio-construction/05-behavioral-biases.html",
+   "words": 737,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Portfolio Construction",
+   "module": 6,
+   "title": "PC 06 · Risk management",
+   "path": "cfa-l1/09-portfolio-construction/06-risk-management.html",
+   "words": 760,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
   }
  ]
 }

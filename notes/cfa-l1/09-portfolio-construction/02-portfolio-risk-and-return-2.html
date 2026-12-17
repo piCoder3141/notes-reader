@@ -1,0 +1,114 @@
+<article data-topic="Portfolio Construction" data-level="1" data-module="2">
+<h1>PC 02 · CAPM and performance</h1>
+<p><em>2027 Level I, Portfolio Construction, module 2 of 6: Portfolio Risk and Return: Part II.</em></p>
+
+<h2>Overview</h2>
+<p>Once a risk-free asset is available, one risky portfolio is best for everyone, and only risk that cannot be diversified earns a reward. This note follows that argument to the CAPM, then uses it to judge performance.</p>
+
+<h2>Key concepts</h2>
+<h3>From CAL to CML</h3>
+<p>Each risky portfolio has its own <strong>capital allocation line</strong>. If everyone agrees on expected returns and risks, the steepest line runs through the <strong>market portfolio</strong> of all risky assets. That line is the <strong>capital market line</strong>. Points to the left of the market involve lending; points to the right involve borrowing.</p>
+<h3>Two kinds of risk</h3>
+<dl>
+<dt>Systematic</dt><dd>Affects the whole market: rates, inflation, recessions. Cannot be diversified away.</dd>
+<dt>Nonsystematic</dt><dd>Specific to a company or industry. Can be diversified away.</dd>
+</dl>
+<p>Because investors can remove nonsystematic risk for free, the market does not pay them for bearing it. Only systematic risk earns a return.</p>
+<h3>Return-generating models</h3>
+<p>A <strong>multifactor</strong> model explains returns with several factors. The <strong>market model</strong> uses one: the market. Its slope is <strong>beta</strong>.</p>
+<h3>The CAPM</h3>
+<p>It assumes that investors:</p>
+<ul>
+<li>are risk-averse and rational, and judge only mean and variance</li>
+<li>plan for the same single period</li>
+<li>share the same expectations</li>
+<li>can trade any amount without costs or taxes, and borrow or lend at the risk-free rate</li>
+<li>are too small to affect prices</li>
+</ul>
+<p>The result is the <strong>security market line</strong> (SML), which plots expected return against beta. It applies to <em>every</em> asset, efficient or not.</p>
+<dl>
+<dt>Above the line</dt><dd>Expected return is more than required. Undervalued.</dd>
+<dt>Below the line</dt><dd>Overvalued.</dd>
+</dl>
+<h3>Measuring performance</h3>
+<dl>
+<dt>Sharpe ratio</dt><dd>Excess return per unit of <em>total</em> risk. Right for an investor's whole portfolio.</dd>
+<dt>M²</dt><dd>The same ranking, shown as a percentage return at the market's level of risk.</dd>
+<dt>Treynor ratio</dt><dd>Excess return per unit of <em>beta</em>. Right for one part of a diversified portfolio.</dd>
+<dt>Jensen's alpha</dt><dd>Return above what CAPM requires.</dd>
+</dl>
+
+<h2>Formulas</h2>
+<h3>Capital market line</h3>
+\[ E(R_p) = R_f + \frac{E(R_M) - R_f}{\sigma_M}\,\sigma_p \]
+<p>Where \(R_f\) is the risk-free rate, \(E(R_M)\) and \(\sigma_M\) are the market's expected return and standard deviation, and \(\sigma_p\) is the portfolio's.</p>
+<h3>Beta and the CAPM</h3>
+\[ \beta_i = \frac{\text{Cov}(R_i, R_M)}{\sigma_M^2} = \frac{\rho_{i,M}\,\sigma_i}{\sigma_M} \]
+\[ E(R_i) = R_f + \beta_i[E(R_M) - R_f] \]
+<p>Where \(\rho_{i,M}\) is the correlation with the market and \(\sigma_i\) is the asset's standard deviation. A portfolio's beta is the weighted average of its parts.</p>
+<h3>Performance measures</h3>
+\[ \text{Sharpe} = \frac{R_p - R_f}{\sigma_p} \]
+\[ \text{Treynor} = \frac{R_p - R_f}{\beta_p} \]
+\[ M^2 = (R_p - R_f)\frac{\sigma_M}{\sigma_p} + R_f \]
+\[ \alpha_p = R_p - [R_f + \beta_p(R_M - R_f)] \]
+<p>Where \(R_p\) is the portfolio's return, \(\beta_p\) is its beta, and \(R_M\) is the market's return. \(M^2\) <strong>alpha</strong> is \(M^2 - R_M.\)</p>
+
+<h2>Worked example</h2>
+<p>The risk-free rate was 3% and the market returned 9% with a standard deviation of 15%.</p>
+<ul>
+<li>Fund A: return 12%, standard deviation 25%, beta 1.1</li>
+<li>Fund B: return 10%, standard deviation 16%, beta 0.9</li>
+</ul>
+<ol>
+<li>Sharpe: A is \(9/25 = 0.36\) and B is \(7/16 = 0.44.\) The market is \(6/15 = 0.40.\)</li>
+<li>M²: A is \(9 \times 15/25 + 3 = 8.40\%\) and B is \(7 \times 15/16 + 3 = 9.56\%.\)</li>
+<li>Treynor: A is \(9/1.1 = 8.18\) and B is \(7/0.9 = 7.78,\) in percent per unit of beta.</li>
+<li>Jensen's alpha: A is \(12 - (3 + 1.1 \times 6) = 2.4\%\) and B is \(10 - (3 + 0.9 \times 6) = 1.6\%.\)</li>
+</ol>
+<p>The measures disagree. By Sharpe and M², A did <em>worse</em> than the market, because it carries a lot of risk that diversification would remove. By Treynor and alpha, A is the better fund.</p>
+<p>So the answer depends on the question. For someone's only investment, choose B. As one of many funds in a large portfolio, A added more.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Using beta in the CML or standard deviation in the SML.</li>
+<li>Paying for nonsystematic risk. The CAPM gives no reward for it.</li>
+<li>Saying an asset above the SML is overvalued. It is undervalued.</li>
+<li>Picking the Sharpe ratio for one small holding in a diversified portfolio.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>A share has correlation 0.5 with the market, a standard deviation of 30%, and the market's is 15%. What is beta?</summary>
+<p>\(0.5 \times 30/15 = 1.0.\)</p>
+</details>
+<details>
+<summary>Required return by CAPM is 8.4% and an analyst expects 10%. Where does the share plot, and what should she do?</summary>
+<p>Above the SML. It looks undervalued, so buy.</p>
+</details>
+<details>
+<summary>The risk-free rate is 2% and the market's Sharpe ratio is 0.35. What does the CML offer at a risk of 20%?</summary>
+<p>\(2 + 0.35 \times 20 = 9\%.\)</p>
+</details>
+<details>
+<summary>How can an investor reach a point on the CML to the right of the market portfolio?</summary>
+<p>Borrow at the risk-free rate and invest more than all of her wealth in the market portfolio.</p>
+</details>
+<details>
+<summary>A portfolio holds 60% in a fund with beta 1.2 and 40% in bills. What is its beta?</summary>
+<p>\(0.6 \times 1.2 + 0.4 \times 0 = 0.72.\)</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00095, m00096 (CAPM, Sharpe, Treynor, Jensen). CC BY-NC-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Modern_portfolio_theory">Modern portfolio theory</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://en.wikipedia.org/wiki/Modigliani_risk-adjusted_performance">Modigliani risk-adjusted performance</a>. Wikipedia, CC BY-SA 4.0.</li>
+<li><a href="https://github.com/tidy-finance/website">Tidy Finance</a>: CAPM chapter. CC BY-NC-SA 4.0.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

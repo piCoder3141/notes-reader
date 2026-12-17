@@ -460,6 +460,36 @@
    "path": "cfa-l1/08-alternative-investments/07-digital-assets.html",
    "sha": "2020971bba44c70a32422dcbe3788690ce5f3c2a",
    "size": 7314
+  },
+  {
+   "path": "cfa-l1/09-portfolio-construction/01-portfolio-risk-and-return-1.html",
+   "sha": "e739b6d5cbcfd79e4116cc1ea79192dcfa6201ec",
+   "size": 7202
+  },
+  {
+   "path": "cfa-l1/09-portfolio-construction/02-portfolio-risk-and-return-2.html",
+   "sha": "cc3b3e44815a89a43a54185c28cbd0e1c33eba6a",
+   "size": 7086
+  },
+  {
+   "path": "cfa-l1/09-portfolio-construction/03-portfolio-management-overview.html",
+   "sha": "8056854090957dd1d5261175794bd1673e8ac0ac",
+   "size": 7450
+  },
+  {
+   "path": "cfa-l1/09-portfolio-construction/04-portfolio-planning.html",
+   "sha": "2c4aef6d22f56f58a3ac7f278a75f40412519b3e",
+   "size": 7518
+  },
+  {
+   "path": "cfa-l1/09-portfolio-construction/05-behavioral-biases.html",
+   "sha": "af11f397c9f9294839c4a5e69e4b3527b14ddcce",
+   "size": 7042
+  },
+  {
+   "path": "cfa-l1/09-portfolio-construction/06-risk-management.html",
+   "sha": "84eafe97504130902ed8a44df344149460ff95a0",
+   "size": 7188
   }
  ]
 }
