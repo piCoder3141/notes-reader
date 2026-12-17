@@ -226,6 +226,28 @@ input[type=range]{width:100%;accent-color:var(--accent);height:28px;margin:0}
 .backup{margin:26px 0 0;display:flex;flex-wrap:wrap;gap:4px 18px}
 .backup span{flex:0 0 100%;font-size:12px;color:var(--muted);line-height:1.4}
 
+/* consolidated highlights screen */
+.avopen{display:flex;align-items:center;justify-content:space-between;width:100%;height:46px;margin:0 0 12px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:15px;font-weight:600;color:var(--fg)}
+.avopen span{font-weight:400;font-size:13px;color:var(--muted)}
+#annview{position:fixed;inset:0;z-index:3;overflow-y:auto;background:var(--bg);color:var(--fg);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-top:calc(env(safe-area-inset-top,0px) + 12px);padding-bottom:calc(env(safe-area-inset-bottom,0px) + 40px)}
+.av-in{max-width:680px;margin:0 auto}
+.av-head{display:flex;align-items:center;gap:6px;margin-bottom:10px}
+.av-head button{width:44px;height:44px;margin-left:-10px;display:flex;align-items:center;justify-content:center;color:var(--fg)}
+.av-head h1{margin:0;flex:1;font-family:var(--serif);font-size:24px;line-height:1.1;font-weight:700}
+.av-head .count{color:var(--muted);font-size:13px}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:10px 0 8px;padding-bottom:4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;height:34px;padding:0 14px;border:1px solid var(--line);border-radius:17px;background:var(--surface);font-size:14px;color:var(--fg);display:flex;align-items:center;gap:6px}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-fg,#fff)}
+.av-g{margin:18px 0 0}
+.av-g>button{display:flex;justify-content:space-between;align-items:baseline;gap:10px;width:100%;text-align:left;padding:8px 0;border-bottom:2px solid var(--line);font-family:var(--serif);font-size:17px;font-weight:700;line-height:1.25}
+.av-g>button span{flex:0 0 auto;font:400 12px/1 system-ui,sans-serif;color:var(--muted)}
+.av-g.gone>button{opacity:.6}
+.av-more{margin:16px 0;font-size:13px;color:var(--muted);text-align:center}
+
 @media (prefers-reduced-motion:reduce){*{transition-duration:0s!important}}
 </style>
 
@@ -238,6 +260,7 @@ input[type=range]{width:100%;accent-color:var(--accent);height:28px;margin:0}
       <input class="search" id="q" type="search" placeholder="Search titles and text" autocomplete="off" aria-label="Search notes">
       <button class="sortbtn" id="sort" type="button">Recent</button>
     </div>
+    <button class="avopen" id="openAv" type="button" hidden>Highlights and notes<span id="avCount"></span></button>
     <ul class="list" id="list"></ul>
     <div class="empty" id="empty" hidden>
       <h2>No notes yet</h2>
@@ -248,6 +271,16 @@ input[type=range]{width:100%;accent-color:var(--accent);height:28px;margin:0}
     <div class="backup"><span>Highlights, notes and bookmarks are stored on this device only. Export a backup now and then.</span><button class="linkbtn" id="annExport" type="button">Export highlights and notes</button><button class="linkbtn" id="annImport" type="button">Import backup</button></div>
   </div>
   <button class="fab" id="import" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Import notes</button>
+</div>
+
+<div id="annview" hidden>
+  <div class="av-in">
+    <div class="av-head"><button id="avBack" type="button" aria-label="Back to library"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><h1>Highlights and notes</h1><span class="count" id="avN"></span></div>
+    <input class="search" id="avq" type="search" placeholder="Search highlights, notes and titles" autocomplete="off" aria-label="Search highlights and notes" style="width:100%;box-sizing:border-box">
+    <div class="chips" id="avChips" role="group" aria-label="Filter"></div>
+    <div id="avList"></div>
+    <div class="empty" id="avEmpty" hidden><p></p></div>
+  </div>
 </div>
 
 <div id="reader" class="paged" hidden>
@@ -462,6 +495,7 @@ function sanitize(html){
 var lib=new Map(),sortMode='recent',query='',hits=new Map(),scanT;
 function pctText(m){if(!m.opened)return 'Not opened';if(m.pct>=100)return 'Finished';return (m.pct||0)+'% read'}
 function renderLib(){
+  updAvCount();
   var list=$('#list');list.textContent='';
   var q=query.trim().toLowerCase();
   var items=Array.from(lib.values());
@@ -816,7 +850,7 @@ function openNote(id,opts){
   var meta=lib.get(id);if(!meta)return;
   store.getText(id).then(function(text){
     if(text==null){toast('Could not load this note');return}
-    R.id=id;R.meta=meta;R.page=0;R.anchor=meta.pos||0;R.hold=null;
+    R.id=id;R.meta=meta;R.page=0;R.anchor=meta.pos||0;R.hold=null;A.jump=opts.annId||null;A.settled=null;A.loadedFor=null;
     $('#ttl').textContent=meta.title;
     $('#lib').hidden=true;rd.hidden=false;closeSheets();setChrome(false);
     render(text,meta.kind||'md');layout();loadAnn(id);
@@ -831,6 +865,7 @@ function openNote(id,opts){
       if(idx>=0){setAnchor(idx);highlight(f)}else setAnchor(meta.pos||0);
       R.anchor=getAnchor();meta.opened=Date.now();meta.pct=pct();updateFooter();
       store.putMeta(meta).catch(function(){});
+      A.settled=id;applyJump();
     });
     try{history.pushState({mdr:1},'');R.pushed=true}catch(e){R.pushed=false}
     var seen=false;try{seen=localStorage.getItem('mdr.hint')}catch(e){}
@@ -845,12 +880,13 @@ function closeReader(){
   R.id=null;R.meta=null;rd.hidden=true;$('#lib').hidden=false;closeSheets();setChrome(false);
   try{CSS.highlights.delete('find')}catch(e){}
   renderLib();
+  if(!$('#annview').hidden)renderAv();
 }
 $('#back').addEventListener('click',function(){
   if(R.pushed){R.pushed=false;try{history.back();return}catch(e){}}
   closeReader();
 });
-window.addEventListener('popstate',function(){if(!rd.hidden){R.pushed=false;closeReader()}});
+window.addEventListener('popstate',function(){if(!rd.hidden){R.pushed=false;closeReader()}else if(!$('#annview').hidden){AV.pushed=false;closeAv()}});
 document.addEventListener('visibilitychange',function(){if(document.hidden)saveNow()});
 window.addEventListener('pagehide',saveNow);
 
@@ -997,9 +1033,11 @@ function loadAnn(id){
     if(!mathFail)reanchor(list);
     else list.forEach(function(x){x.orphan=!!x.quote&&R.text.substr(x.start,x.quote.length)!==x.quote});
     A.list=list;drawAll();bmSync();
+    A.loadedFor=id;applyJump();
   }).catch(function(){});
 }
 function annReset(){
+  A.jump=null;A.settled=null;A.loadedFor=null;
   A.list=[];clearSel();drawAll();
   $('#ribbon').classList.remove('on');$('#bmbtn').classList.remove('on');
   editing=null;
@@ -1244,6 +1282,92 @@ function openAnnList(){
   openSheet('annsheet');
 }
 $('#annbtn').addEventListener('click',openAnnList);
+
+/* consolidated screen: every highlight, note and bookmark, grouped by note */
+var AV={pushed:false,f:'all',q:''};
+var AV_FILTERS=[['all','All'],['notes','With notes'],['y','Yellow'],['g','Green'],['b','Blue'],['p','Pink'],['bm','Bookmarks']];
+function applyJump(){
+  if(!A.jump||A.loadedFor!==R.id||A.settled!==R.id)return;
+  var x=null;A.list.forEach(function(y){if(y.id===A.jump)x=y});A.jump=null;
+  if(!x){toast('That highlight is no longer there');return}
+  if(x.orphan){toast('That passage changed and could not be found',3200);return}
+  setAnchor(x.start);R.anchor=x.start;scheduleSave();bmSync();
+  if(x.type==='hl')flash(x.start,x.end);
+}
+function updAvCount(){
+  store.annAll().then(function(all){
+    var b=$('#openAv');if(!b)return;
+    b.hidden=!all.length;
+    $('#avCount').textContent=all.length?all.length+(all.length===1?' item':' items'):'';
+  }).catch(function(){});
+}
+function avMatch(x,f,q){
+  if(f==='notes'){if(!x.comment)return false}
+  else if(f==='bm'){if(x.type!=='bm')return false}
+  else if(f!=='all'){if(x.type!=='hl'||x.color!==f)return false}
+  if(!q)return true;
+  var m=lib.get(x.noteId);
+  return ((x.plain||x.quote||'')+' '+(x.comment||'')+' '+(m?m.title:'')).toLowerCase().indexOf(q)>=0;
+}
+function renderAv(){
+  store.annAll().then(function(all){
+    if($('#annview').hidden)return;
+    var f=AV.f,q=AV.q.trim().toLowerCase();
+    var chips=$('#avChips');chips.textContent='';
+    AV_FILTERS.forEach(function(c){
+      var b=mk('button','chip'+(c[0]===f?' on':''));b.type='button';b.setAttribute('aria-pressed',c[0]===f?'true':'false');
+      if(COLOR_HEX[c[0]]){var d=mk('i');d.style.setProperty('--c',COLOR_HEX[c[0]]);b.appendChild(d)}
+      b.appendChild(document.createTextNode(c[1]));
+      b.addEventListener('click',function(){AV.f=c[0];renderAv()});
+      chips.appendChild(b);
+    });
+    var items=all.filter(function(x){return avMatch(x,f,q)});
+    var groups=new Map();
+    items.forEach(function(x){var g=groups.get(x.noteId);if(!g){g={id:x.noteId,items:[],t:0};groups.set(x.noteId,g)}g.items.push(x);g.t=Math.max(g.t,x.updated||x.created||0)});
+    var gl=Array.from(groups.values()).sort(function(a,b){return b.t-a.t});
+    var box=document.createDocumentFragment(),shown=0,CAP=500;
+    gl.forEach(function(g){
+      if(shown>=CAP)return;
+      var m=lib.get(g.id);
+      var sec=mk('section','av-g'+(m?'':' gone'));
+      var h=mk('button','',m?m.title:'(note not in library)');h.type='button';
+      h.appendChild(mk('span','',g.items.length+(g.items.length===1?' item':' items')));
+      if(m)h.addEventListener('click',function(){openNote(g.id)});else h.disabled=true;
+      sec.appendChild(h);
+      var ul=mk('ul','al');
+      g.items.sort(function(a,b){return a.start-b.start}).forEach(function(x){
+        if(shown>=CAP)return;shown++;
+        var li=mk('li',x.type==='bm'?'bmk':''),b=mk('button','it');b.type='button';
+        var qt=mk('span','q',(x.type==='bm'?'Bookmark · ':'')+clean(x.plain||x.quote,300));
+        qt.style.setProperty('--c',x.type==='bm'?'var(--accent)':(COLOR_HEX[x.color]||COLOR_HEX.y));
+        b.appendChild(qt);
+        if(x.comment)b.appendChild(mk('span','c',x.comment));
+        if(m)b.addEventListener('click',function(){openNote(g.id,{annId:x.id})});else b.disabled=true;
+        li.appendChild(b);ul.appendChild(li);
+      });
+      sec.appendChild(ul);box.appendChild(sec);
+    });
+    if(items.length>shown){var mo=mk('p','av-more','Showing the first '+shown+' of '+items.length+'. Use search or a filter to narrow it down.');box.appendChild(mo)}
+    var list=$('#avList');list.textContent='';list.appendChild(box);
+    $('#avN').textContent=items.length?items.length+(items.length===1?' item':' items'):'';
+    var em=$('#avEmpty');em.hidden=items.length>0;
+    em.firstChild.textContent=!all.length?'Nothing here yet. Long-press a word in any note to highlight it.':(q?'No highlights or notes match “'+AV.q.trim()+'”.':'Nothing in this filter yet.');
+  }).catch(function(){toast('Could not load highlights')});
+}
+function openAv(){
+  if(!$('#annview').hidden)return;
+  AV.f='all';AV.q='';$('#avq').value='';
+  $('#annview').hidden=false;$('#annview').scrollTop=0;
+  try{history.pushState({mdr:2},'');AV.pushed=true}catch(e){AV.pushed=false}
+  renderAv();
+}
+function closeAv(){$('#annview').hidden=true}
+$('#openAv').addEventListener('click',openAv);
+$('#avBack').addEventListener('click',function(){
+  if(AV.pushed){AV.pushed=false;try{history.back();return}catch(e){}}
+  closeAv();
+});
+$('#avq').addEventListener('input',function(){AV.q=this.value;renderAv()});
 
 /* backup: export and import every highlight, note and bookmark as one JSON file */
 function cleanAnn(x){

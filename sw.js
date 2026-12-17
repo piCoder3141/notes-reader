@@ -1,5 +1,5 @@
 /* Offline cache for Markdown Reader. Serves from cache first, refreshes the cache in the background. */
-const CACHE = 'md-reader-v5';
+const CACHE = 'md-reader-v6';
 const SHELL = ['./', './index.html', './katex.min.js', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/icon-180.png'];
 
