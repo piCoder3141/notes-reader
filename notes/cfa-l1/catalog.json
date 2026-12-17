@@ -204,7 +204,7 @@
    "module": 8,
    "title": "EC 08 · Exchange rate maths",
    "path": "cfa-l1/02-economics/08-exchange-rate-calculations.html",
-   "words": 736,
+   "words": 737,
    "verify_flags": 1,
    "status": "draft - awaiting review"
   },
@@ -222,7 +222,7 @@
    "module": 2,
    "title": "CF 02 · Stakeholders",
    "path": "cfa-l1/03-corporate-finance/02-investors-and-stakeholders.html",
-   "words": 745,
+   "words": 750,
    "verify_flags": 0,
    "status": "draft - awaiting review"
   },
@@ -269,6 +269,114 @@
    "path": "cfa-l1/03-corporate-finance/07-business-models.html",
    "words": 801,
    "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Financial Statement Analysis",
+   "module": 1,
+   "title": "FS 01 · The FSA framework",
+   "path": "cfa-l1/04-financial-statement-analysis/01-introduction-to-fsa.html",
+   "words": 716,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Financial Statement Analysis",
+   "module": 2,
+   "title": "FS 02 · Income statements",
+   "path": "cfa-l1/04-financial-statement-analysis/02-income-statements.html",
+   "words": 812,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Financial Statement Analysis",
+   "module": 3,
+   "title": "FS 03 · Balance sheets",
+   "path": "cfa-l1/04-financial-statement-analysis/03-balance-sheets.html",
+   "words": 701,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Financial Statement Analysis",
+   "module": 4,
+   "title": "FS 04 · Cash flow: building it",
+   "path": "cfa-l1/04-financial-statement-analysis/04-cash-flow-statements-1.html",
+   "words": 716,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Financial Statement Analysis",
+   "module": 5,
+   "title": "FS 05 · Cash flow: using it",
+   "path": "cfa-l1/04-financial-statement-analysis/05-cash-flow-statements-2.html",
+   "words": 717,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Financial Statement Analysis",
+   "module": 6,
+   "title": "FS 06 · Inventories",
+   "path": "cfa-l1/04-financial-statement-analysis/06-inventories.html",
+   "words": 726,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Financial Statement Analysis",
+   "module": 7,
+   "title": "FS 07 · Long-term assets",
+   "path": "cfa-l1/04-financial-statement-analysis/07-long-term-assets.html",
+   "words": 809,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Financial Statement Analysis",
+   "module": 8,
+   "title": "FS 08 · Leases and pensions",
+   "path": "cfa-l1/04-financial-statement-analysis/08-long-term-liabilities-and-equity.html",
+   "words": 855,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Financial Statement Analysis",
+   "module": 9,
+   "title": "FS 09 · Income taxes",
+   "path": "cfa-l1/04-financial-statement-analysis/09-income-taxes.html",
+   "words": 837,
+   "verify_flags": 0,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Financial Statement Analysis",
+   "module": 10,
+   "title": "FS 10 · Reporting quality",
+   "path": "cfa-l1/04-financial-statement-analysis/10-financial-reporting-quality.html",
+   "words": 805,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Financial Statement Analysis",
+   "module": 11,
+   "title": "FS 11 · Ratio analysis",
+   "path": "cfa-l1/04-financial-statement-analysis/11-financial-analysis-techniques.html",
+   "words": 712,
+   "verify_flags": 1,
+   "status": "draft - awaiting review"
+  },
+  {
+   "topic": "Financial Statement Analysis",
+   "module": 12,
+   "title": "FS 12 · Building a model",
+   "path": "cfa-l1/04-financial-statement-analysis/12-financial-statement-modeling.html",
+   "words": 841,
+   "verify_flags": 0,
    "status": "draft - awaiting review"
   }
  ]

@@ -1,0 +1,112 @@
+<article data-topic="Financial Statement Analysis" data-level="1" data-module="12">
+<h1>FS 12 · Building a model</h1>
+<p><em>2027 Level I, Financial Statement Analysis, module 12 of 12: Introduction to Financial Statement Modeling.</em></p>
+
+<h2>Overview</h2>
+<p>A model turns a story about a company into numbers that can be wrong in useful ways. This note covers how to build one from sales down, how to keep your own biases out, and how far ahead to look.</p>
+
+<h2>Key concepts</h2>
+<h3>Building from sales</h3>
+<ol>
+<li><strong>Revenue.</strong> Top-down (market size times share, or growth linked to GDP), bottom-up (stores, units, prices), or a mix.</li>
+<li><strong>Cost of goods sold.</strong> Usually a share of sales, adjusted for input prices.</li>
+<li><strong>Operating expenses.</strong> Split into parts that move with sales and parts that are fairly fixed.</li>
+<li><strong>Financing costs.</strong> Based on debt levels and interest rates.</li>
+<li><strong>Tax.</strong> Start from a sustainable effective rate.</li>
+<li><strong>Balance sheet.</strong> Working capital from days ratios, and fixed assets from planned spending.</li>
+<li><strong>Cash flow.</strong> Follows from the other two. Cash is often the balancing item.</li>
+</ol>
+<p>Check that the balance sheet balances and that the ratios look plausible.</p>
+<h3>Biases and remedies</h3>
+<dl>
+<dt>Overconfidence</dt><dd>Ranges too narrow. Remedy: record past errors and widen ranges; run scenarios.</dd>
+<dt>Illusion of control</dt><dd>False comfort from a complex model. Remedy: keep only variables that matter.</dd>
+<dt>Conservatism (anchoring)</dt><dd>Too slow to change a forecast. Remedy: review on fixed dates and ask what you would forecast from scratch.</dd>
+<dt>Representativeness</dt><dd>Judging by resemblance and ignoring base rates. Remedy: start from industry averages, then adjust.</dd>
+<dt>Confirmation</dt><dd>Seeking support for your view. Remedy: read the best opposing case, and talk to people who disagree.</dd>
+</dl>
+<h3>Competition and prices</h3>
+<p>Porter's five forces link industry structure to margins:</p>
+<ul>
+<li>Strong <strong>buyers</strong> or close <strong>substitutes</strong> limit price rises.</li>
+<li>Strong <strong>suppliers</strong> push up costs.</li>
+<li>Easy <strong>entry</strong> and intense <strong>rivalry</strong> pull margins down over time.</li>
+</ul>
+<p>A company facing weak forces can keep high margins in a forecast. One facing strong forces should see margins drift towards the industry average.</p>
+<h3>Inflation and deflation</h3>
+<p>Ask three questions. How fast are input costs rising? Can the company pass them on? How will customers react? Passing on costs <em>unit for unit</em> protects profit but lowers the percentage margin. Passing on the same <em>percentage</em> protects the margin. Holding prices protects volume but cuts profit. Hedges and long contracts delay the effect.</p>
+<h3>How far ahead?</h3>
+<p>The explicit forecast should match the purpose: the expected holding period, the length of the business cycle, or the time until the business settles to a normal state. Beyond that, use a terminal value based on <strong>normalised</strong> profit and a long-term growth rate. A common mistake is to carry today's unusual growth or margin forward forever. Watch for <strong>inflection points</strong>, such as new technology or regulation, where the past stops being a guide.</p>
+
+<h2>Formulas</h2>
+<h3>Sales-driven forecast</h3>
+\[ \text{Rev}_1 = \text{Rev}_0(1 + g) \]
+\[ \text{EBIT}_1 = \text{Rev}_1(1 - c_v) - F \]
+<p>Where \(g\) is sales growth, \(c_v\) is variable cost as a share of sales, and \(F\) is fixed operating cost.</p>
+<h3>Growth from price and volume</h3>
+\[ 1 + g = (1 + g_p)(1 + g_v) \]
+<p>Where \(g_p\) is the price change and \(g_v\) is the volume change.</p>
+<h3>Working capital forecast</h3>
+\[ \text{Receivables}_1 = \frac{\text{Days} \times \text{Rev}_1}{365} \]
+<p>Where \(\text{Days}\) is expected days sales outstanding. Inventory and payables work the same way with cost of goods sold.</p>
+<h3>Terminal value</h3>
+\[ \text{TV}_n = \frac{\text{FCF}_{n+1}}{r - g_L} \]
+<p>Where \(\text{FCF}_{n+1}\) is normalised free cash flow in the first year after the forecast, \(r\) is the discount rate, and \(g_L\) is long-term growth.</p>
+
+<h2>Worked example</h2>
+<p>A company has sales of 1,000, variable costs of 60% of sales and fixed costs of 250. You expect volume to grow 5% and prices 3%. Fixed costs should rise 2%, and variable costs should stay at 60% of sales.</p>
+<ol>
+<li>Sales growth: \(1.05 \times 1.03 - 1 = 8.15\%.\) New sales: 1,081.5.</li>
+<li>EBIT this year: \(1{,}000 \times 0.40 - 250 = 150.\)</li>
+<li>EBIT next year: \(1{,}081.5 \times 0.40 - 255 = 177.6,\) up 18.4%.</li>
+</ol>
+<p>Profit grows faster than sales because fixed costs barely move. This is operating leverage, and it works the same way in reverse.</p>
+<p><strong>Inflation test.</strong> Input costs rise so that variable cost goes from 60 to 66 per unit on a price of 100.</p>
+<ol>
+<li>Hold the price: unit profit falls from 40 to \(100 - 66 = 34.\)</li>
+<li>Pass on the extra 6: the price is 106 and unit profit is 40, but the margin falls to \(40/106 = 37.7\%.\)</li>
+<li>Raise the price 10%: unit profit is \(110 - 66 = 44\) and the margin stays at 40%, if customers accept it.</li>
+</ol>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Adding price and volume growth instead of compounding them.</li>
+<li>Keeping every cost as a fixed share of sales.</li>
+<li>Letting a model's detail create confidence in it.</li>
+<li>Using peak profit in the terminal value.</li>
+</ul>
+
+<h2>Recall check</h2>
+<p>Answer first, then tap the question to check.</p>
+<details>
+<summary>An analyst keeps last year's target price after bad news and trims it only slightly. Which bias is this?</summary>
+<p>Conservatism, also called anchoring and adjustment.</p>
+</details>
+<details>
+<summary>Volume falls 4% and prices rise 6%. What is sales growth?</summary>
+<p>\(0.96 \times 1.06 - 1 = 1.76\%.\)</p>
+</details>
+<details>
+<summary>Sales are forecast at 1,460 with collection in 40 days. What are forecast receivables?</summary>
+<p>\(40 \times 1{,}460/365 = 160.\)</p>
+</details>
+<details>
+<summary>Input costs rise and the company passes on exactly the increase per unit. What happens to profit per unit and margin?</summary>
+<p>Profit per unit stays the same and the percentage margin falls.</p>
+</details>
+<details>
+<summary>Why use normalised profit for a terminal value?</summary>
+<p>The terminal value assumes the figure continues for many years. Starting from an unusually good or bad year would carry that error forward forever.</p>
+</details>
+
+<footer>
+<h2>Sources</h2>
+<p>All wording, examples and questions in this note are original. The sources below were read to check facts and formulas, and no passages were adapted from them.</p>
+<ul>
+<li><a href="https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf">CFA Institute, 2027 Level I topic outline</a>. © CFA Institute, public page. Used for module titles and scope only.</li>
+<li><a href="https://github.com/openstax/osbooks-principles-finance">OpenStax, Principles of Finance 2e</a>: m00113 to m00117 (forecasting). CC BY-NC-SA 4.0.</li>
+<li>Not confirmed in a source above: behavioural bias remedies, forecast horizon choices and the use of Porter's five forces in modelling. Written from general knowledge.</li>
+</ul>
+<p>Unofficial study notes. Not affiliated with or endorsed by CFA Institute. CFA® is a trademark of CFA Institute.</p>
+</footer>
+</article>

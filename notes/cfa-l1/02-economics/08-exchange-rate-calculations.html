@@ -34,14 +34,15 @@
 <p>With continuous compounding over \(T\) years:</p>
 \[ F_{f/d} = S_{f/d}\;e^{(r_f - r_d)T} \]
 <h3>Forward points and premium</h3>
-\[ Points = (F - S) \times 10{,}000 \]
-\[ Premium = \frac{F}{S} - 1 \]
+\[ \text{Points} = (F - S) \times 10{,}000 \]
+\[ \text{Premium} = \frac{F}{S} - 1 \]
 <p>Where \(F\) and \(S\) are the forward and spot rates. Use 100 in place of 10,000 for yen pairs.</p>
 <blockquote data-note="verify"><p><strong>Verify against the official curriculum:</strong> day counts differ by currency (360 or 365 days), and sources label "domestic" and "foreign" differently. The safe rule is to match the interest rate on top to the currency on top of the quote.</p></blockquote>
 
 <h2>Worked example</h2>
 <p><strong>Cross-rate.</strong> You see 1.25 USD/EUR and 150.00 JPY/USD. Find JPY/EUR.</p>
-\[ \frac{JPY}{EUR} = \frac{JPY}{USD} \times \frac{USD}{EUR} = 150.00 \times 1.25 = 187.50 \]
+\[ \frac{\text{JPY}}{\text{EUR}} = \frac{\text{JPY}}{\text{USD}} \times \frac{\text{USD}}{\text{EUR}} \]
+\[ = 150.00 \times 1.25 = 187.50 \]
 <p>Now you also want CHF/EUR, and the quotes are 1.25 USD/EUR and 1.10 USD/CHF. The dollar does not cancel, so flip the second quote: \(1.25 \times (1/1.10) = 1.1364\) CHF/EUR.</p>
 <p><strong>Forward.</strong> Spot is 1.2500 USD/EUR. The 90-day rates are 5% for the dollar and 3% for the euro, on a 360-day year.</p>
 <ol>
